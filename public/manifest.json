@@ -1,0 +1,16 @@
+{
+  "name": "AvançaTI Limeira — Estudos Avança SP",
+  "short_name": "AvançaTI",
+  "description": "Plataforma definitiva de estudos para Técnico de Suporte em Informática — Prefeitura de Limeira/SP (Avança SP).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
