@@ -16,18 +16,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     difficulty: 'intermediario',
     passageId: 'simulado-3-memoria-arquivos',
     statement:
-      'Com base na leitura do texto “Entre a memória de papel e a nuvem”, assinale a alternativa que expressa corretamente a tese central defendida pelo autor.',
+      'Com base na leitura e na inferência das ideias desenvolvidas no texto “Entre a memória de papel e a nuvem”, assinale a alternativa que expressa corretamente a tese central defendida pelo autor.',
     options: [
-      'O armazenamento em suporte físico, como pergaminho e papel, deve substituir integralmente os servidores em nuvem por oferecer imunidade a desastres.',
-      'A facilidade de replicação digital eliminou definitivamente os riscos de perda de registros históricos, bastando armazenar os arquivos em nuvem.',
-      'A preservação da memória na era digital permanece vulnerável e exige método deliberado — com padrões abertos, redundância e atualização — em vez de confiança acrítica na tecnologia.',
-      'A obsolescência tecnológica afeta exclusivamente mídias antigas, como disquetes, não representando ameaça a conteúdos hospedados em serviços contemporâneos.',
-      'Os serviços de nuvem dispensam completamente servidores físicos, motivo pelo qual sua única vulnerabilidade decorre de erros humanos cometidos pelos usuários.',
+      'A substituição do pergaminho e do papel pelos arquivos digitais eliminou integralmente a dependência de infraestrutura material, restringindo as perdas de dados a erros dos usuários.',
+      'A preservação da memória coletiva somente se torna viável mediante o abandono dos serviços em nuvem e o retorno definitivo aos arquivos físicos em papel.',
+      'A longevidade dos registros na era digital não é garantida automaticamente pela facilidade de cópia ou pelo uso da nuvem, exigindo preservação metódica baseada em padrões abertos, redundância planejada e atualização constante.',
+      'A obsolescência tecnológica compromete exclusivamente mídias antigas, como disquetes, não atingindo conteúdos contemporâneos hospedados na internet ou em formatos proprietários.',
+      'O armazenamento em nuvem dispensa cópias de segurança estruturadas porque seus dados permanecem livres de ataques cibernéticos e de falhas em dispositivos físicos.',
     ],
     correctIndex: 2,
     explanation:
-      'Gabarito: C. A tese central do texto sintetiza-se no 4º parágrafo: preservar informações no século XXI exige "menos encantamento cego com o suporte tecnológico e mais método: padrões abertos, redundância planejada e atualização constante", já que o meio digital sofre com obsolescência, links quebrados, formatos proprietários e falhas físicas. Erros das demais: (A) o 1º parágrafo mostra que o papel também é frágil a incêndios e o autor não propõe abandonarmos o digital; (B) contradiz a "falsa sensação de eternidade"; (D) o 2º parágrafo inclui formatos proprietários e links quebrados da produção cultural recente; (E) o 3º parágrafo afirma expressamente que a nuvem "continua sendo composta por servidores físicos sujeitos a falhas de disco, ataques cibernéticos e erros humanos".',
-    tags: ['interpretação de texto', 'tese central', 'compreensão textual'],
+      'Gabarito: C. A tese central do texto sintetiza-se no 4º parágrafo e dialoga com toda a argumentação anterior: a facilidade de replicação digital convive com obsolescência, formatos proprietários, links quebrados e vulnerabilidades físicas da nuvem; logo, preservar informações no século XXI exige menos encantamento cego com a tecnologia e mais método (padrões abertos, redundância planejada e atualização constante).\n• A (incorreta): o 3º parágrafo deixa claro que a nuvem continua composta por servidores físicos sujeitos a falhas de disco, ataques cibernéticos e erros humanos.\n• B (incorreta): o 1º parágrafo mostra que o papel também é frágil (incêndios), e o autor propõe método digital, não abandono da nuvem.\n• D (incorreta): o 2º parágrafo inclui expressamente formatos proprietários abandonados e links quebrados da produção cultural recente.\n• E (incorreta): contradiz frontalmente o 3º parágrafo ("falsa sensação de eternidade").',
+    tags: ['interpretação de texto', 'tese central', 'inferência textual'],
   },
   {
     id: 'sim3-q02',
@@ -41,18 +41,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     difficulty: 'avancado',
     passageId: 'simulado-3-memoria-arquivos',
     statement:
-      'Releia o período extraído do último parágrafo do texto:\n\n“Preservar informações no século XXI exige, PORTANTO, menos encantamento cego com o suporte tecnológico e mais método: padrões abertos, redundância planejada e atualização constante.”\n\nConsiderando a articulação argumentativa do texto, o conectivo destacado estabelece relação lógico-semântica de __________ e poderia ser substituído, sem alteração de sentido nem prejuízo sintático, por __________.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas.',
+      'Analise os três fragmentos retirados do texto “Entre a memória de papel e a nuvem”:\n\nI. “...corremos o risco de construir a geração mais documentada — e paradoxalmente mais amnésica — da história.”\nII. “Disquetes de poucas décadas atrás já se tornaram enigmas arqueológicos para a maioria dos computadores atuais...”\nIII. “...transformando documentos pesados em sequências leves de bits...”\n\nConsiderando o emprego do sentido figurado e das figuras de linguagem, assinale a alternativa que identifica, correta e respectivamente, os recursos estilísticos predominantes em I, II e III.',
     options: [
-      'oposição – todavia',
-      'concessão – conquanto',
-      'explicação – porquanto',
-      'conclusão – por conseguinte',
-      'consequência – embora',
+      'Paradoxo – metáfora – antítese.',
+      'Antítese – metonímia – paradoxo.',
+      'Ironia – hipérbole – eufemismo.',
+      'Eufemismo – metáfora – hipérbole.',
+      'Paradoxo – prosopopeia – catacrese.',
     ],
-    correctIndex: 3,
+    correctIndex: 0,
     explanation:
-      'Gabarito: D. "Portanto" é conjunção coordenativa CONCLUSIVA, introduzindo o fecho lógico decorrente dos argumentos apresentados nos parágrafos anteriores. Pode ser perfeitamente substituída por "por conseguinte" (também conclusiva e plenamente adequada na posição intercalada entre vírgulas: "exige, por conseguinte, menos encantamento..."). Erros das demais: "todavia" indica oposição/adversidade; "conquanto" e "embora" indicam concessão; "porquanto" indica explicação/causa.',
-    tags: ['coesão textual', 'conjunções', 'conectivos', 'semântica'],
+      'Gabarito: A (Paradoxo – metáfora – antítese).\n• Fragmento I — PARADOXO: reúne ideias logicamente contraditórias aplicadas simultaneamente ao mesmo referente ("a geração mais documentada" e, ao mesmo tempo, "a mais amnésica").\n• Fragmento II — METÁFORA: emprega sentido figurado (conotativo) mediante comparação implícita, transferindo aos disquetes obsoletos a qualificação de "enigmas arqueológicos" sem uso de conectivo comparativo explícito.\n• Fragmento III — ANTÍTESE: aproxima vocábulos de sentidos opostos atribuídos a referentes distintos ("documentos pesados" × "sequências leves"), criando contraste sem contradição ilógica.\n• Demais alternativas misturam figuras inexistentes nos trechos (como ironia, hipérbole, eufemismo, catacrese ou metonímia).',
+    tags: ['figuras de linguagem', 'sentido figurado', 'paradoxo', 'metáfora', 'antítese'],
   },
   {
     id: 'sim3-q03',
@@ -62,22 +62,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 3,
     isOfficial: false,
     subject: 'portugues',
-    topic: 'lp-interpretacao',
+    topic: 'lp-morfologia',
     difficulty: 'avancado',
     passageId: 'simulado-3-memoria-arquivos',
     statement:
-      'Analise os três fragmentos retirados do texto “Entre a memória de papel e a nuvem”:\n\nI. “...corremos o risco de construir a geração mais documentada — e paradoxalmente mais amnésica — da história.”\nII. “Disquetes de poucas décadas atrás já se tornaram enigmas arqueológicos para a maioria dos computadores atuais...”\nIII. “...transformando documentos pesados em sequências leves de bits...”\n\nAs figuras de linguagem predominantes nos fragmentos I, II e III são, respectivamente:',
+      'Observe os elementos coesivos destacados nos três últimos parágrafos do texto “Entre a memória de papel e a nuvem”:\n\n1. “ENTRETANTO, especialistas em preservação digital alertam para um paradoxo curioso...”\n2. “ALÉM DISSO, a falsa sensação de eternidade oferecida pela ‘nuvem’ faz muitos usuários negligenciarem cópias de segurança estruturadas.”\n3. “Preservar informações no século XXI exige, PORTANTO, menos encantamento cego com o suporte tecnológico e mais método...”\n\nAssinale a alternativa que apresenta, correta e respectivamente, o valor semântico desses três conectivos e substituições equivalentes que preservam integralmente o sentido e a correção sintática no texto.',
     options: [
-      'paradoxo – metáfora – antítese',
-      'eufemismo – metonímia – hipérbole',
-      'antítese – prosopopeia – metonímia',
-      'ironia – catacrese – eufemismo',
-      'pleonasmo – metáfora – paradoxo',
+      'Concessão (embora) – conclusão (logo) – oposição (contudo).',
+      'Explicação (pois) – alternância (ora) – finalidade (a fim de que).',
+      'Oposição (conquanto) – adição (outrossim) – explicação (porquanto).',
+      'Oposição/adversidade (todavia) – adição/acréscimo (ademais) – conclusão (por conseguinte).',
+      'Consequência (de modo que) – adição (ademais) – concessão (ainda que).',
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Gabarito: A.\n• Fragmento I — PARADOXO: funde ideias logicamente contraditórias em um mesmo referente ("a geração mais documentada" e, simultaneamente, "a mais amnésica").\n• Fragmento II — METÁFORA: comparação implícita (sem conectivo comparativo explícito) que transfere aos disquetes o sentido figurado de "enigmas arqueológicos".\n• Fragmento III — ANTÍTESE: aproximação de termos de sentidos opostos atribuídos a referentes distintos ("documentos pesados" × "sequências leves"), sem contradição ilógica.',
-    tags: ['figuras de linguagem', 'paradoxo', 'metáfora', 'antítese'],
+      'Gabarito: D.\n• 1) "Entretanto" é conjunção coordenativa ADVERSATIVA (oposição/ressalva) e pode ser substituída por "todavia" ("Todavia, especialistas em preservação digital alertam...") mantendo exata equivalência sintática e semântica.\n• 2) "Além disso" é locução de valor ADITIVO (acréscimo de argumento) e equivale perfeitamente a "ademais" ("Ademais, a falsa sensação...").\n• 3) "Portanto" é conjunção coordenativa CONCLUSIVA e, na posição intercalada entre vírgulas, pode ser perfeitamente substituída por "por conseguinte" ("exige, por conseguinte, menos encantamento...").\n• Pegadinha da alternativa C: "conquanto" é conjunção subordinativa CONCESSIVA (exigiria verbo no subjuntivo: "conquanto especialistas alertem"), e "porquanto" tem valor explicativo/causal (equivale a "porque"), e não conclusivo.',
+    tags: ['conectivos', 'conjunções', 'coesão textual', 'semântica'],
   },
   {
     id: 'sim3-q04',
@@ -87,21 +87,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 4,
     isOfficial: false,
     subject: 'portugues',
-    topic: 'lp-sintaxe-crase',
+    topic: 'lp-morfologia',
     difficulty: 'avancado',
     statement:
-      'Assinale a alternativa em que o emprego (ou a ausência) do acento indicativo de crase está INTEIRAMENTE de acordo com a norma-padrão da Língua Portuguesa.',
+      'Em Língua Portuguesa, a classificação morfológica de determinados vocábulos depende rigorosamente do contexto sintático em que são empregados. Analise os termos destacados nas quatro frases abaixo:\n\nI. “SEGUNDO o relatório de auditoria, os servidores mantiveram disponibilidade de 99,9%.”\nII. “O técnico configurou o roteador SEGUNDO determinava o manual do fabricante.”\nIII. “DURANTE a janela de manutenção, o acesso externo permaneceu bloqueado.”\nIV. “Os analistas estavam MEIO preocupados com a latência do link principal.”\n\nA classificação morfológica CORRETA e RESPECTIVA dos termos destacados em I, II, III e IV é:',
     options: [
-      'Os técnicos voltaram à casa assim que encerraram o atendimento emergencial na secretaria.',
-      'O gestor referiu-se àquela falha crítica no roteador e solicitou que o reparo fosse feito à medida que os chamados chegassem.',
-      'Os marinheiros regressaram à terra após meses de viagem, dirigindo-se imediatamente àquela pousada.',
-      'O painel de controle ficou posicionado a distância de três metros do rack principal, à espera da equipe.',
-      'A atualização foi aplicada passo à passo, ficando o sistema disponível à partir das dezoito horas.',
+      'numeral ordinal – preposição essencial – advérbio de tempo – adjetivo.',
+      'preposição acidental – conjunção subordinativa conformativa – preposição acidental – advérbio de intensidade.',
+      'conjunção conformativa – preposição acidental – conjunção temporal – numeral fracionário.',
+      'preposição essencial – pronome relativo – advérbio de tempo – advérbio de modo.',
+      'advérbio de modo – conjunção causal – preposição acidental – adjetivo.',
     ],
     correctIndex: 1,
     explanation:
-      'Gabarito: B. Em (B), ambos os casos são obrigatórios: 1) "referir-se" exige preposição "a", que se funde ao "a" inicial do pronome demonstrativo "aquela" → "àquela"; 2) "à medida que" é locução conjuntiva proporcional feminina, sempre craseada.\nErros nas demais:\n• (A) "casa" no sentido de próprio lar, sem determinante/especificador, NÃO admite crase ("voltaram a casa").\n• (C) "terra" em oposição a "bordo", sem especificador, NÃO admite crase ("regressaram a terra").\n• (D) Quando "distância" vem especificada/determinada ("de três metros"), a crase é OBRIGATÓRIA ("à distância de três metros").\n• (E) NÃO ocorre crase entre palavras repetidas ("passo a passo") nem antes de verbo no infinitivo ("a partir").',
-    tags: ['crase', 'locuções femininas', 'casos especiais de crase'],
+      'Gabarito: B.\n• I — "SEGUNDO o relatório de auditoria": introduz um termo nominal (sem verbo na estrutura) com sentido de "de acordo com" → PREPOSIÇÃO ACIDENTAL.\n• II — "...SEGUNDO determinava o manual": introduz uma oração com verbo ("determinava") indicando conformidade → CONJUNÇÃO SUBORDINATIVA CONFORMATIVA.\n• III — "DURANTE a janela de manutenção": vocábulo oriundo de particípio presente latino que funciona como elemento de ligação antes de termo nominal → PREPOSIÇÃO ACIDENTAL.\n• IV — "...estavam MEIO preocupados": modifica o adjetivo "preocupados" com sentido de "um pouco", permanecendo invariável (não vai para o plural) → ADVÉRBIO DE INTENSIDADE.\n• Atenção: quando "meio" concorda com substantivo ("meia hora", "meias verdades"), é numeral fracionário ou adjetivo; antes de adjetivo, é advérbio invariável.',
+    tags: ['classes de palavras', 'preposição acidental', 'conjunção conformativa', 'advérbio'],
   },
   {
     id: 'sim3-q05',
@@ -111,21 +111,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 5,
     isOfficial: false,
     subject: 'portugues',
-    topic: 'lp-sintaxe-crase',
+    topic: 'lp-morfologia',
     difficulty: 'avancado',
     statement:
-      'Leia o período original a seguir:\n\n“Embora o novo sistema de monitoramento seja robusto, a equipe de suporte — que atua em regime de plantão — revisa diariamente os registros de acesso, pois falhas silenciosas podem comprometer a rede.”\n\nAssinale a alternativa em que a reescrita, com alterações de pontuação e conectivos, mantém integralmente a correção gramatical e o sentido original do período.',
+      'Considere a oração a seguir, originalmente redigida na voz ativa:\n\n“A equipe de infraestrutura revisaria os protocolos de segurança ainda nesta semana.”\n\nAssinale a alternativa que apresenta, correta e respectivamente, a transposição dessa frase para a VOZ PASSIVA ANALÍTICA e para a VOZ PASSIVA SINTÉTICA (pronominal), mantendo-se rigorosamente o mesmo tempo e modo verbal (futuro do pretérito do indicativo) e a norma-padrão de colocação pronominal.',
     options: [
-      'Ainda que o novo sistema de monitoramento seja robusto, a equipe de suporte, que atua em regime de plantão revisa diariamente os registros de acesso, visto que falhas silenciosas podem comprometer a rede.',
-      'Embora o novo sistema de monitoramento seja robusto, a equipe de suporte (que atua em regime de plantão) revisa, diariamente, os registros de acesso: falhas silenciosas, porém, podem comprometer a rede.',
-      'Conquanto o novo sistema de monitoramento seja robusto, a equipe de suporte (que atua em regime de plantão) revisa, diariamente, os registros de acesso, visto que falhas silenciosas podem comprometer a rede.',
-      'Embora o novo sistema de monitoramento seja robusto; a equipe de suporte — que atua em regime de plantão — revisa diariamente, os registros de acesso, pois falhas silenciosas podem comprometer a rede.',
-      'A equipe de suporte — que atua em regime de plantão — revisa diariamente os registros de acesso, porquanto o novo sistema de monitoramento seja robusto, pois falhas silenciosas podem comprometer a rede.',
+      '“Os protocolos de segurança foram revisados pela equipe de infraestrutura ainda nesta semana.” / “Revisaram-se os protocolos de segurança ainda nesta semana.”',
+      '“Os protocolos de segurança serão revisados pela equipe de infraestrutura ainda nesta semana.” / “Revisar-se-ão os protocolos de segurança ainda nesta semana.”',
+      '“Os protocolos de segurança estariam revisando pela equipe de infraestrutura ainda nesta semana.” / “Revisar-se-ia os protocolos de segurança ainda nesta semana.”',
+      '“Os protocolos de segurança seriam revisados pela equipe de infraestrutura ainda nesta semana.” / “Revisariam-se os protocolos de segurança ainda nesta semana.”',
+      '“Os protocolos de segurança seriam revisados pela equipe de infraestrutura ainda nesta semana.” / “Revisar-se-iam os protocolos de segurança ainda nesta semana.”',
     ],
-    correctIndex: 2,
+    correctIndex: 4,
     explanation:
-      'Gabarito: C. A reescrita preserva 100% da norma culta e do sentido: "Conquanto" equivale exatamente a "Embora" (concessão), mantendo a vírgula após a oração adverbial anteposta; os parênteses substituem adequadamente os travessões na oração adjetiva explicativa intercalada; o advérbio "diariamente" pode ficar isolado entre vírgulas para ênfase (sem separar sujeito de verbo nem verbo de objeto); e "visto que" mantém o nexo causal/explicativo de "pois".\nErros nas demais: (A) omitiu a segunda vírgula da intercalação ("...plantão, revisa"); (B) trocou o sentido explicativo de "pois" por oposição ("porém"); (D) usou ponto e vírgula indevido após adverbial anteposta e separou com vírgula o verbo "revisa" de seu objeto direto "os registros de acesso"; (E) substituiu "embora" (concessão) por "porquanto" (causa/explicação), destruindo o sentido original.',
-    tags: ['pontuação', 'vírgula', 'reescrita de frases', 'conectivos'],
+      'Gabarito: E.\nNa transposição de vozes verbais, o verbo auxiliar "ser" (na passiva analítica) e o verbo principal (na passiva sintética) devem preservar exatamente o tempo e modo da voz ativa ("revisaria" = futuro do pretérito do indicativo) e concordar com o novo sujeito paciente plural ("os protocolos de segurança"):\n• Voz passiva analítica: "Os protocolos de segurança seriam revisados pela equipe de infraestrutura ainda nesta semana."\n• Voz passiva sintética: como o verbo está no futuro do pretérito iniciando a oração sem palavra atrativa, proíbe-se a ênclise ("Revisariam-se" está incorreto em D!) e impõe-se a MESÓCLISE no plural → "Revisar-se-iam os protocolos de segurança ainda nesta semana."\n• Erros das demais: (A) mudou para pretérito perfeito; (B) mudou para futuro do presente; (C) empregou gerúndio inadequado e manteve o verbo da sintética no singular; (D) cometeu erro clássico de ênclise em futuro do pretérito.',
+    tags: ['vozes verbais', 'voz passiva analítica', 'voz passiva sintética', 'tempos verbais', 'mesóclise'],
   },
   {
     id: 'sim3-q06',
@@ -138,18 +138,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'lp-sintaxe-crase',
     difficulty: 'avancado',
     statement:
-      'A concordância verbal envolvendo o pronome “se” e o sujeito composto é um dos tópicos mais cobrados pela banca Avança SP. Assinale a alternativa que apresenta concordância verbal INTEIRAMENTE correta segundo a norma-padrão.',
+      'Assinale a alternativa em que a concordância verbal está INTEIRAMENTE correta segundo a norma-padrão da Língua Portuguesa.',
     options: [
-      'Precisam-se de técnicos especializados em cabeamento estruturado, pois conserta-se servidores críticos neste laboratório.',
-      'Aluga-se salas climatizadas para data center, onde se confiam em protocolos rigorosos de segurança.',
-      'O diretor e o analista, durante a reunião técnica, concordou com as novas políticas, mas ainda se necessita de recursos.',
-      'Vende-se licenças corporativas com desconto, embora não se obedeçam aos critérios mínimos de conformidade.',
-      'Trata-se de vulnerabilidades graves que se detectam na auditoria, motivo pelo qual faltou, na reunião, o diretor e o analista.',
+      'Passavam das vinte horas quando bateu vinte e uma horas no relógio da praça, enquanto os técnicos concluíam o backup.',
+      'Os 40% do orçamento anual destinado à informática foi investido na aquisição de switches gerenciáveis de última geração.',
+      'Já passava das vinte horas quando bateram vinte e uma horas no relógio da praça; Carlos foi um dos técnicos que revisaram o rack, e compareceu à sala o coordenador e o estagiário.',
+      'O relógio da sala deram doze horas exatamente quando faziam duas semanas que não havia manutenção preventiva nos nobreaks.',
+      'O técnico e o analista, durante a auditoria, contestou os relatórios, pois houveram divergências graves nos registros de acesso.',
     ],
-    correctIndex: 4,
+    correctIndex: 2,
     explanation:
-      'Gabarito: E. Todos os três verbos em (E) estão perfeitos:\n1) "Trata-se de vulnerabilidades graves": verbo transitivo indireto (tratar de) + "se" (índice de indeterminação do sujeito) → obrigatoriamente na 3ª pessoa do SINGULAR.\n2) "que se detectam": verbo transitivo direto (detectar) + "se" (pronome apassivador) → concorda com o sujeito paciente plural "que" (= vulnerabilidades graves) → PLURAL.\n3) "faltou, na reunião, o diretor e o analista": com sujeito composto POSPOSTO ao verbo, admite-se tanto o plural ("faltaram") quanto a concordância atrativa com o núcleo mais próximo ("faltou", concordando com "o diretor").\nErros nas demais: (A) "Precisa-se de técnicos" (VTI) e "consertam-se servidores" (VTD); (B) "Alugam-se salas" (VTD) e "se confia em protocolos" (VTI); (C) sujeito composto anteposto exige plural ("concordaram"); (D) "Vendem-se licenças" (VTD) e "não se obedece aos critérios" (VTI).',
-    tags: ['concordância verbal', 'partícula apassivadora', 'índice de indeterminação', 'sujeito composto'],
+      'Gabarito: C. Todos os quatro casos de concordância verbal em (C) seguem rigorosamente a norma culta:\n1) "Já passava das vinte horas": o verbo "passar de" indicando horas é impessoal → 3ª pessoa do singular.\n2) "bateram vinte e uma horas no relógio da praça": como "no relógio da praça" é adjunto adverbial (preposicionado), o sujeito é "vinte e uma horas" → plural ("bateram").\n3) "um dos técnicos que revisaram": com a expressão "um dos que", o plural ("revisaram") é a concordância plenamente recomendada e consagrada.\n4) "compareceu à sala o coordenador e o estagiário": com sujeito composto POSPOSTO ao verbo, admite-se a concordância atrativa com o núcleo mais próximo ("o coordenador" → singular "compareceu") ou no plural ("compareceram").\n• Erros das demais: (A) "passar de" horas não vai ao plural ("Passava") e "vinte e uma horas" exige "bateram"; (B) determinante plural ("Os 40%") impõe plural ("foram investidos"); (D) o sujeito "O relógio" é singular ("deu") e "fazer" (tempo decorrido) é impessoal ("fazia duas semanas"); (E) sujeito composto anteposto exige plural ("contestaram") e "haver" existencial é impessoal ("houve divergências").',
+    tags: ['concordância verbal', 'horas', 'sujeito posposto', 'porcentagem', 'um dos que'],
   },
   {
     id: 'sim3-q07',
@@ -162,12 +162,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'lp-sintaxe-crase',
     difficulty: 'avancado',
     statement:
-      'Analise as sentenças a seguir quanto às regras de colocação pronominal previstas na norma culta:\n\nI. “Não recomendar-lhe-íamos a desativação do firewall sem análise prévia.”\nII. “Enviar-se-iam os relatórios de auditoria ao gabinete caso a rede fosse restabelecida.”\nIII. “Em se tratando de segurança pública, ninguém negar-nos-ia apoio técnico.”\nIV. “Quem me comunicaria o incidente se o sistema de alertas estivesse inativo?”\n\nEstá CORRETO o que se apresenta APENAS em:',
-    options: ['I e II.', 'I e III.', 'II e IV.', 'III e IV.', 'I, II e IV.'],
-    correctIndex: 2,
+      'Assinale a alternativa em que a regência verbal e o emprego (ou a ausência) do acento indicativo de crase estão INTEIRAMENTE de acordo com a norma-padrão da Língua Portuguesa.',
+    options: [
+      'O analista assistiu o treinamento sobre virtualização e, logo após, retornou à casa para descansar, sem comunicar-se à distância com a central.',
+      'O técnico referiu-se àquele chamado crítico, posicionou o sensor à distância de dois metros do nobreak e ajustou os alertas à medida que encerrava o plantão, antes de retornar à casa dos pais.',
+      'Após dias embarcados, os engenheiros voltaram à terra e obedeceram o protocolo de emergência, agindo frente à frente com a diretoria.',
+      'A nova política de backup implica em custos adicionais e prefere a redundância em nuvem do que o armazenamento local, disponível à partir de junho.',
+      'O supervisor chegou no laboratório cedo, esqueceu-se o relatório técnico e dirigiu-se àquela sala de reuniões.',
+    ],
+    correctIndex: 1,
     explanation:
-      'Gabarito: C (II e IV).\n• I (INCORRETA): o advérbio negativo "Não" é fator obrigatório de PRÓCLISE, que prevalece sobre a mesóclise → correto: "Não lhe recomendaríamos".\n• II (CORRETA): verbo no futuro do pretérito ("enviariam") iniciando oração sem palavra atrativa anterior → MESÓCLISE obrigatória ("Enviar-se-iam"), pois não se inicia frase com pronome oblíquo átono nem se admite ênclise com futuros do indicativo.\n• III (INCORRETA): embora "Em se tratando" esteja correto (em + gerúndio atrai próclise), o pronome indefinido "ninguém" exige PRÓCLISE obrigatória → correto: "ninguém nos negaria".\n• IV (CORRETA): o pronome interrogativo "Quem" é fator de PRÓCLISE obrigatória ("Quem me comunicaria"), prevalecendo sobre a mesóclise.',
-    tags: ['colocação pronominal', 'mesóclise', 'próclise', 'futuro do pretérito'],
+      'Gabarito: B. Todos os empregos em (B) estão impecáveis:\n1) "referiu-se àquele": o verbo "referir-se" exige preposição "a", que se funde ao "a" inicial do demonstrativo "aquele" → crase obrigatória ("àquele").\n2) "à distância de dois metros": quando a palavra "distância" vem especificada/determinada, a crase é obrigatória.\n3) "à medida que": locução conjuntiva proporcional feminina, sempre com acento grave.\n4) "retornar à casa dos pais": como "casa" está especificada ("dos pais"), admite artigo "a" → crase obrigatória.\n• Erros das demais:\n• (A) "assistir" (ver/presenciar) exige preposição "a" ("assistiu ao treinamento"), e "casa" sem especificador (próprio lar) não leva crase ("retornou a casa").\n• (C) "terra" (em oposição a bordo, sem determinante) não admite crase ("voltaram a terra"); "obedecer" é VTI ("obedeceram ao protocolo"); não ocorre crase entre palavras repetidas ("frente a frente").\n• (D) "implicar" (acarretar) é VTD ("implica custos"); "preferir" rege "a" ("prefere X a Y", nunca "do que"); não há crase antes de verbo no infinitivo ("a partir").\n• (E) "chegar" rege "a" ("chegou ao laboratório"); "esquecer-se" (pronominal) rege "de" ("esqueceu-se do relatório").',
+    tags: ['crase', 'regência verbal', 'casos especiais de crase', 'norma-padrão'],
   },
   {
     id: 'sim3-q08',
@@ -180,18 +186,12 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'lp-sintaxe-crase',
     difficulty: 'avancado',
     statement:
-      'Analise o período composto por subordinação a seguir:\n\n“PERSISTINDO A INSTABILIDADE NO ROTEADOR, os técnicos substituirão o equipamento, CONCLUÍDO O PRAZO DE TESTES.”\n\nAs orações destacadas classificam-se, correta e respectivamente, como:',
-    options: [
-      'oração subordinada adverbial condicional reduzida de gerúndio – oração subordinada adverbial temporal reduzida de particípio.',
-      'oração subordinada adverbial causal reduzida de gerúndio – oração subordinada adjetiva restritiva reduzida de particípio.',
-      'oração subordinada adverbial concessiva reduzida de gerúndio – oração subordinada adverbial final reduzida de particípio.',
-      'oração subordinada substantiva subjetiva reduzida de gerúndio – oração subordinada adverbial conformativa reduzida de particípio.',
-      'oração subordinada adverbial temporal reduzida de gerúndio – oração subordinada adverbial consecutiva reduzida de particípio.',
-    ],
-    correctIndex: 0,
+      'Analise os cinco períodos a seguir quanto às regras de colocação pronominal da norma culta:\n\nI. “Jamais conceder-se-ia acesso administrativo sem a aprovação formal do gestor.”\nII. “Apresentar-lhes-emos o plano de recuperação de desastres na reunião de amanhã.”\nIII. “Em tratando-se de dados pessoais sensíveis, todo cuidado é indispensável.”\nIV. “Quanto custar-nos-ia migrar os servidores locais para a infraestrutura em nuvem?”\nV. “Quando se concluir a auditoria, comunicar-lhe-emos os resultados imediatamente.”\n\nEstão INTEIRAMENTE corretos, segundo a norma-padrão, APENAS os períodos:',
+    options: ['I e II.', 'I, II e IV.', 'II, III e V.', 'II e V.', 'III, IV e V.'],
+    correctIndex: 3,
     explanation:
-      'Gabarito: A. Para classificar orações reduzidas, o segredo é desenvolvê-las inserindo a conjunção equivalente:\n1) "Persistindo a instabilidade no roteador..." = "SE persistir / CASO persista a instabilidade no roteador, os técnicos substituirão..." → Oração subordinada adverbial CONDICIONAL reduzida de gerúndio.\n2) "...concluído o prazo de testes." = "...QUANDO / ASSIM QUE for concluído o prazo de testes." → Oração subordinada adverbial TEMPORAL reduzida de particípio.',
-    tags: ['orações reduzidas', 'gerúndio', 'particípio', 'orações adverbiais'],
+      'Gabarito: D (II e V).\n• I (INCORRETA): "Jamais" é advérbio de negação (palavra atrativa obrigatória), impondo PRÓCLISE sobre a mesóclise → "Jamais se concederia".\n• II (CORRETA): verbo no futuro do presente ("apresentaremos") iniciando período sem fator atrativo → MESÓCLISE obrigatória ("Apresentar-lhes-emos").\n• III (INCORRETA): a estrutura "em + gerúndio" exige PRÓCLISE obrigatória → "Em se tratando".\n• IV (INCORRETA): o pronome/advérbio interrogativo "Quanto" atrai PRÓCLISE obrigatória, prevalecendo sobre a mesóclise → "Quanto nos custaria".\n• V (CORRETA): na 1ª oração, a conjunção subordinativa "Quando" atrai próclise ("se concluir"); na oração principal após a vírgula, não há palavra atrativa e o verbo está no futuro do presente ("comunicaremos"), exigindo MESÓCLISE ("comunicar-lhe-emos").',
+    tags: ['colocação pronominal', 'mesóclise', 'próclise', 'futuro do presente', 'futuro do pretérito'],
   },
   {
     id: 'sim3-q09',
@@ -201,21 +201,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 9,
     isOfficial: false,
     subject: 'portugues',
-    topic: 'lp-interpretacao',
-    difficulty: 'intermediario',
+    topic: 'lp-sintaxe-crase',
+    difficulty: 'avancado',
     statement:
-      'Leia as duas frases abaixo e observe os trechos em destaque:\n\nI. “Após vinte anos de dedicação ao setor de suporte, o técnico PARTIU DESTA PARA UMA MELHOR.”\nII. “O laboratório inteiro LEU TANENBAUM para revisar o funcionamento das camadas de rede.”\n\nAs figuras de linguagem presentes nos trechos destacados em I e II são, respectivamente:',
+      'Compare os dois períodos a seguir quanto ao emprego dos sinais de pontuação e aos efeitos de sentido produzidos:\n\nPeríodo 1: “Os servidores municipais que apresentaram falha no disco rígido foram substituídos durante o fim de semana.”\nPeríodo 2: “Os servidores municipais — que apresentaram falha no disco rígido — foram substituídos durante o fim de semana.”\n\nConsiderando a norma-padrão da Língua Portuguesa, assinale a alternativa CORRETA.',
     options: [
-      'hipérbole e catacrese.',
-      'ironia e sinestesia.',
-      'antítese e prosopopeia.',
-      'eufemismo e metonímia.',
-      'paradoxo e pleonasmo.',
+      'Ambos os períodos estão gramaticalmente corretos, porém expressam sentidos distintos: no Período 1, a oração adjetiva é restritiva (apenas parte dos servidores falhou e foi substituída); no Período 2, o isolamento entre travessões torna-a explicativa (todos os servidores municipais falharam e foram substituídos).',
+      'Apenas o Período 1 está gramaticalmente correto, pois o uso de travessões duplos no Período 2 separa indevidamente o sujeito do seu predicado, configurando erro grave de pontuação.',
+      'Apenas o Período 2 está gramaticalmente correto, visto que toda oração introduzida pelo pronome relativo “que” deve ser obrigatoriamente isolada por vírgulas ou travessões.',
+      'Os dois períodos possuem exatamente o mesmo sentido, servindo os travessões no Período 2 apenas como recurso gráfico opcional de ênfase, sem alteração semântica.',
+      'No Período 1, infere-se que a totalidade dos servidores municipais apresentou defeito, enquanto no Período 2 apenas uma parcela específica dos equipamentos apresentou falha no disco rígido.',
     ],
-    correctIndex: 3,
+    correctIndex: 0,
     explanation:
-      'Gabarito: D.\n• Em I, "partiu desta para uma melhor" suaviza a ideia desagradável/triste de "morreu" → EUFEMISMO.\n• Em II, "leu Tanenbaum" substitui a obra pelo nome do autor (ler os livros de Andrew Tanenbaum) → METONÍMIA (note que "o laboratório inteiro", lugar pelas pessoas, também constitui metonímia).',
-    tags: ['figuras de linguagem', 'eufemismo', 'metonímia', 'semântica'],
+      'Gabarito: A. Trata-se de uma distinção clássica de pontuação e semântica das orações subordinadas adjetivas:\n• Período 1 (sem vírgulas/travessões): oração subordinada adjetiva RESTRITIVA — delimita o conjunto dos servidores municipais, indicando que SOMENTE aqueles que apresentaram falha no disco rígido foram substituídos.\n• Período 2 (isolada entre travessões, equivalentes a vírgulas duplas): oração subordinada adjetiva EXPLICATIVA — atribui a característica à totalidade do antecedente, indicando que TODOS os servidores municipais apresentaram falha e todos foram substituídos.\n• Erros das demais: (B) travessões duplos intercalando oração explicativa NÃO violam a regra de separação sujeito-verbo; (C) adjetivas restritivas não levam vírgula; (D) há mudança profunda de sentido; (E) inverteu exatamente os sentidos.',
+    tags: ['pontuação', 'orações adjetivas', 'restritiva e explicativa', 'travessão'],
   },
   {
     id: 'sim3-q10',
@@ -228,22 +228,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'lp-ortografia-redacao',
     difficulty: 'intermediario',
     statement:
-      'De acordo com a 3ª edição do Manual de Redação da Presidência da República (MRPR), no que concerne ao padrão ofício, aos pronomes de tratamento e aos fechos das comunicações oficiais, assinale a alternativa CORRETA.',
+      'Leia o trecho de um relatório técnico interno e observe as lacunas numeradas:\n\n“______(1) duas semanas, a ______(2) de infraestrutura alertou a diretoria sobre o risco ______(3) de pane no nobreak central. Durante a ______(4) extraordinária de hoje, os engenheiros decidiram ______(5) o parecer anterior, corrigindo o orçamento inicial, e debateram ______(6) novos contratos de manutenção.”\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas de (1) a (6), de acordo com a ortografia oficial e a semântica dos homônimos e parônimos.',
     options: [
-      'Os expedientes oficiais continuam rigidamente divididos em ofício, aviso e memorando, cada qual com diagramação e finalidade distintas.',
-      'Ao dirigir-se a um Prefeito Municipal ou a um Juiz de Direito, deve-se empregar o pronome de tratamento “Vossa Excelência”, com o verbo na terceira pessoa e concordância de gênero conforme o sexo da autoridade.',
-      'O fecho “Atenciosamente” deve ser empregado para autoridades de hierarquia superior à do remetente, enquanto “Respeitosamente” destina-se a autoridades de mesma hierarquia ou inferior.',
-      'O emprego das expressões “Digníssimo” e “Ilustríssimo” antes do cargo do destinatário é obrigatório para assegurar a formalidade exigida pela administração pública.',
-      'Ao referir-se a uma autoridade (falando sobre ela, em terceira pessoa), emprega-se “Vossa Excelência”, reservando-se “Sua Excelência” apenas para a comunicação direta com a autoridade.',
+      'A cerca de – sessão – eminente – seção – ratificar – há cerca de.',
+      'Há cerca de – cessão – iminente – seção – retificar – a cerca de.',
+      'Acerca de – seção – eminente – sessão – retificar – acerca de.',
+      'Há cerca de – seção – iminente – cessão – ratificar – a cerca de.',
+      'Há cerca de – seção – iminente – sessão – retificar – acerca de.',
     ],
-    correctIndex: 1,
+    correctIndex: 4,
     explanation:
-      'Gabarito: B. Segundo o MRPR (3ª ed.), Prefeitos Municipais e Juízes recebem o tratamento "Vossa Excelência"; embora levem o possessivo "Vossa", os pronomes de tratamento levam os verbos sempre para a 3ª pessoa ("Vossa Excelência determinou") e a concordância de gênero de adjetivos/particípios faz-se com o sexo da autoridade ("Vossa Excelência está atarefada/atarefado").\nErros das demais:\n• (A) A 3ª edição (2018) unificou aviso, ofício e memorando sob o "padrão ofício" (adotando apenas a nomenclatura ofício).\n• (C) Os fechos estão invertidos: "Respeitosamente" = para autoridades superiores; "Atenciosamente" = mesma hierarquia ou inferior.\n• (D) O MRPR aboliu "Digníssimo" e "Ilustríssimo".\n• (E) Invertido: "Vossa" = falar COM a autoridade; "Sua" = falar SOBRE a autoridade.',
-    tags: ['redação oficial', 'MRPR', 'pronomes de tratamento', 'fechos'],
+      'Gabarito: E (Há cerca de – seção – iminente – sessão – retificar – acerca de).\n• (1) "Há cerca de": indica tempo decorrido aproximado ("faz aproximadamente duas semanas"). Não confundir com "a cerca de" (distância aproximada ou tempo futuro) nem com "acerca de" (sobre/a respeito de).\n• (2) "seção": departamento, setor ou divisão administrativa ("seção de infraestrutura"). ("Cessão" = ato de ceder.)\n• (3) "iminente": que está prestes a acontecer. ("Eminente" = elevado, ilustre.)\n• (4) "sessão": reunião, assembleia ou período de funcionamento ("sessão extraordinária").\n• (5) "retificar": corrigir, emendar — confirmado pelo contexto "corrigindo o orçamento inicial". ("Ratificar" = confirmar, validar.)\n• (6) "acerca de": a respeito de, sobre ("debateram acerca de novos contratos").',
+    tags: ['ortografia', 'homônimos e parônimos', 'seção e sessão', 'ratificar e retificar', 'acerca de'],
   },
 
   // =========================================================================
-  // MATEMÁTICA E RACIOCÍNIO LÓGICO (Q11–Q15)
+  // MATEMÁTICA E RACIOCÍNIO LÓGICO (Q11–Q20)
   // =========================================================================
   {
     id: 'sim3-q11',
@@ -253,15 +253,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 11,
     isOfficial: false,
     subject: 'matematica',
-    topic: 'mat-algebra-geometria',
-    difficulty: 'avancado',
+    topic: 'mat-aritmetica',
+    difficulty: 'intermediario',
     statement:
-      'Um técnico de redes precisa passar um cabo de fibra óptica em linha reta pela diagonal de uma sala retangular de servidores. Sabe-se que o comprimento dessa sala supera sua largura em 7 metros e que a diagonal (distância exata de um canto ao canto oposto) mede 17 metros.\n\nQual é a área total dessa sala de servidores?',
-    options: ['60 m²', '119 m²', '120 m²', '136 m²', '240 m²'],
-    correctIndex: 2,
+      'Em um servidor de armazenamento da Prefeitura de Limeira, 3/8 da capacidade útil total estão ocupados por bancos de dados, 25% do espaço RESTANTE estão ocupados por backups de sistemas e ainda restam exatamente 15 TB livres. Nessas condições, a capacidade útil total desse servidor e o espaço ocupado exclusivamente pelos backups de sistemas são, respectivamente:',
+    options: [
+      '40 TB e 10 TB.',
+      '32 TB e 5 TB.',
+      '32 TB e 8 TB.',
+      '24 TB e 6 TB.',
+      '36 TB e 9 TB.',
+    ],
+    correctIndex: 1,
     explanation:
-      'Gabarito: C (120 m²).\nSeja x a largura da sala (x > 0) e (x + 7) o comprimento. Aplicando o Teorema de Pitágoras:\n• x² + (x + 7)² = 17²\n• x² + x² + 14x + 49 = 289\n• 2x² + 14x − 240 = 0  (dividindo tudo por 2)\n• x² + 7x − 120 = 0\n\nCalculando Δ:\n• Δ = 7² − 4 · 1 · (−120) = 49 + 480 = 529 → √529 = 23.\n• x = (−7 + 23) / 2 = 16 / 2 = 8 m (descartamos a raiz negativa −15).\n\nLogo, largura = 8 m e comprimento = 8 + 7 = 15 m (terno pitagórico clássico 8 – 15 – 17: 64 + 225 = 289).\n• Área = 8 × 15 = 120 m².',
-    tags: ['equação do 2º grau', 'Teorema de Pitágoras', 'área do retângulo'],
+      'Gabarito: B (32 TB e 5 TB).\nSeja T a capacidade útil total do servidor:\n1. Bancos de dados = (3/8) · T.\n2. Espaço RESTANTE após os bancos de dados = T − (3/8) · T = (5/8) · T.\n3. Backups = 25% do restante = (1/4) · (5/8) · T = (5/32) · T.\n4. Espaço livre = 75% do restante = (3/4) · (5/8) · T = (15/32) · T.\n5. Como o espaço livre é 15 TB:\n   (15/32) · T = 15  ⇒  T = (15 × 32) / 15 = 32 TB.\n6. Conferência:\n   • Bancos de dados = (3/8) × 32 = 12 TB.\n   • Restante = 32 − 12 = 20 TB.\n   • Backups = 25% de 20 TB = 5 TB.\n   • Livre = 20 − 5 = 15 TB (exato!).\n• Pegadinha da alternativa A (40 TB e 10 TB): ocorre quando o candidato soma 3/8 + 25% diretamente sobre o total, ignorando a palavra "RESTANTE".',
+    tags: ['frações', 'porcentagem', 'números reais', 'armazenamento'],
   },
   {
     id: 'sim3-q12',
@@ -271,21 +277,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 12,
     isOfficial: false,
     subject: 'matematica',
-    topic: 'mat-algebra-geometria',
+    topic: 'mat-aritmetica',
     difficulty: 'intermediario',
     statement:
-      'No projeto arquitetônico de uma central de monitoramento municipal, o piso central terá o formato de um polígono regular convexo cuja medida de cada ângulo interno é igual a 150°.\n\nQuantos lados possui esse polígono e qual é a soma total de seus ângulos internos, respectivamente?',
+      'A Secretaria de Administração vai distribuir uma verba de R$ 126.000,00 para a modernização de equipamentos de informática de três setores — Saúde, Educação e Finanças — em partes diretamente proporcionais à razão 4 : 7 : 3, respectivamente. A diferença entre o valor destinado ao setor de Educação e o valor destinado ao setor de Finanças será igual a:',
     options: [
-      '10 lados e 1.440°',
-      '12 lados e 1.800°',
-      '12 lados e 2.160°',
-      '15 lados e 2.340°',
-      '9 lados e 1.260°',
+      'R$ 27.000,00.',
+      'R$ 31.500,00.',
+      'R$ 45.000,00.',
+      'R$ 36.000,00.',
+      'R$ 63.000,00.',
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation:
-      'Gabarito: B (12 lados e 1.800°).\nMétodo rápido pelo ângulo externo:\n1) Em todo polígono regular, o ângulo interno (aᵢ) e o ângulo externo (aₑ) são suplementares:\n   aₑ = 180° − 150° = 30°.\n2) Como a soma dos ângulos externos de qualquer polígono convexo é sempre 360°:\n   n = 360° / 30° = 12 lados (dodecágono).\n3) Soma dos ângulos internos (Sᵢ):\n   Sᵢ = (n − 2) · 180° = (12 − 2) · 180° = 10 · 180° = 1.800°.\n(Conferência direta: 12 × 150° = 1.800°!)',
-    tags: ['geometria plana', 'polígono regular', 'ângulos internos'],
+      'Gabarito: D (R$ 36.000,00).\nNa divisão diretamente proporcional a 4, 7 e 3:\n1. Soma das partes = 4 + 7 + 3 = 14 partes.\n2. Constante de proporcionalidade (valor de 1 parte): k = 126.000 / 14 = R$ 9.000,00.\n3. Valores por setor:\n   • Saúde = 4 × 9.000 = R$ 36.000,00\n   • Educação = 7 × 9.000 = R$ 63.000,00\n   • Finanças = 3 × 9.000 = R$ 27.000,00\n   (Conferência: 36.000 + 63.000 + 27.000 = R$ 126.000,00.)\n4. Diferença entre Educação e Finanças = 63.000 − 27.000 = R$ 36.000,00 (ou diretamente: (7 − 3) × 9.000 = 4 × 9.000 = R$ 36.000,00).',
+    tags: ['razão e proporção', 'divisão proporcional', 'aritmética'],
   },
   {
     id: 'sim3-q13',
@@ -295,21 +301,15 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 13,
     isOfficial: false,
     subject: 'matematica',
-    topic: 'mat-algebra-geometria',
+    topic: 'mat-aritmetica',
     difficulty: 'avancado',
     statement:
-      'Durante um programa de modernização das estações de trabalho nas escolas municipais, uma equipe técnica planejou instalar novos computadores ao longo de 10 dias úteis, aumentando a quantidade instalada diariamente segundo uma Progressão Aritmética (PA). Sabe-se que no 1º dia foram instalados 6 computadores e no 4º dia foram instalados 15 computadores.\n\nMantendo-se exatamente essa razão de crescimento, quantos computadores terão sido instalados AO TODO ao final dos 10 dias úteis?',
-    options: [
-      '33 computadores',
-      '165 computadores',
-      '180 computadores',
-      '195 computadores',
-      '210 computadores',
-    ],
-    correctIndex: 3,
+      'Em um mutirão de atualização de sistemas operacionais, 6 técnicos, trabalhando 5 horas por dia com o mesmo ritmo de produtividade, formatam e configuram 90 computadores em 4 dias. Mantendo-se a mesma produtividade individual, em quantos dias 8 técnicos, trabalhando 6 horas por dia, conseguirão formatar e configurar 180 computadores?',
+    options: ['5 dias.', '4 dias.', '6 dias.', '8 dias.', '10 dias.'],
+    correctIndex: 0,
     explanation:
-      'Gabarito: D (195 computadores).\n1) Encontrar a razão r usando o termo geral da PA (aₙ = a₁ + (n − 1)·r):\n   a₄ = a₁ + 3r → 15 = 6 + 3r → 3r = 9 → r = 3.\n2) Encontrar o 10º termo (a₁₀):\n   a₁₀ = a₁ + 9r = 6 + 9 · 3 = 6 + 27 = 33.\n3) Calcular a soma dos 10 termos (S₁₀):\n   S₁₀ = [(a₁ + a₁₀) · 10] / 2 = [(6 + 33) · 10] / 2 = 39 · 5 = 195 computadores.\n(Atenção à pegadinha da opção A: 33 é apenas o total instalado no 10º dia isoladamente, e não o acumulado dos 10 dias!)',
-    tags: ['progressão aritmética', 'PA', 'soma dos termos'],
+      'Gabarito: A (5 dias).\nAnalisando cada grandeza em relação ao número de DIAS (x):\n• Técnicos (6 → 8): grandeza INVERSAMENTE proporcional (mais técnicos ⇒ menos dias) → inverte para 8/6.\n• Horas/dia (5 → 6): grandeza INVERSAMENTE proporcional (mais horas por dia ⇒ menos dias) → inverte para 6/5.\n• Computadores (90 → 180): grandeza DIRETAMENTE proporcional (mais computadores ⇒ mais dias) → mantém 90/180.\n\nMontando a proporção:\n4 / x = (8 / 6) × (6 / 5) × (90 / 180)\n4 / x = (8 / 5) × (1 / 2) = 4 / 5  ⇒  x = 5 dias.\n\nVerificação por horas-técnico:\n• Situação 1: 6 × 5 × 4 = 120 horas-técnico para 90 PCs.\n• Para o dobro de PCs (180 PCs), são necessárias 240 horas-técnico.\n• Situação 2: 8 técnicos × 6 h/dia = 48 horas-técnico/dia ⇒ 240 / 48 = 5 dias.',
+    tags: ['regra de três composta', 'grandezas inversas', 'proporcionalidade'],
   },
   {
     id: 'sim3-q14',
@@ -319,21 +319,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 14,
     isOfficial: false,
     subject: 'matematica',
-    topic: 'mat-logica',
+    topic: 'mat-mmc-media-juros',
     difficulty: 'avancado',
     statement:
-      'Considere a seguinte proposição lógica composta:\n\n“Se o backup foi executado e o servidor não reiniciou, então os dados permanecem íntegros.”\n\nAssinale a alternativa que apresenta uma proposição LOGICAMENTE EQUIVALENTE à afirmação acima.',
+      'Dois servidores municipais executam rotinas automatizadas de sincronização em intervalos inteiros de minutos a e b. Sabe-se que o Máximo Divisor Comum entre esses intervalos é MDC(a, b) = 12, que o Mínimo Múltiplo Comum é MMC(a, b) = 360 e que o primeiro intervalo é a = 72 minutos. Qual é o valor do segundo intervalo b e quantos ciclos completos essa segunda rotina executa dentro de um período igual ao MMC(a, b), respectivamente?',
     options: [
-      'Se os dados não permanecem íntegros, então o backup não foi executado e o servidor reiniciou.',
-      'Se os dados permanecem íntegros, então o backup foi executado e o servidor não reiniciou.',
-      'O backup foi executado, o servidor não reiniciou e os dados não permanecem íntegros.',
-      'Se o backup não foi executado ou o servidor reiniciou, então os dados não permanecem íntegros.',
-      'Se os dados não permanecem íntegros, então o backup não foi executado ou o servidor reiniciou.',
+      '48 minutos e 5 ciclos.',
+      '54 minutos e 6 ciclos.',
+      '60 minutos e 5 ciclos.',
+      '72 minutos e 6 ciclos.',
+      '60 minutos e 6 ciclos.',
     ],
     correctIndex: 4,
     explanation:
-      'Gabarito: E. Representando simbolicamente: A = "o backup foi executado", B = "o servidor reiniciou" (~B = "não reiniciou") e C = "os dados permanecem íntegros".\n• Proposição original: (A ∧ ~B) → C.\n• Aplicando a equivalência da CONTRAPOSITIVA (P → Q  ≡  ~Q → ~P):\n  ~C → ~(A ∧ ~B).\n• Aplicando a Lei de De Morgan em ~(A ∧ ~B) (troca ∧ por ∨ e nega ambas as parcelas):\n  ~(A ∧ ~B)  ≡  ~A ∨ B.\n• Resultado equivalente: ~C → (~A ∨ B), isto é: "Se os dados não permanecem íntegros, então o backup não foi executado ou o servidor reiniciou."\nErros das distrações: (A) esqueceu de trocar "e" por "ou" em De Morgan; (B) é a recíproca (não equivalente); (C) é a NEGAÇÃO da condicional (regra do MANÉ), e não sua equivalência; (D) é a inversa/contrária (não equivalente).',
-    tags: ['lógica proposicional', 'equivalência lógica', 'contrapositiva', 'Leis de De Morgan'],
+      'Gabarito: E (60 minutos e 6 ciclos).\n1. Pela propriedade fundamental que relaciona MMC e MDC de dois inteiros positivos:\n   MMC(a, b) × MDC(a, b) = a × b\n   360 × 12 = 72 × b\n   4.320 = 72 · b  ⇒  b = 4.320 / 72 = 60 minutos.\n2. Conferência rigorosa dos divisores e múltiplos de 72 e 60:\n   • 72 = 2³ × 3²\n   • 60 = 2² × 3 × 5\n   • MDC(72, 60) = 2² × 3 = 12 (confere!)\n   • MMC(72, 60) = 2³ × 3² × 5 = 8 × 9 × 5 = 360 (confere!)\n3. Número de ciclos completos da segunda rotina (b = 60 min) durante o MMC (360 min):\n   360 / 60 = 6 ciclos.\n• Pegadinha da alternativa C: 360 / 72 = 5 ciclos refere-se à primeira rotina, e não à segunda.',
+    tags: ['MMC', 'MDC', 'propriedade MMC e MDC', 'ciclos'],
   },
   {
     id: 'sim3-q15',
@@ -343,26 +343,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 15,
     isOfficial: false,
     subject: 'matematica',
-    topic: 'mat-aritmetica',
-    difficulty: 'avancado',
+    topic: 'mat-mmc-media-juros',
+    difficulty: 'intermediario',
     statement:
-      'Um técnico precisa transferir quatro pastas de backup de um servidor local para um repositório externo utilizando um link dedicado com taxa efetiva constante de 80 Mbps (megabits por segundo). O tamanho de cada pasta está descrito abaixo:\n\n• Pasta Financeiro: 1,5 GB\n• Pasta Protocolo: 750 MB\n• Pasta Saúde: 1.250 MB\n• Pasta Educação: 0,5 GB\n\nAdotando a convenção decimal de telecomunicações (1 GB = 1.000 MB e 1 Byte = 8 bits), qual será o tempo exato necessário para transferir todas as quatro pastas?',
+      'Em um monitoramento de infraestrutura, o consumo médio de memória RAM de 6 servidores de aplicação era de 42 GB. Após a entrada em produção de um 7º servidor de banco de dados, o consumo médio do grupo de 7 servidores subiu para 46 GB. Posteriormente, um dos servidores originais, que consumia exatamente 40 GB de RAM, foi desativado para manutenção. Nessas condições, o consumo de RAM do 7º servidor incluído e a nova média de consumo dos 6 servidores restantes após a desativação são, respectivamente:',
     options: [
-      '6 minutos e 40 segundos',
-      '50 segundos',
-      '3 minutos e 20 segundos',
-      '5 minutos e 20 segundos',
-      '8 minutos e 20 segundos',
+      '64 GB e 46 GB.',
+      '68 GB e 47 GB.',
+      '70 GB e 47 GB.',
+      '70 GB e 48 GB.',
+      '74 GB e 48 GB.',
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Gabarito: A (6 minutos e 40 segundos).\nPasso 1 — Converter tudo para Megabytes (MB), usando 1 GB = 1.000 MB:\n• Financeiro: 1,5 × 1.000 = 1.500 MB\n• Protocolo: 750 MB\n• Saúde: 1.250 MB\n• Educação: 0,5 × 1.000 = 500 MB\n• Volume total = 1.500 + 750 + 1.250 + 500 = 4.000 MB.\n\nPasso 2 — Converter a taxa de transferência de megabits/s (Mbps) para megabytes/s (MB/s), dividindo por 8 (pois 1 Byte = 8 bits):\n• 80 Mbps ÷ 8 = 10 MB/s.\n\nPasso 3 — Calcular o tempo:\n• t = 4.000 MB ÷ 10 MB/s = 400 segundos.\n• Convertendo para minutos: 400 s = 6 × 60 s + 40 s = 6 minutos e 40 segundos.\n(Pegadinha em B: dividir 4.000 por 80 sem converter bits para Bytes dá 50 segundos — erro clássico!)',
-    tags: ['unidades de medida', 'bits e bytes', 'taxa de transferência', 'interpretação quantitativa'],
+      'Gabarito: C (70 GB e 47 GB).\n1. Soma inicial dos 6 servidores: S₆ = 6 × 42 = 252 GB.\n2. Soma após a inclusão do 7º servidor: S₇ = 7 × 46 = 322 GB.\n3. Consumo de RAM do 7º servidor:\n   x₇ = S₇ − S₆ = 322 − 252 = 70 GB.\n4. Após a desativação de um servidor de 40 GB:\n   Nova soma dos 6 servidores restantes = 322 − 40 = 282 GB.\n5. Nova média aritmética dos 6 servidores restantes:\n   Média = 282 / 6 = 47 GB.',
+    tags: ['média aritmética', 'inclusão e exclusão de elementos', 'estatística básica'],
   },
-
-  // =========================================================================
-  // NOÇÕES DE INFORMÁTICA (Q16–Q20)
-  // =========================================================================
   {
     id: 'sim3-q16',
     examId: 'simulado-limeira-3',
@@ -370,16 +366,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     year: 2026,
     number: 16,
     isOfficial: false,
-    subject: 'nocoes_info',
-    topic: 'inf-office',
+    subject: 'matematica',
+    topic: 'mat-mmc-media-juros',
     difficulty: 'avancado',
     statement:
-      'Considere a planilha abaixo no Microsoft Excel (versão em português), que registra o tempo gasto (em horas) e o status de cinco chamados técnicos:\n\n• Linha 1 (cabeçalho): A1 = Chamado | B1 = Horas | C1 = Status\n• Linha 2: A2 = CH-01 | B2 = 2 | C2 = Concluído\n• Linha 3: A3 = CH-02 | B3 = 7 | C3 = Pendente\n• Linha 4: A4 = CH-03 | B4 = 4 | C4 = Concluído\n• Linha 5: A5 = CH-04 | B5 = 9 | C5 = Concluído\n• Linha 6: A6 = CH-05 | B6 = 8 | C6 = Pendente\n\nAo inserir na célula D2 a fórmula:\n=SE(CONT.SE(C2:C6;"Concluído")>=3; SOMASE(C2:C6;"Concluído";B2:B6)/CONT.SE(C2:C6;"Concluído"); MÉDIA(B2:B6))\n\nQual será o valor exibido em D2?',
-    options: ['3', '5', '6', '7,5', '15'],
-    correctIndex: 1,
+      'Um fundo municipal de modernização tecnológica destinou R$ 50.000,00 para aplicação durante 8 meses no regime de juros simples. Uma parcela C₁ desse total foi aplicada à taxa de 1,5% ao mês, e o restante (C₂ = 50.000 − C₁) foi aplicado à taxa de 1,0% ao mês. Sabendo que, ao final dos 8 meses, a soma dos juros produzidos pelas duas aplicações foi de R$ 5.200,00, qual foi o capital C₁ aplicado à taxa de 1,5% ao mês?',
+    options: [
+      'R$ 30.000,00.',
+      'R$ 20.000,00.',
+      'R$ 25.000,00.',
+      'R$ 32.000,00.',
+      'R$ 35.000,00.',
+    ],
+    correctIndex: 0,
     explanation:
-      'Gabarito: B (5).\nAvaliação passo a passo da fórmula no Excel:\n1) Condição do SE: CONT.SE(C2:C6;"Concluído") conta quantas células de C2 até C6 têm o texto "Concluído" → C2, C4 e C5 = 3.\n2) Teste lógico: 3 >= 3 → VERDADEIRO!\n3) Como o teste é VERDADEIRO, o Excel avalia o 2º argumento: SOMASE(C2:C6;"Concluído";B2:B6) / CONT.SE(C2:C6;"Concluído").\n4) SOMASE soma os valores de B correspondentes às linhas "Concluído": B2 (2) + B4 (4) + B5 (9) = 15.\n5) Dividindo pelo CONT.SE (3): 15 / 3 = 5.\n(Nota: 6 seria o resultado do ramo FALSO — MÉDIA(B2:B6) = 30/5 = 6; 7,5 seria a média dos Pendentes; 15 seria apenas o SOMASE.)',
-    tags: ['Excel', 'função SE', 'CONT.SE', 'SOMASE', 'planilhas'],
+      'Gabarito: A (R$ 30.000,00).\nAplicando a fórmula dos juros simples J = C · i · t com t = 8 meses:\n1. J₁ = C₁ × 0,015 × 8 = 0,12 · C₁.\n2. J₂ = (50.000 − C₁) × 0,01 × 8 = 0,08 · (50.000 − C₁) = 4.000 − 0,08 · C₁.\n3. Somando os juros das duas aplicações:\n   J₁ + J₂ = 5.200\n   0,12 · C₁ + 4.000 − 0,08 · C₁ = 5.200\n   0,04 · C₁ = 1.200\n   C₁ = 1.200 / 0,04 = R$ 30.000,00.\n4. Prova real:\n   • J₁ = 30.000 × 0,015 × 8 = R$ 3.600,00\n   • J₂ = 20.000 × 0,01 × 8 = R$ 1.600,00\n   • Total = 3.600 + 1.600 = R$ 5.200,00 (exato!).\n• Pegadinha da alternativa B: R$ 20.000,00 corresponde a C₂ (parcela aplicada a 1,0% a.m.).',
+    tags: ['juros simples', 'equação do 1º grau', 'matemática financeira'],
   },
   {
     id: 'sim3-q17',
@@ -388,22 +390,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     year: 2026,
     number: 17,
     isOfficial: false,
-    subject: 'nocoes_info',
-    topic: 'inf-office',
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
     difficulty: 'intermediario',
     statement:
-      'Ao elaborar um relatório técnico extenso no Microsoft Word (Microsoft 365 / 2021), o técnico precisa configurar apenas a página 4 na orientação Paisagem (para exibir um diagrama amplo de rede), mantendo as páginas 1 a 3 e da página 5 em diante na orientação Retrato, com cabeçalhos independentes entre essas partes, além de gerar um Sumário Automático no início do documento.\n\nPara alcançar esses dois objetivos corretamente, o técnico deverá empregar, respectivamente:',
+      'Para contratar um serviço de backup em nuvem, a equipe de TI comparou dois planos cujos custos mensais seguem funções afins C(x) = a · x + b, onde x representa o volume armazenado em TB (x ≥ 0), conforme o quadro abaixo:\n\n• Plano Alfa: Taxa fixa mensal = R$ 420,00 | Custo por TB armazenado = R$ 35,00\n• Plano Beta: Taxa fixa mensal = R$ 600,00 | Custo por TB armazenado = R$ 20,00\n\nQual é o volume x (em TB) em que os dois planos possuem exatamente o mesmo custo mensal e qual é a economia mensal obtida escolhendo o plano mais vantajoso para um volume de 16 TB?',
     options: [
-      'Quebras de Página (Ctrl + Enter) e aplicação manual de negrito com fonte aumentada nos títulos.',
-      'Quebras de Coluna e o recurso Controlar Alterações disponível na guia Revisão.',
-      'Mala Direta na guia Correspondências e Notas de Rodapé na guia Referências.',
-      'Quebras de Seção (Próxima Página) e formatação dos títulos com Estilos internos (como Título 1 e Título 2).',
-      'Quebras de Disposição de Texto e inserção de Referência Cruzada em cada capítulo.',
+      '10 TB e economia de R$ 90,00 (optando pelo Plano Alfa).',
+      '12 TB e economia de R$ 40,00 (optando pelo Plano Alfa).',
+      '14 TB e economia de R$ 30,00 (optando pelo Plano Beta).',
+      '12 TB e economia de R$ 60,00 (optando pelo Plano Beta).',
+      '15 TB e economia de R$ 60,00 (optando pelo Plano Beta).',
     ],
     correctIndex: 3,
     explanation:
-      'Gabarito: D.\n1) Alterar orientação (Retrato ↔ Paisagem), margens ou desvincular cabeçalhos/rodapés em apenas parte do documento exige QUEBRAS DE SEÇÃO (guia Layout → Quebras → Quebras de Seção → Próxima Página), desmarcando "Vincular ao Anterior" nos cabeçalhos/rodapés. Uma simples Quebra de Página (Ctrl + Enter) apenas salta para a folha seguinte, mas mantém toda a formatação de página na mesma seção.\n2) O Sumário Automático (guia Referências → Sumário) reconhece hierarquias com base nos ESTILOS de título (Título 1, Título 2, Título 3); apenas aplicar negrito manualmente não inclui o texto no sumário.',
-    tags: ['Word', 'quebra de seção', 'sumário automático', 'estilos'],
+      'Gabarito: D (12 TB e economia de R$ 60,00 optando pelo Plano Beta).\n1. Funções de custo mensal:\n   • C_Alfa(x) = 35x + 420\n   • C_Beta(x) = 20x + 600\n2. Ponto de igualdade entre os planos:\n   35x + 420 = 20x + 600\n   15x = 180  ⇒  x = 12 TB (ambos custam R$ 840,00 nesse ponto).\n3. Comparação para x = 16 TB:\n   • C_Alfa(16) = 35 × 16 + 420 = 560 + 420 = R$ 980,00\n   • C_Beta(16) = 20 × 16 + 600 = 320 + 600 = R$ 920,00\n4. Economia mensal escolhendo o Plano Beta:\n   980 − 920 = R$ 60,00.',
+    tags: ['função afim', 'sistemas de 1º grau', 'análise de tabelas', 'álgebra'],
   },
   {
     id: 'sim3-q18',
@@ -412,22 +414,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     year: 2026,
     number: 18,
     isOfficial: false,
-    subject: 'nocoes_info',
-    topic: 'inf-windows-web',
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
     difficulty: 'intermediario',
     statement:
-      'Analise as afirmativas a seguir sobre recursos nativos de administração, diagnóstico e segurança do Microsoft Windows 11:\n\nI. O BitLocker é um recurso de criptografia de unidade de disco completa que se integra ao módulo TPM (Trusted Platform Module) para proteger os dados armazenados contra acesso não autorizado em caso de perda ou furto físico do equipamento.\nII. A Restauração do Sistema utiliza pontos de restauração para reverter arquivos do sistema, registros e drivers instalados a um estado anterior sem afetar, em regra, os arquivos pessoais do usuário.\nIII. O Gerenciador de Tarefas (Ctrl + Shift + Esc) permite encerrar processos, monitorar o uso em tempo real de CPU, memória, disco e rede, além de desabilitar aplicativos configurados para iniciar junto com o sistema.\nIV. A Restauração do Sistema substitui integralmente a necessidade de backup externo, pois envia automaticamente cópias criptografadas de todas as pastas pessoais do usuário para a nuvem do OneDrive.\n\nEstá CORRETO o que se afirma em:',
+      'Uma sala técnica retangular de um data center municipal mede 12 metros de comprimento por 9 metros de largura. Para interligar dois racks posicionados em cantos diagonalmente opostos, será instalada uma eletrocalha aérea em linha reta acompanhando exatamente a diagonal do piso da sala, além da instalação de piso elevado antiestático cobrindo toda a área da sala (desprezando-se perdas de corte). Sabendo que o metro linear da eletrocalha custa R$ 80,00 e o metro quadrado do piso elevado custa R$ 150,00, o custo total desses dois materiais será:',
     options: [
-      'I e II, apenas.',
-      'II e IV, apenas.',
-      'I, II e III, apenas.',
-      'I, III e IV, apenas.',
-      'I, II, III e IV.',
+      'R$ 16.200,00.',
+      'R$ 17.400,00.',
+      'R$ 17.880,00.',
+      'R$ 18.600,00.',
+      'R$ 19.560,00.',
     ],
-    correctIndex: 2,
+    correctIndex: 1,
     explanation:
-      'Gabarito: C (I, II e III, apenas).\n• I (CORRETA): BitLocker criptografa volumes inteiros (presente no Windows Pro/Enterprise) integrando-se ao chip TPM 2.0.\n• II (CORRETA): Pontos de restauração revertem alterações de sistema, drivers e Registro do Windows preservando documentos pessoais.\n• III (CORRETA): O atalho Ctrl + Shift + Esc abre diretamente o Gerenciador de Tarefas, com monitoramento de desempenho, gestão de processos e aba de Aplicativos de inicialização.\n• IV (INCORRETA): Restauração do Sistema NÃO é ferramenta de backup de arquivos pessoais nem realiza envio automático de pastas para o OneDrive — se o disco falhar fisicamente, os pontos de restauração locais se perdem junto!',
-    tags: ['Windows 11', 'BitLocker', 'Restauração do Sistema', 'Gerenciador de Tarefas'],
+      'Gabarito: B (R$ 17.400,00).\n1. Cálculo da diagonal do retângulo pelo Teorema de Pitágoras:\n   d² = 12² + 9² = 144 + 81 = 225  ⇒  d = √225 = 15 metros.\n   (Triângulo pitagórico 3-4-5 multiplicado por 3: 9-12-15.)\n2. Custo da eletrocalha: 15 m × R$ 80,00 = R$ 1.200,00.\n3. Cálculo da área da sala retangular:\n   A = 12 m × 9 m = 108 m².\n4. Custo do piso elevado: 108 m² × R$ 150,00 = R$ 16.200,00.\n5. Custo total = 1.200,00 + 16.200,00 = R$ 17.400,00.\n• Pegadinha da alternativa A: considera apenas o piso (esquecendo a eletrocalha). Pegadinha da alternativa C: soma 12 + 9 = 21 m em vez de calcular a diagonal por Pitágoras (21 × 80 + 16.200 = 17.880).',
+    tags: ['geometria plana', 'Teorema de Pitágoras', 'área do retângulo'],
   },
   {
     id: 'sim3-q19',
@@ -436,22 +438,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     year: 2026,
     number: 19,
     isOfficial: false,
-    subject: 'nocoes_info',
-    topic: 'inf-windows-web',
-    difficulty: 'intermediario',
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
+    difficulty: 'avancado',
     statement:
-      'Ao acessar o portal administrativo de uma prefeitura por meio de um navegador web moderno utilizando HTTPS, o usuário depara-se com um aviso de segurança informando que o certificado digital do servidor está expirado ou não é confiável. Sobre o funcionamento do HTTPS, dos certificados SSL/TLS e dos navegadores, assinale a alternativa CORRETA.',
+      'Durante uma campanha de digitalização de processos administrativos, uma equipe planejou ampliar sua meta diária em Progressão Aritmética (PA): no 1º dia foram digitalizados 45 processos, no 2º dia foram 53 processos, no 3º dia foram 61 processos, e assim sucessivamente, mantendo-se o mesmo acréscimo diário constante ao longo de 15 dias úteis. Quantos processos serão digitalizados exatamente no 15º dia e qual será o total acumulado de processos digitalizados ao final dos 15 dias, respectivamente?',
     options: [
-      'A presença do protocolo HTTPS e de um certificado digital válido garante que o site está livre de fraudes, golpes de phishing ou códigos maliciosos, dispensando a conferência do endereço na barra do navegador.',
-      'O protocolo HTTPS substitui o TCP pelo UDP na porta padrão 80, eliminando o estabelecimento de conexão para acelerar o carregamento das páginas.',
-      'O navegador valida a autenticidade do certificado digital consultando exclusivamente o arquivo hosts local do sistema operacional, sem envolver Autoridades Certificadoras (CAs).',
-      'Extensões instaladas no navegador executam completamente isoladas da sessão web e jamais conseguem ler dados preenchidos pelo usuário em páginas protegidas por HTTPS.',
-      'O certificado digital SSL/TLS, assinado por uma Autoridade Certificadora confiável, vincula a chave pública do servidor ao seu domínio, permitindo autenticar o servidor e estabelecer um canal criptografado entre o navegador e o servidor.',
+      '165 processos e 1.575 processos.',
+      '149 processos e 1.455 processos.',
+      '157 processos e 1.485 processos.',
+      '165 processos e 1.515 processos.',
+      '157 processos e 1.515 processos.',
     ],
     correctIndex: 4,
     explanation:
-      'Gabarito: E. O certificado digital SSL/TLS emitido por uma CA (Autoridade Certificadora) confiável atesta que determinada chave pública pertence àquele domínio específico, viabilizando a autenticação do servidor e a negociação de chaves de sessão para criptografar o tráfego HTTPS.\nErros das demais:\n• (A) Pegadinha clássica! Sites de phishing também conseguem obter certificados HTTPS válidos; o cadeado protege o canal em trânsito, mas não atesta idoneidade moral do conteúdo.\n• (B) HTTPS utiliza tradicionalmente TCP na porta padrão 443 (porta 80 é HTTP sem criptografia).\n• (C) A validação usa a cadeia de confiança das CAs raiz instaladas no navegador/SO (e listas de revogação CRL/OCSP), não o arquivo hosts.\n• (D) O HTTPS protege os dados em trânsito na rede; extensões maliciosas com permissão no navegador acessam o conteúdo já decifrado na página (DOM).',
-    tags: ['HTTPS', 'SSL/TLS', 'certificado digital', 'navegadores'],
+      'Gabarito: E (157 processos e 1.515 processos).\nTemos uma Progressão Aritmética (PA) com primeiro termo a₁ = 45, razão r = 53 − 45 = 8 e número de termos n = 15.\n1. Termo geral (15º dia):\n   a₁₅ = a₁ + (n − 1) · r\n   a₁₅ = 45 + (15 − 1) × 8 = 45 + 14 × 8 = 45 + 112 = 157 processos.\n2. Soma dos 15 termos:\n   S₁₅ = ((a₁ + a₁₅) × n) / 2\n   S₁₅ = ((45 + 157) × 15) / 2 = (202 × 15) / 2 = 101 × 15 = 1.515 processos.\n• Pegadinha da alternativa A e D: usar n·r em vez de (n − 1)·r leva ao erro 45 + 15 × 8 = 165.',
+    tags: ['sequências numéricas', 'progressão aritmética', 'soma de PA'],
   },
   {
     id: 'sim3-q20',
@@ -460,22 +462,22 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     year: 2026,
     number: 20,
     isOfficial: false,
-    subject: 'nocoes_info',
-    topic: 'inf-windows-web',
-    difficulty: 'intermediario',
+    subject: 'matematica',
+    topic: 'mat-logica',
+    difficulty: 'avancado',
     statement:
-      'Para reforçar a proteção das contas de acesso ao webmail institucional e aos sistemas municipais, o setor de TI habilitou a Autenticação em Dois Fatores (2FA / MFA). De acordo com as boas práticas de segurança da informação, a autenticação multifator exige a combinação de credenciais pertencentes a categorias DISTINTAS de fatores. Assinale a alternativa que apresenta um exemplo legítimo de 2FA.',
+      'Considere verdadeiras as três premissas a seguir sobre a rotina de monitoramento da rede municipal:\n\nP1: Se o firewall detectar invasão (p), então o acesso externo é bloqueado (q) e o alerta sonoro é disparado (r).  [p → (q ∧ r)]\nP2: Se o link principal cair (s), então o firewall não detecta invasão (~p).  [s → ~p]\nP3: O acesso externo NÃO foi bloqueado (~q) ou o alerta sonoro NÃO foi disparado (~r).  [~q ∨ ~r]\n\nCom base exclusivamente nas regras da lógica proposicional clássica, assinale a conclusão que decorre LOGICAMENTE (de forma necessariamente verdadeira) dessas premissas.',
     options: [
-      'Digitar uma senha alfanumérica (algo que o usuário sabe) e informar um código temporário TOTP gerado por um aplicativo autenticador no smartphone cadastrado (algo que o usuário tem).',
-      'Digitar uma senha alfanumérica e, na etapa seguinte, responder a uma pergunta secreta pessoal previamente cadastrada.',
-      'Informar o CPF do servidor e, em seguida, digitar um PIN numérico de seis dígitos memorizado pelo usuário.',
-      'Realizar a leitura da impressão digital e, imediatamente depois, o reconhecimento facial no mesmo dispositivo.',
-      'Inserir o login institucional em uma janela de navegação anônima utilizando uma rede cabeada Ethernet.',
+      'O link principal caiu.',
+      'O link principal não caiu.',
+      'O firewall não detectou invasão.',
+      'O acesso externo não foi bloqueado e o alerta sonoro não foi disparado.',
+      'Se o acesso externo foi bloqueado, então o firewall detectou invasão.',
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Gabarito: A. Os 3 fatores clássicos de autenticação são: (1) Conhecimento — algo que você SABE (senha, PIN, pergunta secreta); (2) Posse — algo que você TEM (smartphone com app autenticador TOTP, token físico, smart card, chave FIDO2); (3) Inerência/Biometria — algo que você É (digital, face, íris).\nApenas (A) combina dois fatores DISTINTOS (conhecimento + posse). Erros: (B) e (C) combinam apenas itens do fator conhecimento; (D) combina apenas dois métodos do fator biometria (inerência); (E) navegação anônima e cabo Ethernet não são fatores de autenticação.',
-    tags: ['2FA', 'MFA', 'autenticação multifator', 'segurança do usuário'],
+      'Gabarito: C (O firewall não detectou invasão).\nDemonstração lógica passo a passo:\n1. P3 fornece: (~q ∨ ~r) = V.\n2. Pela Lei de De Morgan, (~q ∨ ~r) equivale logicamente a ~(q ∧ r). Logo, (q ∧ r) é FALSO.\n3. Em P1, temos a condicional p → (q ∧ r) verdadeira. Como o consequente (q ∧ r) é FALSO, aplica-se Modus Tollens: o antecedente p DEVE ser FALSO. Portanto, ~p ("O firewall não detectou invasão") é NECESSARIAMENTE VERDADEIRA!\n4. Análise das demais alternativas (contraexemplos que tornam P1, P2 e P3 verdadeiras):\n   • A e B: como ~p = V, em P2 (s → V) a proposição s pode ser V ou F sem violar nenhuma premissa (concluir s seria a falácia da afirmação do consequente).\n   • D: com q = V, r = F, p = F, s = F, temos P1 = V, P2 = V e P3 = (F ∨ V) = V, mas (~q ∧ ~r) é FALSO.\n   • E: no mesmo cenário (q = V, r = F, p = F, s = F), a condicional (q → p) é (V → F) = FALSO.',
+    tags: ['lógica proposicional', 'Leis de De Morgan', 'Modus Tollens', 'validade de argumentos'],
   },
 
   // =========================================================================
@@ -492,18 +494,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'esp-arquitetura-hw',
     difficulty: 'avancado',
     statement:
-      'Sobre a Arquitetura de Von Neumann, a Arquitetura de Harvard e o ciclo básico de instruções da CPU, analise as afirmativas a seguir:\n\nI. Na arquitetura de Harvard, instruções e dados ficam armazenados em memórias fisicamente separadas e acessadas por barramentos independentes, permitindo a busca simultânea de uma instrução e de um operando de dados.\nII. O chamado gargalo de Von Neumann decorre do fato de programa (instruções) e dados compartilharem a mesma memória principal e o mesmo barramento externo, limitando a taxa de transferência entre a CPU e a memória.\nIII. No ciclo de instrução (Fetch – Decode – Execute), o registrador PC (Program Counter / Contador de Programa) armazena o endereço da próxima instrução a ser buscada na memória, enquanto o IR (Instruction Register) mantém a instrução atualmente decodificada/executada.\nIV. Na fase de busca (Fetch), a Unidade Lógica e Aritmética (ULA) interpreta o código de operação (opcode) e gera os sinais de controle que coordenam todos os demais componentes do processador.\n\nEstá CORRETO o que se afirma APENAS em:',
+      'No estudo da Arquitetura e Organização de Computadores, a comparação entre os modelos de Von Neumann e Harvard, bem como a dinâmica do ciclo de instrução e dos barramentos internos da CPU, é essencial para compreender limitações de desempenho. Sobre esses conceitos, assinale a alternativa CORRETA.',
     options: [
-      'I e II.',
-      'I, II e III.',
-      'II, III e IV.',
-      'I, III e IV.',
-      'I, II, III e IV.',
+      'Na arquitetura de Von Neumann, instruções e dados residem em memórias fisicamente separadas com barramentos independentes, o que elimina integralmente o chamado “gargalo de Von Neumann”.',
+      'A arquitetura Harvard caracteriza-se por compartilhar um único barramento de dados e endereços para instruções e operandos, impedindo a busca simultânea de uma instrução e de um dado.',
+      'No ciclo clássico Fetch-Decode-Execute, o Registrador de Instrução (IR) armazena exclusivamente o endereço da próxima instrução a ser buscada na memória principal, função idêntica à do Contador de Programa (PC).',
+      'Enquanto a arquitetura de Von Neumann compartilha a mesma memória e o mesmo barramento para instruções e dados — gerando potencial contenção de acesso (gargalo de Von Neumann) —, a arquitetura Harvard utiliza memórias e barramentos separados para instruções e dados, permitindo buscas simultâneas; nos processadores modernos, o nível L1 da cache adota frequentemente organização Harvard modificada (L1i para instruções e L1d para dados).',
+      'A frequência de clock (em Hz) determina isoladamente o desempenho real de qualquer CPU, pois dois processadores com arquiteturas distintas e mesmo clock executam sempre exatamente o mesmo número de instruções por segundo (IPS).',
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation:
-      'Gabarito: B (I, II e III).\n• I (CORRETA): Arquitetura Harvard separa memória/barramento de instruções e de dados (conceito também usado na Cache L1 dividida em L1i e L1d em CPUs modernas).\n• II (CORRETA): Em Von Neumann, instruções e dados dividem a mesma memória e o mesmo barramento, criando o "gargalo de Von Neumann".\n• III (CORRETA): PC (Program Counter) aponta para o endereço da próxima instrução; IR (Instruction Register) guarda a instrução recém-buscada para decodificação.\n• IV (INCORRETA): Quem decodifica o opcode (na fase DECODE, e não Fetch) e emite sinais de controle é a Unidade de Controle (UC), e NÃO a ULA (que executa cálculos lógicos e aritméticos na fase Execute).',
-    tags: ['Von Neumann', 'Harvard', 'ciclo de instrução', 'CPU', 'registradores'],
+      'Gabarito: D.\n• Arquitetura de Von Neumann (programa armazenado): instruções e dados compartilham a mesma memória principal e o mesmo conjunto de barramentos, o que gera contenção entre busca de instruções e transferência de dados ("gargalo de Von Neumann").\n• Arquitetura Harvard: utiliza memórias e barramentos fisicamente separados para instruções e dados, permitindo buscas paralelas; processadores modernos combinam memória principal unificada (Von Neumann) com cache L1 separada (L1i e L1d — arquitetura Harvard modificada).\n• Erros das demais: (A) e (B) invertem Von Neumann e Harvard; (C) o PC (Program Counter) guarda o endereço da próxima instrução, enquanto o IR (Instruction Register) guarda a instrução recém-buscada que está sendo decodificada; (E) desempenho real depende também de IPC/CPI, pipeline, cache, núcleos e arquitetura do conjunto de instruções (ISA), não apenas do clock.',
+    tags: ['arquitetura de computadores', 'Von Neumann', 'Harvard', 'Fetch-Decode-Execute', 'barramentos'],
   },
   {
     id: 'sim3-q22',
@@ -514,20 +516,20 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     isOfficial: false,
     subject: 'especificos',
     topic: 'esp-arquitetura-hw',
-    difficulty: 'intermediario',
+    difficulty: 'avancado',
     statement:
-      'Em relação à hierarquia de memórias e à organização de barramentos em computadores modernos (segundo a literatura clássica de Stallings e Tanenbaum), assinale a alternativa CORRETA.',
+      'Considere um circuito lógico combinacional definido pela expressão booleana:\n\nS = ((A AND B) OR (NOT C)) XOR (NOT (A OR D))\n\nSabendo que as entradas recebem os níveis lógicos A = 1, B = 0, C = 0 e D = 0, qual será o valor lógico da saída S e qual afirmação sobre portas lógicas universais e Álgebra Booleana está CORRETA?',
     options: [
-      'À medida que se desce na hierarquia de memória (dos registradores em direção aos discos rígidos HDD), aumentam a velocidade de acesso e o custo por bit, enquanto diminui a capacidade de armazenamento.',
-      'O barramento de endereços é sempre bidirecional para trafegar instruções entre CPU e memória, enquanto o barramento de dados é estritamente unidirecional, operando apenas no sentido RAM → CPU.',
-      'Um barramento multiplexado caracteriza-se por dedicar linhas físicas exclusivas e permanentes para endereços e outras linhas físicas separadas para dados, evitando compartilhamento temporal.',
-      'Os SSDs NVMe são memórias voláteis com latência inferior à da memória RAM DDR5, razão pela qual eliminaram a necessidade de RAM nos servidores corporativos.',
-      'A memória Cache L1 situa-se mais próxima do núcleo da CPU do que a Cache L3, apresentando menor capacidade, menor tempo de acesso (maior velocidade) e construção baseada em tecnologia SRAM.',
+      'S = 0; e apenas a porta XOR é considerada porta lógica universal na eletrônica digital.',
+      'S = 1; e tanto a porta NAND quanto a porta NOR são portas lógicas universais, capazes de implementar qualquer função booleana (como NOT, AND e OR) de forma isolada.',
+      'S = 0; e, pelo Teorema de De Morgan, a expressão NOT (A OR D) equivale a (NOT A) OR (NOT D).',
+      'S = 1; e, pelo Teorema de De Morgan, a expressão NOT (A OR D) equivale a (NOT A) OR (NOT D).',
+      'S = 0; e as portas AND e OR, usadas sem inversor (NOT), formam um conjunto funcionalmente completo capaz de construir qualquer função booleana.',
     ],
-    correctIndex: 4,
+    correctIndex: 1,
     explanation:
-      'Gabarito: E. Na hierarquia de memória (Registradores > Cache L1 > L2 > L3 > RAM DRAM > SSD > HDD), a Cache L1 é a mais próxima do núcleo, menor, mais rápida e construída com SRAM (memória estática, mais veloz e cara que a DRAM usada na RAM principal).\nErros das demais:\n• (A) Invertido: descendo na hierarquia, DIMINUEM a velocidade e o custo por bit, e AUMENTAM a capacidade e o tempo de acesso.\n• (B) Invertido: o barramento de DADOS é bidirecional (leitura e escrita); o barramento de ENDEREÇOS é unidirecional a partir da CPU (salvo em operações específicas de DMA).\n• (C) Essa é a definição de barramento DEDICADO; o MULTIPLEXADO compartilha as mesmas linhas físicas para dados e endereços em tempos distintos.\n• (D) SSDs NVMe são memórias NÃO voláteis (flash NAND) e muito mais lentos (microssegundos) que a RAM DDR5 (nanossegundos).',
-    tags: ['hierarquia de memória', 'cache L1/L2/L3', 'SRAM', 'barramentos', 'dedicado vs multiplexado'],
+      'Gabarito: B (S = 1; NAND e NOR são portas universais).\nAvaliação passo a passo com A = 1, B = 0, C = 0 e D = 0:\n1. A AND B = 1 AND 0 = 0.\n2. NOT C = NOT 0 = 1.\n3. (A AND B) OR (NOT C) = 0 OR 1 = 1.\n4. A OR D = 1 OR 0 = 1.\n5. NOT (A OR D) = NOT 1 = 0. (Pelo Teorema de De Morgan: NOT(A OR D) = (NOT A) AND (NOT D) = 0 AND 1 = 0.)\n6. S = 1 XOR 0 = 1 (a porta XOR retorna 1 quando as entradas são diferentes).\n• Propriedade das portas universais: apenas NAND e NOR são individualmente funcionalmente completas (universais), pois conseguem sintetizar NOT, AND, OR e qualquer circuito combinacional.\n• Erros das demais: (A) XOR não é universal; (C) e (D) erram De Morgan — o correto é (NOT A) AND (NOT D); (E) AND + OR sem NOT é conjunto monótono (não gera inversão NOT).',
+    tags: ['lógica digital', 'portas lógicas', 'álgebra booleana', 'De Morgan', 'NAND e NOR'],
   },
   {
     id: 'sim3-q23',
@@ -537,21 +539,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 23,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-so-windows',
-    difficulty: 'avancado',
+    topic: 'esp-manutencao-perifericos',
+    difficulty: 'intermediario',
     statement:
-      'Considere os conceitos fundamentais de arquitetura e gerenciamento interno de Sistemas Operacionais modernos:\n\nI. Na arquitetura microkernel (micronúcleo), apenas funções essenciais (como IPC, escalonamento básico e gerenciamento mínimo de memória) executam em modo núcleo, enquanto drivers e sistemas de arquivos rodam como processos em modo usuário, aumentando o isolamento contra falhas.\nII. Na memória virtual com paginação, o espaço de endereçamento lógico de um processo é dividido em blocos de tamanho fixo chamados páginas, mapeados pela MMU em blocos correspondentes da memória física chamados quadros (frames).\nIII. Para que ocorra deadlock (impasse), basta que exista a condição de exclusão mútua entre dois processos disputando um mesmo recurso, não sendo necessárias outras condições simultâneas.\nIV. O fenômeno de thrashing (hiperpaginação) ocorre quando o sistema passa mais tempo realizando trocas constantes de páginas entre a RAM e o disco (page faults) do que executando instruções úteis dos processos.\n\nEstão CORRETAS as afirmativas:',
+      'Durante a implantação de novas estações de trabalho com Windows 11 em uma repartição pública, o técnico de suporte precisa configurar o firmware da placa-mãe, o esquema de particionamento de um SSD NVMe de 4 TB e os recursos de inicialização segura. Assinale a alternativa CORRETA a respeito de UEFI, GPT/MBR, Secure Boot, TPM 2.0 e diagnóstico de inicialização.',
     options: [
-      'I e II, apenas.',
-      'I e III, apenas.',
-      'II, III e IV, apenas.',
-      'I, II e IV, apenas.',
-      'I, II, III e IV.',
+      'O esquema de particionamento MBR (Master Boot Record) suporta discos rígidos de até 16 TB e permite a criação de até 128 partições primárias sem necessidade de partição estendida.',
+      'O recurso Secure Boot do firmware UEFI criptografa integralmente os arquivos do usuário na partição de dados, substituindo o BitLocker e dispensando o módulo TPM 2.0.',
+      'O firmware BIOS Legacy executa nativamente em modo de 64 bits com interface gráfica e suporte a mouse, enquanto a UEFI opera exclusivamente em modo real de 16 bits limitado a 1 MB de endereçamento inicial.',
+      'Caso o equipamento emita sequência contínua de bipes de erro durante o POST (Power-On Self-Test) sem exibir imagem no monitor, a causa mais provável é falha de configuração no serviço DHCP da rede local.',
+      'A combinação de firmware UEFI com tabela de partições GPT (GUID Partition Table) supera o limite aproximado de 2 TB do MBR, oferece redundância da tabela de partições no final do disco e permite habilitar o Secure Boot (validação criptográfica das assinaturas do carregador de boot) em conjunto com o TPM 2.0 (coprocessador criptográfico exigido nativamente pelo Windows 11 para proteção de chaves e integridade da plataforma).',
     ],
-    correctIndex: 3,
+    correctIndex: 4,
     explanation:
-      'Gabarito: D (I, II e IV, apenas).\n• I (CORRETA): No microkernel (diferente do núcleo monolítico, onde quase tudo roda em modo núcleo num único espaço de endereço), serviços rodam em modo usuário, isolando falhas de drivers.\n• II (CORRETA): Paginação divide memória lógica em páginas (pages) e memória física em quadros (frames), com tradução pela MMU (apoiada pela Tabela de Páginas e TLB).\n• III (INCORRETA): Para haver deadlock, as QUATRO condições de Coffman devem ocorrer SIMULTANEAMENTE: (1) exclusão mútua, (2) posse e espera, (3) não preempção e (4) espera circular.\n• IV (CORRETA): Thrashing (hiperpaginação) degrada drasticamente o desempenho porque a CPU fica presa tratando faltas de página (page faults) contínuas entre RAM e área de troca (swap/pagefile).',
-    tags: ['arquitetura de SO', 'microkernel', 'paginação', 'memória virtual', 'deadlock', 'thrashing'],
+      'Gabarito: E.\n• UEFI + GPT: a tabela GPT suporta discos muito superiores a 2 TB (até bilhões de TB teóricos), até 128 partições primárias no Windows e armazena cópia de segurança do cabeçalho/tabela no final do disco (além de verificação CRC32).\n• Secure Boot: recurso da UEFI que verifica assinaturas digitais do bootloader/firmware antes do carregamento do SO, bloqueando rootkits/bootkits não assinados.\n• TPM 2.0 (Trusted Platform Module): módulo criptográfico de hardware (ou fTPM no processador) usado para armazenamento seguro de chaves (BitLocker, Windows Hello) e requisito oficial do Windows 11.\n• Erros das demais: (A) MBR limita-se a ~2 TB e no máximo 4 partições primárias (ou 3 primárias + 1 estendida); (B) Secure Boot não criptografa disco (isso é papel do BitLocker); (C) inverteu BIOS Legacy (16 bits) com UEFI (32/64 bits); (D) bipes no POST indicam falha crítica de hardware (RAM, vídeo, CPU, placa-mãe) antes mesmo de qualquer acesso à rede/DHCP.',
+    tags: ['UEFI', 'BIOS', 'GPT e MBR', 'Secure Boot', 'TPM 2.0', 'POST'],
   },
   {
     id: 'sim3-q24',
@@ -561,21 +563,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 24,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-redes-protocolos',
-    difficulty: 'intermediario',
+    topic: 'esp-so-windows',
+    difficulty: 'avancado',
     statement:
-      'No Modelo de Referência OSI (ISO/IEC 7498), durante o encapsulamento dos dados enviados pela rede, cada camada acrescenta informações de controle próprias e adota uma denominação específica para sua Unidade de Dados de Protocolo (PDU — Protocol Data Unit).\n\nAssinale a alternativa que apresenta a sequência CORRETA das PDUs correspondentes às Camadas 4 (Transporte), 3 (Rede), 2 (Enlace de Dados) e 1 (Física), nessa exata ordem (de cima para baixo):',
+      'No contexto da arquitetura interna de Sistemas Operacionais modernos, analise as afirmativas abaixo:\n\nI. Em uma arquitetura de kernel monolítico, os principais serviços do sistema — como escalonamento de processos, gerenciamento de memória, sistemas de arquivos e drivers de dispositivos — executam no mesmo espaço de endereçamento em modo núcleo (kernel mode), favorecendo alto desempenho na comunicação interna, mas aumentando o impacto de falhas em módulos do núcleo.\nII. No algoritmo de escalonamento Round-Robin (alternância circular), cada processo na fila de prontos recebe uma fatia fixa de tempo de CPU (quantum); caso não finalize nesse intervalo, sofre preempção e retorna ao final da fila, promovendo compartilhamento justo em sistemas de tempo compartilhado.\nIII. O fenômeno conhecido como thrashing (hiperpaginação) ocorre quando há excesso de memória RAM livre e o sistema operacional reduz drasticamente o número de faltas de página (page faults), maximizando o aproveitamento útil da CPU.\n\nEstá CORRETO o que se afirma APENAS em:',
     options: [
-      'Segmento – Pacote – Quadro – Bits',
-      'Dados – Segmento – Pacote – Quadro',
-      'Pacote – Segmento – Bits – Quadro',
-      'Quadro – Pacote – Segmento – Bits',
-      'Bits – Quadro – Pacote – Segmento',
+      'I e II.',
+      'I e III.',
+      'II e III.',
+      'I, apenas.',
+      'I, II e III.',
     ],
     correctIndex: 0,
     explanation:
-      'Gabarito: A (Segmento – Pacote – Quadro – Bits).\nTabela completa das PDUs no Modelo OSI:\n• Camadas 7, 6 e 5 (Aplicação, Apresentação e Sessão) → Dados\n• Camada 4 (Transporte) → Segmento (no TCP) ou Datagrama (no UDP)\n• Camada 3 (Rede) → Pacote\n• Camada 2 (Enlace de Dados) → Quadro (Frame)\n• Camada 1 (Física) → Bits\nAtenção à pegadinha da opção E, que listou na ordem inversa (de baixo para cima, da Camada 1 para a Camada 4)!',
-    tags: ['Modelo OSI', 'PDU', 'encapsulamento', 'camadas de rede'],
+      'Gabarito: A (I e II).\n• Afirmativa I (CORRETA): descreve exatamente o kernel monolítico (como o Linux), no qual drivers, sistemas de arquivos e gerência de memória compartilham o espaço privilegiado do kernel — oferecendo chamadas rápidas, porém maior risco de pane geral em falhas de módulos (ao contrário do microkernel, que isola serviços em modo usuário comunicando-se via IPC).\n• Afirmativa II (CORRETA): o escalonador Round-Robin é preemptivo e utiliza um quantum de tempo para alternar processos na fila circular, evitando inanição (starvation) e garantindo boa responsividade interativa (diferentemente do FIFO/FCFS puro, que é não preemptivo).\n• Afirmativa III (INCORRETA): thrashing (hiperpaginação) é exatamente o oposto — ocorre por FALTA de memória RAM física frente ao conjunto ativo de páginas dos processos, disparando excessivas faltas de página e trocas constantes com o disco (swap/paginação), o que derruba drasticamente o aproveitamento útil da CPU.',
+    tags: ['sistemas operacionais', 'kernel monolítico', 'Round-Robin', 'memória virtual', 'thrashing'],
   },
   {
     id: 'sim3-q25',
@@ -585,21 +587,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 25,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-redes-protocolos',
+    topic: 'esp-linux-licencas',
     difficulty: 'avancado',
     statement:
-      'Na Camada de Transporte da pilha TCP/IP, os protocolos TCP e UDP atendem a perfis distintos de aplicações. Sobre o estabelecimento de conexão TCP (three-way handshake) e as diferenças entre TCP e UDP, assinale a alternativa CORRETA.',
+      'Um técnico de suporte administra servidores Linux (Ubuntu Server) em uma Prefeitura e executa rotinas via terminal Bash, além de avaliar licenças de software livre para sistemas internos. Assinale a alternativa CORRETA.',
     options: [
-      'O protocolo UDP realiza um handshake de duas vias (SYN e ACK) antes de transmitir datagramas, garantindo entrega ordenada e retransmissão automática em caso de perdas.',
-      'O protocolo TCP possui cabeçalho mínimo menor que o do UDP (8 bytes contra 20 bytes), razão pela qual é preferido em chamadas VoIP e transmissões ao vivo sensíveis à latência.',
-      'No three-way handshake do TCP, o cliente envia um segmento SYN, o servidor responde com SYN-ACK e o cliente conclui a abertura da conexão enviando ACK, proporcionando comunicação orientada à conexão, confiável e com controle de fluxo.',
-      'O encerramento gracioso de uma conexão TCP utiliza exclusivamente mensagens ICMP Echo Reply para liberar as portas de origem e destino.',
-      'O mecanismo de janela deslizante (sliding window) do TCP tem como finalidade principal traduzir endereços IP privados em públicos nos roteadores de borda.',
+      'O comando "ps aux | grep nginx > status.log" acrescenta (anexa) a saída filtrada ao final do arquivo status.log, preservando integralmente o conteúdo anterior desse arquivo.',
+      'O comando "systemctl status apache2" reinicia imediatamente o daemon do servidor web Apache e desabilita sua inicialização automática no boot.',
+      'No comando "ps aux | grep -i sshd >> auditoria.txt", o operador pipe (|) direciona a saída padrão (stdout) de ps aux para a entrada padrão (stdin) de grep, enquanto o operador >> anexa as linhas filtradas (sem diferenciar maiúsculas de minúsculas) ao final de auditoria.txt; quanto às licenças, a GNU GPL adota o princípio de copyleft (exigindo que obras derivadas distribuídas mantenham a mesma licença aberta), ao passo que licenças permissivas como MIT e BSD permitem incorporar o código em softwares proprietários sem impor abertura do código derivado.',
+      'O comando "kill -9 1420" envia o sinal SIGTERM ao processo de PID 1420, permitindo que a aplicação salve arquivos temporários e encerre sua execução de forma graciosa antes de ser finalizada.',
+      'A licença MIT impõe copyleft forte, proibindo o uso comercial do código-fonte e obrigando toda modificação interna em um órgão público a ser publicada sob a licença GPLv3.',
     ],
     correctIndex: 2,
     explanation:
-      'Gabarito: C. O TCP estabelece conexão confiável mediante o aperto de mão em três vias (3-way handshake): Cliente → SYN → Servidor → SYN-ACK → Cliente → ACK, além de oferecer controle de erro (retransmissão), ordenação, controle de fluxo (janela deslizante) e controle de congestionamento.\nErros das demais:\n• (A) UDP é NÃO orientado à conexão (sem handshake, sem garantia de entrega ou ordem).\n• (B) Invertido: o cabeçalho fixo do UDP tem 8 bytes e o cabeçalho mínimo do TCP tem 20 bytes; por isso VoIP/streaming em tempo real costumam preferir UDP.\n• (D) O encerramento gracioso do TCP usa flags FIN e ACK (4-way handshake), não ICMP.\n• (E) Janela deslizante faz controle de fluxo (evita estourar o buffer do receptor); tradução de IP privado para público é função do NAT.',
-    tags: ['TCP', 'UDP', 'three-way handshake', 'Camada de Transporte'],
+      'Gabarito: C.\n• Pipes e redirecionamento: "|" (pipe) conecta stdout do comando à esquerda ao stdin do comando à direita; "grep -i" filtra ignorando caixa (case-insensitive); ">>" anexa (append) ao final do arquivo sem apagar o conteúdo anterior (ao passo que ">" sobrescreve/trunca o arquivo).\n• Licenças: GNU GPL = copyleft forte (obras derivadas distribuídas devem preservar a licença GPL e o código-fonte aberto); MIT e BSD = licenças permissivas (permitem fechamento/uso proprietário mantendo avisos de direitos autorais).\n• Erros das demais: (A) ">" sobrescreve o arquivo (para anexar é ">>"); (B) "systemctl status" apenas exibe o estado do serviço (reiniciar = restart; desabilitar no boot = disable); (D) "kill -9" envia SIGKILL (término forçado imediato pelo kernel, não capturável), enquanto SIGTERM é o sinal padrão -15; (E) MIT é permissiva e permite uso comercial.',
+    tags: ['Linux', 'pipes e redirecionamento', 'grep', 'kill', 'systemctl', 'licenças GPL e MIT'],
   },
   {
     id: 'sim3-q26',
@@ -609,21 +611,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 26,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-ip-cidr-cabeamento',
+    topic: 'inf-office',
     difficulty: 'avancado',
     statement:
-      'Um técnico de suporte recebeu o endereço IPv4 192.168.40.75/27 para configurar uma estação de trabalho em uma nova sub-rede departamental.\n\nConsiderando o endereçamento CIDR aplicado, assinale a alternativa que apresenta, correta e respectivamente: a máscara de sub-rede em notação decimal, o endereço de rede, o endereço de broadcast e a quantidade de endereços UTILIZÁVEIS para hosts nessa sub-rede.',
+      'Considere uma planilha do Microsoft Excel / LibreOffice Calc (em português) utilizada pela equipe de suporte para avaliar índices mensais de SLA (%):\n\n• Célula A1: 80  (Meta mínima de SLA)\n• Célula B2: 75 | Célula B3: 85 | Célula B4: 90 | Célula B5: 70\n\nNa célula C2 foi inserida a seguinte fórmula:\n=SE(E(MÉDIA(B2:B5)>=$A$1; CONT.SE(B2:B5; ">="&$A$1)>=3); "APROVADO"; SE(MÉDIA(B2:B5)>=$A$1; "EM OBSERVAÇÃO"; "REPROVADO"))\n\nAssinale a alternativa que indica CORRETAMENTE o resultado exibido em C2 e o comportamento das referências caso essa fórmula seja copiada da célula C2 para a célula D4.',
     options: [
-      '255.255.255.240 | 192.168.40.64 | 192.168.40.79 | 14 hosts',
-      '255.255.255.224 | 192.168.40.64 | 192.168.40.95 | 30 hosts',
-      '255.255.255.224 | 192.168.40.64 | 192.168.40.95 | 32 hosts',
-      '255.255.255.192 | 192.168.40.64 | 192.168.40.127 | 62 hosts',
-      '255.255.255.224 | 192.168.40.32 | 192.168.40.63 | 30 hosts',
+      'APROVADO; e a referência $A$1 altera-se para $B$3.',
+      'EM OBSERVAÇÃO; e a referência $A$1 permanece inalterada ($A$1), enquanto o intervalo relativo B2:B5 ajusta-se para C4:C7.',
+      'REPROVADO; e a referência $A$1 permanece inalterada ($A$1), enquanto o intervalo B2:B5 permanece B2:B5.',
+      'EM OBSERVAÇÃO; e a referência $A$1 altera-se para A3, pois o símbolo $ fixa exclusivamente a coluna.',
+      'APROVADO; e a referência $A$1 permanece inalterada ($A$1), enquanto B2:B5 ajusta-se para C4:C7.',
     ],
     correctIndex: 1,
     explanation:
-      'Gabarito: B (255.255.255.224 | 192.168.40.64 | 192.168.40.95 | 30 hosts).\nResolução CIDR passo a passo para /27:\n1) Bits de host = 32 − 27 = 5 bits.\n2) Máscara decimal: 27 bits "1" = 8 + 8 + 8 + 3 → 4º octeto = 11100000₂ = 128 + 64 + 32 = 224 → 255.255.255.224.\n3) Tamanho do bloco (total de IPs por sub-rede) = 2⁵ = 32. Sub-redes de 32 em 32 no 4º octeto:\n   • .0 a .31\n   • .32 a .63\n   • .64 a .95  ← contém o IP .75!\n   • .96 a .127\n4) Logo: Endereço de Rede = 192.168.40.64; Broadcast = 192.168.40.95.\n5) Hosts utilizáveis = 2⁵ − 2 = 32 − 2 = 30 hosts (de .65 até .94).\n(Pegadinha em C: 32 é o total de endereços, mas o enunciado pediu UTILIZÁVEIS para hosts — sempre desconte rede e broadcast!)',
-    tags: ['CIDR', 'sub-redes', 'IPv4', 'máscara de sub-rede', 'broadcast'],
+      'Gabarito: B (EM OBSERVAÇÃO; $A$1 permanece fixa e B2:B5 vira C4:C7).\nRastreamento rigoroso da fórmula:\n1. MÉDIA(B2:B5) = (75 + 85 + 90 + 70) / 4 = 320 / 4 = 80.\n2. CONT.SE(B2:B5; ">="&$A$1) conta quantas células em B2:B5 são ≥ 80:\n   • B2 = 75 (não) | B3 = 85 (sim) | B4 = 90 (sim) | B5 = 70 (não) → total = 2.\n3. Função E(...):\n   • Condição 1: 80 >= 80 → VERDADEIRO.\n   • Condição 2: 2 >= 3 → FALSO.\n   • E(VERDADEIRO; FALSO) → FALSO.\n4. Como o teste do primeiro SE é FALSO, avalia-se o segundo SE:\n   • MÉDIA(B2:B5) >= $A$1 → 80 >= 80 → VERDADEIRO → retorna "EM OBSERVAÇÃO".\n5. Cópia de C2 para D4 (+1 coluna, +2 linhas):\n   • $A$1 é referência ABSOLUTA (coluna e linha travadas com $) → permanece $A$1.\n   • B2:B5 é referência RELATIVA → desloca +1 coluna (B→C) e +2 linhas (2→4, 5→7) → torna-se C4:C7.',
+    tags: ['Excel', 'LibreOffice Calc', 'SE aninhado', 'CONT.SE', 'MÉDIA', 'referência absoluta'],
   },
   {
     id: 'sim3-q27',
@@ -633,21 +635,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 27,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-ip-cidr-cabeamento',
+    topic: 'inf-windows-web',
     difficulty: 'intermediario',
     statement:
-      'Para contornar a escassez de endereços IPv4 públicos, redes internas empregam blocos de endereços privados padronizados pela RFC 1918 combinados com tradução de endereços (NAT/PAT). Assinale a alternativa em que TODOS os endereços listados pertencem às faixas privadas da RFC 1918 e que descreve corretamente o funcionamento do PAT (Port Address Translation / NAT Overload).',
+      'Ao prestar suporte a portais institucionais e clientes de correio eletrônico corporativo, o Técnico de Suporte em Informática interpreta códigos de status HTTP, certificados digitais HTTPS/TLS e portas seguras de e-mail. Assinale a alternativa CORRETA.',
     options: [
-      '10.25.0.1, 172.32.10.5 e 192.168.1.10; o PAT permite que múltiplos hosts privados compartilhem um único IP público diferenciando cada sessão por números de porta TCP/UDP.',
-      '10.0.0.10, 169.254.10.2 e 192.168.0.1; o PAT exige mapeamento estático 1-para-1 entre cada endereço privado e um endereço IP público exclusivo.',
-      '10.1.1.1, 172.15.0.2 e 192.168.10.1; o PAT opera exclusivamente na Camada Física, convertendo endereços MAC em endereços IP públicos.',
-      '127.0.0.1, 172.16.0.1 e 192.169.0.1; o PAT substitui o protocolo DNS para resolver nomes de domínio em endereços IP internos.',
-      '10.120.4.5, 172.20.15.8 e 192.168.254.1; o PAT permite que vários dispositivos privados compartilhem simultaneamente um mesmo IP público, diferenciando as sessões por números de porta da camada de transporte.',
+      'O código de status HTTP 403 Forbidden indica que o recurso solicitado não existe no servidor (URL inexistente), ao passo que o código 503 Service Unavailable indica redirecionamento permanente para outra URL.',
+      'O protocolo HTTPS protege apenas a linha de endereço (URL), mantendo cabeçalhos, cookies e corpo das requisições HTTP em texto claro, e opera na porta padrão TCP 80.',
+      'Para recepção segura de e-mails mantendo as mensagens sincronizadas nas pastas do servidor, recomenda-se configurar POP3S na porta TCP 25, enquanto o envio autenticado com STARTTLS utiliza a porta TCP 110.',
+      'No protocolo HTTP, o status 401 Unauthorized indica ausência ou invalidade de credenciais de autenticação, 403 Forbidden indica que o servidor recusou a autorização de acesso ao recurso e 500 Internal Server Error sinaliza erro interno no servidor; já no correio eletrônico seguro, utilizam-se tipicamente as portas TCP 587 (SMTP Submission com STARTTLS) ou 465 (SMTPS implícito) para envio, 993 para IMAPS e 995 para POP3S.',
+      'O código HTTP 301 Moved Permanently representa falha crítica no navegador causada por certificado digital TLS expirado, exigindo obrigatoriamente a limpeza do cache DNS local para ser solucionada.',
     ],
-    correctIndex: 4,
+    correctIndex: 3,
     explanation:
-      'Gabarito: E. As 3 faixas privadas oficiais da RFC 1918 são:\n• 10.0.0.0/8 (10.0.0.0 até 10.255.255.255)\n• 172.16.0.0/12 (172.16.0.0 até 172.31.255.255)\n• 192.168.0.0/16 (192.168.0.0 até 192.168.255.255)\nTodos os IPs em (E) respeitam essas faixas, e o PAT (NAPT / NAT com sobrecarga) multiplexa muitos hosts privados atrás de um único IP público usando portas TCP/UDP.\nPegadinhas nas demais: (A) 172.32.10.5 é público (ultrapassa 172.31); (B) 169.254.10.2 é APIPA/link-local (RFC 3927) e 1-para-1 é NAT estático; (C) 172.15.0.2 é público (abaixo de 172.16) e PAT atua nas camadas 3 e 4; (D) 127.0.0.1 é loopback e 192.169.0.1 é público.',
-    tags: ['NAT', 'PAT', 'RFC 1918', 'IPv4 privado'],
+      'Gabarito: D.\n• Códigos HTTP essenciais: 200 OK (sucesso); 301 Moved Permanently (redirecionamento permanente); 401 Unauthorized (falha/ausência de autenticação); 403 Forbidden (acesso proibido/sem autorização); 404 Not Found (recurso inexistente); 500 Internal Server Error (erro interno do servidor); 503 Service Unavailable (serviço temporariamente indisponível/sobrecarregado).\n• Portas seguras de e-mail: envio autenticado SMTP Submission (STARTTLS) = TCP 587; SMTPS implícito = TCP 465; IMAPS (sincronização no servidor sobre TLS) = TCP 993; POP3S (download sobre TLS) = TCP 995.\n• Erros das demais: (A) confundiu 403 com 404 e 503 com 301; (B) HTTPS (TCP 443) cifra toda a camada HTTP sobre TLS; (C) 25 é SMTP relay e 110 é POP3 sem criptografia; (E) 301 é redirecionamento permanente, sem relação com certificado expirado.',
+    tags: ['HTTP', 'códigos de status', 'HTTPS e TLS', 'e-mail', 'portas seguras'],
   },
   {
     id: 'sim3-q28',
@@ -658,20 +660,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     isOfficial: false,
     subject: 'especificos',
     topic: 'esp-redes-protocolos',
-    difficulty: 'avancado',
+    difficulty: 'intermediario',
+    diagram: 'osi-layers',
     statement:
-      'Nos roteadores de redes corporativas e da Internet, protocolos de roteamento dinâmico determinam automaticamente os melhores caminhos até redes de destino. Analise as descrições a seguir:\n\nI. Protocolo de roteamento externo (EGP) baseado em vetor de caminhos (path-vector), responsável pelo roteamento entre Sistemas Autônomos (AS) na Internet, operando sobre TCP na porta 179.\nII. Protocolo de roteamento interno (IGP) baseado em estado de enlace (link-state), que aplica o algoritmo de Dijkstra (SPF) para calcular o menor caminho considerando o custo (largura de banda) dos enlaces.\nIII. Protocolo de roteamento interno (IGP) baseado em vetor de distância (distance-vector), que utiliza a contagem de saltos (hop count) como métrica, com limite máximo de 15 saltos válidos (16 indica rede inalcançável).\n\nOs itens I, II e III descrevem, respectivamente, os protocolos:',
+      'De acordo com o Modelo de Referência OSI (ISO/IEC 7498) e sua correlação com a arquitetura TCP/IP, analise as associações entre camadas, unidades de dados (PDUs) e mecanismos de rede:\n\nI. Camada 2 (Enlace de Dados): opera com quadros (frames), endereçamento físico MAC e mecanismos de detecção de erros na transmissão enlace a enlace, como o CRC (Cyclic Redundancy Check).\nII. Camada 3 (Rede): opera com pacotes (datagramas), endereçamento lógico (IPv4/IPv6) e roteamento para encaminhar dados entre redes distintas.\nIII. Camada 4 (Transporte): responsável pela comunicação fim a fim entre processos (portas), abrangendo tanto o TCP (orientado à conexão, com controle de fluxo, congestionamento e retransmissão confiável) quanto o UDP (não orientado à conexão, sem garantia de entrega ordenada e de menor sobrecarga).\nIV. Camada 1 (Física): realiza a criptografia de sessão TLS e o controle de diálogo entre aplicações finais.\n\nEstá CORRETO o que se afirma APENAS em:',
     options: [
-      'OSPF – BGP – RIP',
-      'RIP – OSPF – BGP',
-      'BGP – RIP – OSPF',
-      'BGP – OSPF – RIP',
-      'OSPF – RIP – BGP',
+      'I, II e III.',
+      'I e II, apenas.',
+      'II, III e IV.',
+      'I, III e IV.',
+      'I, II, III e IV.',
     ],
-    correctIndex: 3,
+    correctIndex: 0,
     explanation:
-      'Gabarito: D (BGP – OSPF – RIP).\n• I — BGP (Border Gateway Protocol): principal protocolo EGP da Internet, conecta Sistemas Autônomos (AS), usa vetor de caminhos (path-vector) e porta TCP 179.\n• II — OSPF (Open Shortest Path First): protocolo IGP link-state (estado de enlace), constrói o mapa completo da área e aplica o algoritmo de Dijkstra usando o custo baseado na largura de banda.\n• III — RIP (Routing Information Protocol): protocolo IGP distance-vector (algoritmo Bellman-Ford), métrica por saltos (máximo 15; 16 = infinito/inalcançável), usa UDP porta 520.',
-    tags: ['roteamento', 'OSPF', 'RIP', 'BGP', 'Camada de Rede'],
+      'Gabarito: A (I, II e III).\n• I (CORRETA): a Camada 2 (Enlace) encapsula pacotes em quadros (frames), utiliza endereços MAC (48 bits) e aplica detecção de erros por CRC (FCS — Frame Check Sequence no Ethernet).\n• II (CORRETA): a Camada 3 (Rede) realiza endereçamento lógico (IP) e roteamento de pacotes entre redes distintas.\n• III (CORRETA): a Camada 4 (Transporte) multiplexa processos por portas, oferecendo entrega confiável e ordenada via TCP ou entrega rápida sem conexão via UDP.\n• IV (INCORRETA): a Camada 1 (Física) trata exclusivamente da transmissão de bits brutos (sinais elétricos, ópticos ou eletromagnéticos, conectores e modulação). Criptografia e controle de diálogo relacionam-se às camadas superiores (Apresentação/Sessão/Aplicação), nunca à Camada Física.',
+    tags: ['Modelo OSI', 'CRC', 'Camada de Enlace', 'TCP e UDP', 'roteamento'],
   },
   {
     id: 'sim3-q29',
@@ -681,21 +684,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 29,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-redes-protocolos',
+    topic: 'esp-ip-cidr-cabeamento',
     difficulty: 'avancado',
     statement:
-      'Na Camada de Enlace de Dados, algoritmos de detecção e correção de erros protegem os quadros contra ruídos eletromagnéticos no meio físico. Comparando Bit de Paridade simples, CRC (Cyclic Redundancy Check) e Código de Hamming, assinale a alternativa CORRETA.',
+      'Um servidor da rede municipal recebeu o endereço IPv4 172.16.21.130/22 em notação CIDR. Considerando a máscara de sub-rede associada a esse prefixo, assinale a alternativa que apresenta CORRETAMENTE o endereço de rede, o endereço de broadcast e a quantidade máxima de endereços válidos disponíveis para hosts nessa sub-rede.',
     options: [
-      'O CRC utiliza divisão polinomial em aritmética módulo 2 para gerar uma sequência de verificação altamente eficaz na detecção de erros — inclusive erros em rajada —, sendo amplamente empregado no campo FCS de quadros Ethernet.',
-      'O Bit de Paridade simples é capaz de detectar e corrigir automaticamente qualquer rajada de erros de até 16 bits consecutivos em um quadro Ethernet.',
-      'O Código de Hamming atua exclusivamente na detecção de erros, sendo incapaz de corrigir a inversão de um único bit sem solicitar retransmissão ao transmissor.',
-      'Tanto o CRC quanto o Bit de Paridade operam exclusivamente na Camada de Aplicação com a finalidade de criptografar dados contra interceptação.',
-      'Na verificação por paridade par, quando o bloco de dados original já possui uma quantidade par de bits 1, o bit de paridade acrescentado deve receber o valor 1.',
+      'Rede 172.16.21.0, broadcast 172.16.21.255 e 254 hosts válidos.',
+      'Rede 172.16.20.0, broadcast 172.16.24.255 e 1.024 hosts válidos.',
+      'Rede 172.16.20.0, broadcast 172.16.22.255 e 510 hosts válidos.',
+      'Rede 172.16.16.0, broadcast 172.16.23.255 e 2.046 hosts válidos.',
+      'Rede 172.16.20.0, broadcast 172.16.23.255 e 1.022 hosts válidos.',
     ],
-    correctIndex: 0,
+    correctIndex: 4,
     explanation:
-      'Gabarito: A. O CRC (Verificação de Redundância Cíclica) trata a sequência de bits como polinômio, realiza divisão módulo 2 (XOR) por um polinômio gerador e anexa o resto no campo FCS (Frame Check Sequence) dos quadros Ethernet, detectando com altíssima eficácia inclusive erros em rajada.\nErros das demais:\n• (B) Bit de paridade simples NÃO corrige erros e falha sempre que um número PAR de bits é invertido.\n• (C) O Código de Hamming é justamente um código CORRETOR de erros (FEC), capaz de corrigir automaticamente erros de 1 bit sem retransmissão!\n• (D) Operam na Camada de Enlace para integridade contra ruído, não criptografia na Aplicação.\n• (E) Na paridade par, o total de bits 1 (dados + bit de paridade) deve ser PAR; se já há quantidade par de 1s, o bit de paridade deve ser 0.',
-    tags: ['CRC', 'paridade', 'Código de Hamming', 'detecção de erros', 'Camada de Enlace'],
+      'Gabarito: E (Rede 172.16.20.0, broadcast 172.16.23.255 e 1.022 hosts válidos).\nCálculo CIDR passo a passo para 172.16.21.130/22:\n1. Máscara /22 (22 bits "1" e 10 bits "0"):\n   11111111.11111111.11111100.00000000 = 255.255.252.0.\n2. Passo (bloco) no 3º octeto: 256 − 252 = 4.\n   Os blocos /22 variam de 4 em 4 no 3º octeto: 0, 4, 8, 12, 16, 20, 24...\n3. Como o 3º octeto do host é 21, ele pertence ao bloco que começa em 20 e termina em 23 (pois o próximo começa em 24):\n   • Operação AND no 3º octeto: 21 (00010101) AND 252 (11111100) = 20 (00010100).\n   • Endereço de rede: 172.16.20.0\n   • Primeiro host válido: 172.16.20.1\n   • Último host válido: 172.16.23.254\n   • Endereço de broadcast: 172.16.23.255\n4. Total de hosts válidos com h = 32 − 22 = 10 bits de host:\n   2¹⁰ − 2 = 1.024 − 2 = 1.022 hosts válidos (descontam-se o endereço de rede e o de broadcast).',
+    tags: ['IPv4', 'CIDR', 'sub-redes', 'máscara de rede', 'broadcast'],
   },
   {
     id: 'sim3-q30',
@@ -706,20 +709,20 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     isOfficial: false,
     subject: 'especificos',
     topic: 'esp-redes-protocolos',
-    difficulty: 'intermediario',
+    difficulty: 'avancado',
     statement:
-      'Quando um computador em uma rede local Ethernet precisa enviar um pacote IPv4 para outro equipamento na mesma sub-rede, conhecendo apenas o IP de destino mas desconhecendo seu endereço físico (MAC), qual protocolo é acionado e como ocorre essa resolução? Além disso, qual protocolo auxiliar da Camada de Rede é utilizado por ferramentas como ping e traceroute para enviar mensagens de diagnóstico e erro (como Time Exceeded e Destination Unreachable)?\n\nAssinale a alternativa que responde correta e respectivamente às duas perguntas.',
+      'Em redes corporativas de médio e grande porte, combinam-se segmentação lógica em Camada 2 (VLANs) e protocolos de roteamento estático ou dinâmico em Camada 3. Sobre VLANs (IEEE 802.1Q) e protocolos de roteamento (RIP, OSPF e BGP), assinale a alternativa CORRETA.',
     options: [
-      'RARP (enviando requisição em unicast na porta 53) e SNMP.',
-      'DNS (consultando o gateway padrão em multicast) e IGMP.',
-      'ARP (enviando requisição em broadcast na rede local e recebendo resposta em unicast com o MAC) e ICMP.',
-      'DHCP (atribuindo um novo MAC temporário ao destino) e SMTP.',
-      'ICMP (enviando Echo Request para descobrir o MAC) e ARP.',
+      'O protocolo RIP (Routing Information Protocol) é um protocolo de roteamento do tipo estado de enlace (link-state) que utiliza o algoritmo de Dijkstra e suporta saltos ilimitados entre roteadores.',
+      'O protocolo BGP (Border Gateway Protocol) é classificado como protocolo de roteamento interno (IGP), projetado exclusivamente para troca de rotas dentro de uma mesma rede local sem conectividade à Internet.',
+      'O padrão IEEE 802.1Q insere uma marcação (tag de 4 bytes contendo o VLAN ID) nos quadros Ethernet que trafegam por enlaces trunk para segmentar domínios de broadcast em Camada 2; já no roteamento dinâmico interno (IGP), o OSPF é um protocolo de estado de enlace (link-state) que constrói o mapa topológico da área e aplica o algoritmo SPF de Dijkstra considerando o custo (largura de banda) dos enlaces, diferentemente do RIP, que é vetor de distância baseado na contagem de saltos (máximo de 15 saltos).',
+      'A criação de VLANs distintas em um switch gerenciável elimina a necessidade de qualquer dispositivo de Camada 3 (roteador ou switch L3) para que estações pertencentes a VLANs diferentes se comuniquem entre si.',
+      'O roteamento estático recalcula automaticamente caminhos alternativos em tempo real sempre que um enlace cai, consumindo mais memória RAM e CPU do roteador do que o protocolo OSPF.',
     ],
     correctIndex: 2,
     explanation:
-      'Gabarito: C.\n1) ARP (Address Resolution Protocol) resolve IPv4 → MAC dentro da rede local: o emissor transmite um ARP Request em BROADCAST (MAC FF:FF:FF:FF:FF:FF) perguntando "quem tem este IP?", e o host correspondente devolve um ARP Reply em UNICAST informando seu endereço MAC (armazenado na tabela ARP). (Já o RARP fazia o oposto — MAC → IP — e foi substituído por BOOTP/DHCP.)\n2) ICMP (Internet Control Message Protocol) opera na Camada de Rede para diagnóstico e relatórios de erro: o ping usa ICMP Echo Request/Reply, e o traceroute explora mensagens ICMP Time Exceeded (TTL zerado).',
-    tags: ['ARP', 'RARP', 'ICMP', 'broadcast', 'Camada de Rede'],
+      'Gabarito: C.\n• VLANs (IEEE 802.1Q): segmentam logicamente um switch em múltiplos domínios de broadcast (Camada 2), adicionando uma tag de 4 bytes (com 12 bits de VLAN ID) nos quadros em portas trunk. A comunicação ENTRE VLANs exige roteamento de Camada 3.\n• OSPF (Open Shortest Path First): protocolo IGP do tipo estado de enlace (link-state) que usa o algoritmo SPF de Dijkstra e métrica baseada em custo (largura de banda), com convergência rápida.\n• RIP: protocolo IGP do tipo vetor de distância (distance-vector, Bellman-Ford), cuja métrica é contagem de saltos limitada a 15 saltos (16 = inalcançável).\n• Erros das demais: (A) confundiu RIP com OSPF; (B) BGP é EGP (Exterior Gateway Protocol, vetor de caminhos) usado entre Sistemas Autônomos (AS) na Internet; (D) inter-VLAN exige Camada 3; (E) roteamento estático não se adapta automaticamente a falhas e consome menos recursos do roteador.',
+    tags: ['VLAN 802.1Q', 'OSPF', 'RIP', 'BGP', 'roteamento dinâmico'],
   },
   {
     id: 'sim3-q31',
@@ -732,18 +735,18 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     topic: 'esp-seguranca-itil-lgpd',
     difficulty: 'avancado',
     statement:
-      'Na arquitetura de segurança de perímetro de um órgão público que publica sistemas web ao cidadão e oferece acesso remoto seguro a servidores internos, analise as seguintes proposições sobre Firewall, DMZ e VPN:\n\nI. Um firewall stateless (filtro de pacotes simples) avalia cada pacote isoladamente com base em regras estáticas (IP, porta e protocolo), enquanto um firewall stateful (inspeção de estado) mantém uma tabela de sessões ativas para verificar se o pacote pertence a uma conexão legítima já estabelecida.\nII. A DMZ (Zona Desmilitarizada) é uma sub-rede intermediária isolada entre a rede externa (Internet) e a rede interna (LAN), destinada a hospedar servidores acessíveis publicamente (como servidores web e de e-mail), reduzindo o risco de comprometimento direto da rede interna.\nIII. Nas implementações de VPN, o protocolo IPSec atua na Camada de Rede (Camada 3), sendo amplamente empregado em túneis site-to-site, enquanto VPNs baseadas em SSL/TLS atuam em camadas superiores, facilitando o acesso remoto de usuários finais.\n\nEstá CORRETO o que se afirma em:',
+      'Para assinar digitalmente um documento oficial eletrônico enviado entre duas secretarias municipais, o sistema calcula o resumo criptográfico (hash SHA-256) do arquivo e o cifra utilizando a chave adequada do remetente, permitindo posterior verificação pelo destinatário. Com base nos fundamentos de criptografia simétrica, assimétrica, funções hash e assinatura digital, assinale a alternativa CORRETA.',
     options: [
-      'I apenas.',
-      'I e II apenas.',
-      'II e III apenas.',
-      'I e III apenas.',
-      'I, II e III.',
+      'Na assinatura digital, o remetente cifra o hash (ex.: SHA-256) do documento com sua chave privada, e qualquer destinatário pode validar a assinatura usando a chave pública do remetente, assegurando autenticidade, integridade e não repúdio (irretratabilidade) — sem garantir, por si só, a confidencialidade do conteúdo do documento.',
+      'Na assinatura digital, o remetente cifra o hash com a chave pública do destinatário, de modo que somente o remetente possa validá-la, garantindo exclusivamente confidencialidade e disponibilidade.',
+      'O algoritmo AES (Advanced Encryption Standard) é um exemplo clássico de criptografia assimétrica que emprega um par de chaves distintas (pública e privada), enquanto o RSA é um algoritmo simétrico de chave única mais rápido para cifrar grandes volumes de dados.',
+      'A função hash criptográfica SHA-256 é uma operação reversível que permite reconstruir integralmente o arquivo original a partir do resumo de 256 bits mediante o uso da chave privada da Autoridade Certificadora.',
+      'Uma vez assinado digitalmente um documento, a simples presença da assinatura digital cifra automaticamente o texto em claro, impedindo que terceiros leiam o documento mesmo sem criptografia adicional.',
     ],
-    correctIndex: 4,
+    correctIndex: 0,
     explanation:
-      'Gabarito: E (I, II e III). Todas as três afirmativas estão tecnicamente perfeitas:\n• I: Firewall stateless inspeciona cabeçalhos sem memória de sessão; firewall stateful controla o estado das conexões (tabela de estados), bloqueando pacotes forjados fora de contexto.\n• II: A DMZ (rede de perímetro) isola servidores expostos à Internet, impedindo que uma invasão a um servidor web conceda acesso irrestrito à LAN interna.\n• III: VPN IPSec opera na Camada 3 (cabeçalhos AH/ESP, modos transporte e túnel — padrão em interligação de filiais site-to-site); VPN SSL/TLS opera sobre transporte/aplicação (muito prática em acesso remoto de colaboradores).',
-    tags: ['firewall stateful', 'firewall stateless', 'DMZ', 'VPN', 'IPSec', 'SSL/TLS'],
+      'Gabarito: A.\n• Mecanismo da Assinatura Digital: 1) calcula-se o hash (ex.: SHA-256) do documento; 2) o remetente cifra esse hash com SUA CHAVE PRIVADA; 3) o destinatário decifra a assinatura com a CHAVE PÚBLICA do remetente e compara o hash obtido com o hash recalculado do documento recebido.\n• Propriedades garantidas pela assinatura digital: Autenticidade (só quem possui a chave privada pôde assinar), Integridade (qualquer alteração no documento altera o hash) e Não Repúdio / Irretratabilidade. Atenção: NÃO garante confidencialidade (para confidencialidade, cifra-se o conteúdo com chave simétrica ou chave pública do destinatário).\n• Erros das demais: (B) cifrar com chave pública do destinatário garante confidencialidade, não assinatura; (C) inverteu AES (simétrico) com RSA (assimétrico); (D) funções hash são unidirecionais (irreversíveis); (E) assinatura digital não oculta o conteúdo do documento.',
+    tags: ['criptografia', 'assinatura digital', 'AES', 'RSA', 'SHA-256'],
   },
   {
     id: 'sim3-q32',
@@ -753,29 +756,21 @@ export const SIMULADO_LIMEIRA_3: Question[] = [
     number: 32,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-linux-licencas',
+    topic: 'esp-seguranca-itil-lgpd',
     difficulty: 'avancado',
-    codeBlock: {
-      language: 'bash',
-      code: `# Comando 1 (terminal Bash):
-find /var/log -name "*.log" -type f -exec grep -i "error" {} + >> /tmp/relatorio_erros.txt
-
-# Linha 2 (configuração no crontab):
-30 2 * * 1-5 /usr/local/bin/backup.sh`,
-    },
     statement:
-      'Um administrador de servidores Linux executou o Comando 1 no shell Bash e agendou a Linha 2 no crontab do sistema. Considerando o comportamento padrão dos utilitários Linux e da sintaxe do crontab, assinale a alternativa CORRETA.',
+      'A respeito das tecnologias de segurança de perímetro, redes privadas virtuais (VPN) e segurança em redes sem fio (Wi-Fi corporativo), analise as afirmativas abaixo:\n\nI. Um sistema IPS (Intrusion Prevention System) atua de forma ativa e em linha (inline) no tráfego de rede, sendo capaz não apenas de detectar, mas também de bloquear ou descartar pacotes maliciosos em tempo real, diferentemente de um IDS (Intrusion Detection System) passivo, que monitora e gera alertas.\nII. A DMZ (Zona Desmilitarizada) é uma sub-rede isolada destinada a hospedar servidores acessíveis publicamente a partir da Internet (como servidores web e de e-mail externos), reduzindo a exposição direta da rede interna (LAN) caso um servidor público seja comprometido.\nIII. O padrão WPA3-Personal substitui o handshake PSK tradicional do WPA2 pelo protocolo SAE (Simultaneous Authentication of Equals), mitigando ataques offline de dicionário, enquanto o modo corporativo WPA2/WPA3-Enterprise utiliza autenticação individual por usuário/certificado baseada em IEEE 802.1X e servidor RADIUS.\nIV. Um Firewall Stateful (com inspeção de estado) limita-se a analisar cada pacote isoladamente sem manter tabela de conexões ativas, sendo incapaz de distinguir respostas legítimas de conexões iniciadas internamente.\n\nEstá CORRETO o que se afirma APENAS em:',
     options: [
-      'O operador >> sobrescreve integralmente o arquivo /tmp/relatorio_erros.txt a cada execução, e a entrada no crontab executará o script a cada 30 minutos durante 2 horas aos domingos.',
-      'O Comando 1 localiza arquivos regulares terminados em .log dentro de /var/log, filtra linhas que contêm “error” sem diferenciar maiúsculas de minúsculas e anexa a saída ao final de /tmp/relatorio_erros.txt; já o crontab executará o script às 02h30, de segunda a sexta-feira.',
-      'A opção -i do comando grep inverte a busca (exibindo apenas linhas que não contêm “error”), e o crontab executará o script no dia 2 de cada mês, às 30 horas.',
-      'O parâmetro -type f no comando find restringe a busca exclusivamente a diretórios e links simbólicos, e o crontab agendará a tarefa às 02h30 apenas entre os meses de janeiro e maio.',
-      'O operador pipe (|) deveria substituir >> para gravar a saída diretamente em um arquivo no disco, e o crontab executará o script no minuto 30 de todas as horas entre 01h e 05h.',
+      'I e II, apenas.',
+      'II e IV, apenas.',
+      'I, III e IV, apenas.',
+      'I, II e III, apenas.',
+      'I, II, III e IV.',
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation:
-      'Gabarito: B.\nDissecando o Comando 1:\n• find /var/log -name "*.log" -type f → procura recursivamente em /var/log apenas arquivos regulares (-type f; diretórios = -type d) com extensão .log.\n• grep -i "error" → busca "error" ignorando maiúsculas/minúsculas (-i = ignore-case; inverter busca seria -v).\n• >> /tmp/relatorio_erros.txt → redireciona stdout ANEXANDO ao final do arquivo (quem sobrescreve é >; já o pipe | conecta stdout de um comando ao stdin de outro comando).\n\nDissecando o crontab (formato: minuto hora dia_mês mês dia_semana):\n• 30 (minuto 30) | 2 (02h) | * (todos os dias do mês) | * (todos os meses) | 1-5 (segunda a sexta-feira; 0 ou 7 = domingo) → 02h30, de segunda a sexta-feira!',
-    tags: ['Linux', 'find', 'grep', 'redirecionamento', 'crontab'],
+      'Gabarito: D (I, II e III, apenas).\n• I (CORRETA): IDS detecta e alerta passivamente (fora de linha/espelhamento); IPS atua inline com capacidade ativa de prevenção/bloqueio.\n• II (CORRETA): a DMZ cria uma zona intermediária controlada entre a Internet e a rede interna para hospedar serviços públicos sem expor diretamente a LAN corporativa.\n• III (CORRETA): WPA3-Personal introduz SAE (Dragonfly) contra ataques offline de força bruta/dicionário; o modo Enterprise (802.1X + RADIUS) autentica individualmente cada usuário ou dispositivo em vez de usar senha compartilhada única.\n• IV (INCORRETA): descreve um firewall STATELESS (filtro de pacotes simples). O Firewall STATEFUL justamente mantém uma tabela de estado das conexões ativas para validar pacotes de retorno legítimos e detectar anomalias de sessão.',
+    tags: ['firewall stateful', 'IDS e IPS', 'DMZ', 'WPA3-SAE', '802.1X'],
   },
   {
     id: 'sim3-q33',
@@ -785,21 +780,21 @@ find /var/log -name "*.log" -type f -exec grep -i "error" {} + >> /tmp/relatorio
     number: 33,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-linux-licencas',
-    difficulty: 'avancado',
+    topic: 'esp-seguranca-itil-lgpd',
+    difficulty: 'intermediario',
     statement:
-      'Na administração de sistemas Linux, o particionamento de discos, a criação de sistemas de arquivos e o armazenamento seguro de credenciais de usuários são rotinas essenciais. Sobre os comandos fdisk e mkfs e os arquivos /etc/passwd e /etc/shadow, assinale a alternativa CORRETA.',
+      'Na consolidação de servidores da Prefeitura utilizando plataformas de virtualização (como VMware vSphere/ESXi, Proxmox VE ou Hyper-V), o técnico de suporte deve dominar conceitos de arquitetura de hypervisors, provisionamento de armazenamento e continuidade. Assinale a alternativa CORRETA.',
     options: [
-      'O comando mkfs cria e exclui partições na tabela de partições do disco, enquanto o comando fdisk formata uma partição com o sistema de arquivos ext4.',
-      'O arquivo /etc/passwd armazena as senhas dos usuários em texto plano com acesso negado a usuários comuns, enquanto /etc/shadow guarda apenas os diretórios home e shells padrão.',
-      'Tanto fdisk quanto mkfs têm como única função montar partições automaticamente no arquivo /etc/fstab sem alterar a estrutura de dados do disco.',
-      'O comando fdisk manipula partições de disco e o mkfs cria o sistema de arquivos em uma partição; quanto às contas locais, /etc/passwd guarda dados cadastrais dos usuários (UID, GID, diretório home e shell) com permissão de leitura geral, enquanto /etc/shadow armazena de forma restrita os hashes de senha e políticas de expiração.',
-      'No arquivo /etc/passwd, a letra x no segundo campo de cada linha indica que a conta do usuário está bloqueada permanentemente e impedida de efetuar login.',
+      'Um hypervisor Tipo 2 (hosted), como o VirtualBox instalado sobre Windows ou Linux, executa diretamente sobre o hardware físico (bare-metal) sem necessidade de sistema operacional hospedeiro, oferecendo menor latência do que um hypervisor Tipo 1.',
+      'Um hypervisor Tipo 1 (bare-metal) executa diretamente sobre o hardware físico; o provisionamento dinâmico (thin provisioning) aloca espaço físico no datastore sob demanda conforme os dados são gravados pela VM; e um snapshot NÃO substitui um backup, pois registra apenas o estado e as diferenças de uma VM no mesmo armazenamento, permanecendo vulnerável a falhas físicas do storage ou corrupção do disco-base.',
+      'O recurso de Live Migration (como vMotion) exige o desligamento completo (cold shutdown) da máquina virtual antes de transferi-la de um host físico para outro, gerando indisponibilidade obrigatória do serviço.',
+      'No provisionamento espesso (thick provisioning), o espaço em disco da máquina virtual cresce dinamicamente a partir de zero conforme os arquivos são salvos, permitindo alocar mais espaço virtual do que o storage físico realmente possui.',
+      'Manter dezenas de snapshots encadeados permanentemente em uma máquina virtual de banco de dados em produção é a prática recomendada para ampliar a velocidade de leitura/escrita (IOPS) e substituir cópias de segurança externas (off-site).',
     ],
-    correctIndex: 3,
+    correctIndex: 1,
     explanation:
-      'Gabarito: D.\n• fdisk: utilitário de particionamento de discos (criar, remover, listar partições).\n• mkfs (ex.: mkfs.ext4 /dev/sdb1): cria/formata um sistema de arquivos sobre uma partição existente.\n• /etc/passwd: legível por todos os usuários (permissão típica 644), contém usuário, "x", UID, GID, descrição, diretório home e shell.\n• /etc/shadow: acesso restrito (root/grupo shadow), armazena os hashes criptográficos das senhas e regras de expiração.\nErros: (A) inverteu fdisk e mkfs; (B) inverteu os arquivos e errou (senhas não ficam em texto plano); (C) montar partições é comando mount; (E) o "x" no /etc/passwd indica apenas que o hash da senha está guardado em /etc/shadow (bloqueio é marcado com ! ou * em /etc/shadow).',
-    tags: ['Linux', 'fdisk', 'mkfs', '/etc/passwd', '/etc/shadow'],
+      'Gabarito: B.\n• Hypervisor Tipo 1 (bare-metal): executa diretamente no hardware físico (ex.: ESXi, Proxmox/KVM, Xen, Hyper-V), ideal para datacenters por menor sobrecarga e maior isolamento; Tipo 2 (hosted) roda sobre um SO hospedeiro (ex.: VirtualBox, VMware Workstation).\n• Thin Provisioning: aloca blocos físicos no storage sob demanda (economiza espaço inicial, mas exige monitoração para evitar esgotamento do datastore), enquanto Thick Provisioning pré-aloca todo o espaço do disco virtual na criação.\n• Snapshot ≠ Backup: snapshot cria discos delta dependentes do disco-base no mesmo storage — útil para rollback rápido antes de atualizações, mas jamais substitui backup externo (regra 3-2-1), além de degradar desempenho se mantido em cadeias longas.\n• Erros das demais: (A) inverteu Tipo 1 e Tipo 2; (C) Live Migration transfere a VM EM EXECUÇÃO com tempo de indisponibilidade praticamente imperceptível; (D) descreveu thin provisioning; (E) snapshots longos degradam IOPS e não protegem contra falha do storage.',
+    tags: ['virtualização', 'hypervisor Tipo 1 e Tipo 2', 'Live Migration', 'thin provisioning', 'snapshot vs backup'],
   },
   {
     id: 'sim3-q34',
@@ -809,21 +804,21 @@ find /var/log -name "*.log" -type f -exec grep -i "error" {} + >> /tmp/relatorio
     number: 34,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-bd-sql-prog',
-    difficulty: 'avancado',
+    topic: 'esp-seguranca-itil-lgpd',
+    difficulty: 'intermediario',
     statement:
-      'Em Sistemas Gerenciadores de Banco de Dados relacionais (como MySQL, PostgreSQL e SQL Server), Stored Procedures (procedimentos armazenados) e Triggers (gatilhos) são objetos programáveis residentes no servidor de banco de dados, porém com formas de ativação e propósitos distintos. Assinale a alternativa CORRETA.',
+      'À luz da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD), especialmente quanto aos princípios, aos agentes de tratamento e às regras aplicáveis ao Poder Público (Art. 23), assinale a alternativa CORRETA.',
     options: [
-      'Uma Trigger do tipo BEFORE INSERT é disparada automaticamente pelo SGBD antes que um novo registro seja inserido na tabela associada, permitindo validar ou ajustar valores (NEW), enquanto uma Stored Procedure precisa ser invocada explicitamente (como via CALL ou EXEC).',
-      'Uma Trigger é acionada exclusivamente por consultas SELECT de leitura e exige chamada manual pela aplicação cliente por meio da instrução CALL.',
-      'Diferentemente das Triggers, as Stored Procedures executam no navegador do cliente em JavaScript, sem ficar armazenadas no servidor do SGBD.',
-      'Em uma Trigger configurada como AFTER DELETE, o SGBD bloqueia o acesso aos valores antigos (OLD) da linha excluída, impossibilitando a gravação de logs de auditoria.',
-      'As Stored Procedures não aceitam parâmetros de entrada nem estruturas condicionais (IF/ELSE), limitando-se a executar uma única consulta SELECT.',
+      'O princípio da necessidade autoriza o órgão público a coletar a maior quantidade possível de dados pessoais do cidadão em cadastros digitais, ainda que sem relação imediata com o serviço solicitado, para eventual uso futuro indefinido.',
+      'Segundo a LGPD, os agentes de tratamento são exclusivamente o Encarregado pelo Tratamento de Dados Pessoais (DPO) e a Autoridade Nacional de Proteção de Dados (ANPD).',
+      'O tratamento de dados pessoais por pessoas jurídicas de direito público (como Prefeituras) depende, em toda e qualquer hipótese, do consentimento prévio e por escrito do titular, sendo vedado o tratamento para execução de políticas públicas.',
+      'O Operador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais, enquanto o Controlador apenas executa o tratamento em nome do Operador.',
+      'O tratamento de dados pessoais pelas pessoas jurídicas de direito público (Art. 23) deverá ser realizado para o atendimento de sua finalidade pública, na persecução do interesse público, com o objetivo de executar as competências legais ou cumprir as atribuições legais do serviço público, exigindo-se que sejam informadas as hipóteses de tratamento em veículos de fácil acesso (preferencialmente em seus sítios eletrônicos) e que seja indicado um Encarregado (DPO); além disso, o princípio da necessidade limita a coleta ao mínimo pertinente e proporcional às finalidades pretendidas.',
     ],
-    correctIndex: 0,
+    correctIndex: 4,
     explanation:
-      'Gabarito: A.\n• Triggers (gatilhos): disparam AUTOMATICAMENTE em resposta a eventos DML (INSERT, UPDATE, DELETE) nos momentos BEFORE ou AFTER (ou INSTEAD OF em views). Em BEFORE INSERT é possível validar/normalizar campos via NEW; em AFTER DELETE os valores removidos ficam acessíveis via OLD para auditoria.\n• Stored Procedures: blocos modulares armazenados no SGBD que aceitam parâmetros (IN/OUT/INOUT), controle de fluxo (IF/ELSE, loops) e múltiplas instruções SQL, mas precisam ser invocados EXPLICITAMENTE (CALL / EXEC).\nPegadinha recorrente da Avança SP (vide Varginha 2025 Q35): Triggers NÃO disparam em SELECT!',
-    tags: ['banco de dados', 'triggers', 'stored procedures', 'SQL', 'SGBD'],
+      'Gabarito: E.\nA alternativa E reproduz fielmente o Art. 23 (caput e incisos I e III) e o Art. 6º, inciso III da Lei nº 13.709/2018 (LGPD):\n• Poder Público (Art. 23): finalidade pública, interesse público, execução de competências legais ou cumprimento de atribuições legais do serviço público, com divulgação das hipóteses de tratamento (preferencialmente nos sites oficiais) e indicação de Encarregado (DPO).\n• Princípio da Necessidade (Art. 6º, III): limitação do tratamento ao mínimo necessário para a realização de suas finalidades (dados pertinentes, proporcionais e não excessivos).\n• Erros das demais: (A) contradiz o princípio da necessidade; (B) pelo Art. 5º, IX, os agentes de tratamento são o CONTROLADOR e o OPERADOR (DPO é o canal de comunicação e ANPD é o órgão regulador); (C) o Art. 7º, III e o Art. 23 dispensam consentimento para execução de políticas públicas previstas em leis/regulamentos; (D) inverteu Controlador (toma decisões) com Operador (realiza tratamento em nome do controlador).',
+    tags: ['LGPD', 'Lei 13.709/2018', 'Poder Público', 'agentes de tratamento', 'princípios'],
   },
   {
     id: 'sim3-q35',
@@ -836,18 +831,18 @@ find /var/log -name "*.log" -type f -exec grep -i "error" {} + >> /tmp/relatorio
     topic: 'esp-bd-sql-prog',
     difficulty: 'avancado',
     statement:
-      'Durante a revisão da modelagem relacional de um sistema municipal de controle de patrimônio e suporte técnico, o analista identificou três anomalias distintas em três tabelas:\n\n• Tabela 1: possui a coluna Telefones_Contato armazenando vários números separados por vírgula dentro de uma única célula (atributo multivalorado).\n• Tabela 2: possui chave primária composta (ID_Chamado, ID_Peca) e o atributo não-chave Nome_Peca, que depende funcionalmente apenas de ID_Peca (parte da chave primária).\n• Tabela 3: possui chave primária simples ID_Equipamento, a chave estrangeira ID_Setor e o atributo não-chave Nome_Setor, sendo que Nome_Setor depende funcionalmente de ID_Setor (outro atributo não-chave), e não diretamente de ID_Equipamento.\n\nAs anomalias presentes nas Tabelas 1, 2 e 3 violam diretamente, nessa ordem, a:',
+      'Considere uma Pilha (Stack) inicialmente vazia e uma Fila (Queue) inicialmente vazia. Sobre essas estruturas de dados, executa-se rigorosamente a sequência de operações abaixo:\n\n1. Inserir na Pilha (push): 10, depois 20, depois 30.\n2. Remover da Pilha (pop) um elemento e inseri-lo na Fila (enqueue).\n3. Inserir na Pilha (push): 40.\n4. Inserir na Fila (enqueue): 50.\n5. Remover da Pilha (pop) um elemento (valor X) e remover da Fila (dequeue) um elemento (valor Y).\n\nAo final da etapa 5, os valores de X e Y, bem como a propriedade fundamental de uma Árvore Binária de Busca (BST — Binary Search Tree), correspondem CORRETAMENTE a:',
     options: [
-      '3FN, 2FN e 1FN.',
-      '1FN, 3FN e 2FN.',
-      '1FN, 2FN e 3FN.',
-      '2FN, 1FN e 3FN.',
-      '2FN, 3FN e 1FN.',
+      'X = 10, Y = 50; e em uma BST, os elementos da subárvore esquerda são sempre maiores que o nó raiz.',
+      'X = 40, Y = 50; e em uma BST, o percurso em pré-ordem sempre retorna os elementos ordenados de forma crescente.',
+      'X = 40, Y = 30; e em uma BST, para cada nó, os valores da subárvore esquerda são menores que o nó e os da subárvore direita são maiores, de modo que o percurso em-ordem (in-order) lista os elementos em ordem crescente.',
+      'X = 30, Y = 40; e em uma lista simplesmente encadeada, o acesso direto a qualquer índice i ocorre sempre em tempo constante O(1), tal como em um vetor (array).',
+      'X = 20, Y = 30; e a Pilha segue a política FIFO (First-In, First-Out), enquanto a Fila segue a política LIFO (Last-In, First-Out).',
     ],
     correctIndex: 2,
     explanation:
-      'Gabarito: C (1FN, 2FN e 3FN).\nResumo de ouro da Normalização de Bancos de Dados:\n• 1ª Forma Normal (1FN): exige atributos ATÔMICOS (indivisíveis) e proíbe atributos multivalorados ou grupos repetitivos → violada pela Tabela 1.\n• 2ª Forma Normal (2FN): exige estar na 1FN e eliminar DEPENDÊNCIAS FUNCIONAIS PARCIAIS (atributo não-chave dependendo apenas de parte de uma chave primária composta) → violada pela Tabela 2.\n• 3ª Forma Normal (3FN): exige estar na 2FN e eliminar DEPENDÊNCIAS FUNCIONAIS TRANSITIVAS (atributo não-chave dependendo de outro atributo não-chave: ID_Equipamento → ID_Setor → Nome_Setor) → violada pela Tabela 3.',
-    tags: ['normalização', '1FN', '2FN', '3FN', 'modelagem relacional'],
+      'Gabarito: C (X = 40, Y = 30; propriedade correta da BST).\nRastreamento passo a passo (Pilha = LIFO, último a entrar é o primeiro a sair; Fila = FIFO, primeiro a entrar é o primeiro a sair):\n• Início: Pilha = [] | Fila = []\n• Etapa 1 (push 10, 20, 30): Pilha = [10, 20, 30] (topo = 30)\n• Etapa 2 (pop da Pilha → 30; enqueue 30 na Fila): Pilha = [10, 20] | Fila = [30]\n• Etapa 3 (push 40): Pilha = [10, 20, 40] (topo = 40)\n• Etapa 4 (enqueue 50): Fila = [30, 50] (início = 30, fim = 50)\n• Etapa 5:\n  - pop da Pilha remove o topo (40) ⇒ X = 40.\n  - dequeue da Fila remove o primeiro elemento (30) ⇒ Y = 30.\n• Árvore Binária de Busca (BST): subárvore esquerda < nó < subárvore direita; logo, o percurso em-ordem (esquerda → raiz → direita) produz os elementos ordenados em ordem crescente.\n• Erros das demais: (D) acesso por índice em lista encadeada é O(n) (sequencial), não O(1); (E) inverteu LIFO e FIFO.',
+    tags: ['estruturas de dados', 'pilha LIFO', 'fila FIFO', 'árvore binária de busca', 'lista encadeada'],
   },
   {
     id: 'sim3-q36',
@@ -860,26 +855,44 @@ find /var/log -name "*.log" -type f -exec grep -i "error" {} + >> /tmp/relatorio
     topic: 'esp-bd-sql-prog',
     difficulty: 'avancado',
     codeBlock: {
-      language: 'sql',
-      code: `SELECT setor, COUNT(*) AS qtd, AVG(horas) AS media_horas
-FROM chamados
-WHERE status = 'Fechado'
-GROUP BY setor
-HAVING COUNT(*) >= 2 AND SUM(horas) > 10;`,
+      language: 'csharp',
+      code: `using System;
+
+class Equipamento {
+    private int _valorBase;
+    public Equipamento(int valorBase) { _valorBase = valorBase; }
+    protected int ObterBase() => _valorBase;
+    public virtual int CalcularCusto() => _valorBase;
+}
+
+class Servidor : Equipamento {
+    private int _adicional;
+    public Servidor(int valorBase, int adicional) : base(valorBase) {
+        _adicional = adicional;
+    }
+    public override int CalcularCusto() => ObterBase() + _adicional * 2;
+}
+
+class Program {
+    static void Main() {
+        Equipamento item = new Servidor(100, 30);
+        Console.WriteLine(item.CalcularCusto());
+    }
+}`,
     },
     statement:
-      'Considere a tabela chamados contendo exatamente os 8 registros abaixo (colunas: id | setor | horas | status):\n\n1 | Saude | 4 | Fechado\n2 | Saude | 6 | Fechado\n3 | Saude | 5 | Aberto\n4 | Educacao | 2 | Fechado\n5 | Educacao | 3 | Aberto\n6 | Financas | 3 | Fechado\n7 | Financas | 5 | Fechado\n8 | Financas | 4 | Fechado\n\nAo executar a consulta SQL apresentada acima, qual será o resultado obtido?',
+      'Analise o código-fonte em C# (.NET) apresentado acima, que aplica os pilares da Programação Orientada a Objetos (encapsulamento, herança e polimorfismo). Ao compilar e executar esse programa, qual será o comportamento e a saída exibida no console?',
     options: [
-      'Ocorrerá erro de sintaxe, pois a cláusula HAVING não pode usar a função SUM(horas) sem que ela conste na lista de colunas do SELECT.',
-      'Retornará duas linhas: Saude (qtd = 3, media_horas = 5) e Financas (qtd = 3, media_horas = 4).',
-      'Retornará duas linhas: Saude (qtd = 2, media_horas = 5) e Financas (qtd = 3, media_horas = 4).',
-      'Retornará um conjunto vazio (zero linhas), pois nenhum setor possui média superior a 10 horas.',
-      'Retornará apenas uma linha: Financas (qtd = 3, media_horas = 4).',
+      'Imprime 160, pois o modificador protected permite que Servidor acesse ObterBase() (preservando o encapsulamento de _valorBase) e o par virtual/override garante despacho dinâmico (polimorfismo), invocando Servidor.CalcularCusto().',
+      'Imprime 100, pois a variável item foi declarada com o tipo estático Equipamento, impedindo a execução do método sobrescrito na subclasse Servidor.',
+      'Imprime 260, pois a soma ObterBase() + _adicional é avaliada antes da multiplicação por 2.',
+      'Imprime 130, pois o método CalcularCusto() da classe base é somado ao atributo _adicional sem aplicar a multiplicação.',
+      'Gera erro de compilação, pois em C# uma classe derivada não pode acessar métodos protected da classe base nem referenciar uma instância de Servidor por meio de uma variável do tipo Equipamento.',
     ],
-    correctIndex: 4,
+    correctIndex: 0,
     explanation:
-      'Gabarito: E (apenas Financas | qtd = 3 | media_horas = 4).\nOrdem lógica de execução no SQL: FROM → WHERE → GROUP BY → HAVING → SELECT.\n1) WHERE status = \'Fechado\' filtra ANTES do agrupamento (eliminando os ids 3 e 5 que estão "Aberto"). Restam:\n   • Saude: horas {4, 6}\n   • Educacao: horas {2}\n   • Financas: horas {3, 5, 4}\n2) GROUP BY setor calcula as agregações de cada grupo:\n   • Saude: COUNT = 2, SUM = 4 + 6 = 10, AVG = 5\n   • Educacao: COUNT = 1, SUM = 2, AVG = 2\n   • Financas: COUNT = 3, SUM = 3 + 5 + 4 = 12, AVG = 12 / 3 = 4\n3) HAVING COUNT(*) >= 2 AND SUM(horas) > 10:\n   • Saude: COUNT = 2 (ok), MAS SUM = 10 NÃO é estritamente maior que 10 (10 > 10 é FALSO!) → eliminado!\n   • Educacao: COUNT = 1 (falso) → eliminado!\n   • Financas: COUNT = 3 >= 2 (ok) AND SUM = 12 > 10 (ok) → APROVADO!\n(Nota sobre A: no SQL padrão, HAVING pode perfeitamente referenciar funções agregadas que não estão listadas no SELECT.)',
-    tags: ['SQL', 'GROUP BY', 'HAVING', 'COUNT', 'SUM', 'AVG'],
+      'Gabarito: A (Imprime 160).\nAnálise da execução em C# (.NET):\n1. Encapsulamento e Herança: "_valorBase" é private em Equipamento (oculto diretamente fora da classe), mas exposto de forma controlada às subclasses por meio do método "protected int ObterBase()". Ao instanciar "new Servidor(100, 30)", o construtor encadeia ": base(100)", inicializando _valorBase = 100 e _adicional = 30.\n2. Polimorfismo (virtual + override): embora a referência "item" seja do tipo base Equipamento, o objeto real em memória é um Servidor. Como CalcularCusto() é virtual na base e override na derivada, ocorre despacho dinâmico em tempo de execução, chamando Servidor.CalcularCusto().\n3. Precedência de operadores: ObterBase() + _adicional * 2 = 100 + (30 * 2) = 100 + 60 = 160.\n• Erros das demais: (B) aconteceria se faltasse virtual/override (ocultação com new); (C) violou precedência aritmética; (E) protected justamente libera acesso a subclasses, e upcasting (Equipamento item = new Servidor(...)) é a base do polimorfismo.',
+    tags: ['C#', '.NET', 'POO', 'polimorfismo', 'herança', 'encapsulamento'],
   },
   {
     id: 'sim3-q37',
@@ -892,50 +905,26 @@ HAVING COUNT(*) >= 2 AND SUM(horas) > 10;`,
     topic: 'esp-bd-sql-prog',
     difficulty: 'avancado',
     codeBlock: {
-      language: 'php',
-      code: `<?php
-class Dispositivo {
-    const PREFIXO = "TI-";
-    protected string $nome;
-
-    public function __construct(string $nome) {
-        $this->nome = $nome;
-    }
-
-    public function identificar(): string {
-        return self::PREFIXO . $this->nome;
-    }
-}
-
-class Roteador extends Dispositivo {
-    private int $portas;
-
-    public function __construct(string $nome, int $portas) {
-        parent::__construct($nome);
-        $this->portas = $portas;
-    }
-
-    public function identificar(): string {
-        return parent::identificar() . " (" . $this->portas . "p)";
-    }
-}
-
-$eq = new Roteador("Core01", 24);
-echo $eq->identificar();`,
+      language: 'javascript',
+      code: `const dados = '{"porta": 443, "ativo": true}';
+const cfg = JSON.parse(dados);
+let r1 = (cfg.porta == "443");
+let r2 = (cfg.porta === "443");
+console.log(r1 + " - " + r2);`,
     },
     statement:
-      'Analise o código em PHP 8 apresentado acima, que utiliza conceitos de Programação Orientada a Objetos (constantes de classe, propriedades, construtores, herança e sobrescrita de métodos). Ao executar esse script, qual será a saída exibida?',
+      'Analise o trecho de código em JavaScript acima e considere também as operações de controle de versão distribuído com Git. Assinale a alternativa CORRETA sobre a saída produzida pelo código JavaScript e sobre o comportamento dos comandos Git.',
     options: [
-      'Core01 (24p)',
-      'TI-Core01 (24p)',
-      'TI-Core01',
-      'Erro fatal, pois a classe filha Roteador não pode sobrescrever um método público nem invocar parent::identificar().',
-      'Erro de sintaxe, pois constantes de classe em PHP devem obrigatoriamente iniciar com o símbolo $ (const $PREFIXO).',
+      'A saída do JavaScript será "true - true"; e no Git, o comando "git revert" apaga permanentemente o commit do histórico sem criar um novo commit.',
+      'A saída do JavaScript será "true - false" (pois == realiza coerção de tipo, enquanto === exige igualdade de valor e de tipo); e no Git, "git revert" desfaz alterações criando um novo commit que preserva o histórico (sendo seguro em branches compartilhadas), ao passo que "git reset --hard" reposiciona o ponteiro da branch descartando alterações e reescrevendo o histórico.',
+      'A saída do JavaScript será "false - false" (pois JSON.parse() converte todos os atributos numéricos para string); e no Git, "git merge" nunca gera conflitos quando duas branches alteram a mesma linha de um arquivo.',
+      'O código JavaScript gera erro de execução porque a palavra-chave const impede ler propriedades de objetos retornados por JSON.parse(); e no Git, "git log" é usado para enviar commits ao repositório remoto.',
+      'A saída do JavaScript será "false - true"; e no Git, "git reset --hard" é o único comando recomendado para desfazer commits já publicados em branches compartilhadas sem alterar o histórico.',
     ],
     correctIndex: 1,
     explanation:
-      'Gabarito: B (TI-Core01 (24p)).\nExecução passo a passo:\n1) $eq = new Roteador("Core01", 24) invoca o construtor da subclasse Roteador.\n2) parent::__construct("Core01") chama o construtor da superclasse Dispositivo, atribuindo "Core01" à propriedade protegida $this->nome.\n3) $this->portas recebe 24.\n4) $eq->identificar() chama o método sobrescrito em Roteador, que executa parent::identificar() → retorna self::PREFIXO . $this->nome = "TI-Core01".\n5) Por fim, concatena com " (" . $this->portas . "p)" = " (24p)", exibindo "TI-Core01 (24p)".\n(Lembrete clássico da Avança SP: constantes em PHP NÃO levam $ na frente e são acessadas por self:: ou NomeDaClasse::!)',
-    tags: ['PHP', 'POO', 'herança', 'constantes', '$this', 'parent::'],
+      'Gabarito: B ("true - false"; git revert vs git reset --hard).\n1. Rastreamento JavaScript:\n   • JSON.parse(dados) converte a string JSON em objeto JavaScript: { porta: 443, ativo: true }, onde cfg.porta é do tipo number (443).\n   • r1 = (443 == "443"): o operador de igualdade abstrata (==) faz coerção de tipo (converte "443" para 443) ⇒ true.\n   • r2 = (443 === "443"): o operador de igualdade estrita (===) exige mesmo valor E mesmo tipo (number !== string) ⇒ false.\n   • Saída no console: "true - false".\n2. Controle de versão Git:\n   • git revert <commit>: gera um NOVO commit com as alterações inversas, preservando o histórico (prática segura em branches compartilhadas/publicadas).\n   • git reset --hard <commit>: move o ponteiro HEAD/branch para trás e descarta alterações no índice e diretório de trabalho, reescrevendo o histórico.\n   • Erros das demais: git merge gera conflito quando duas branches modificam as mesmas linhas de maneira incompatível; git log exibe o histórico de commits (enviar ao remoto é git push).',
+    tags: ['JavaScript', 'JSON.parse', 'igualdade estrita', 'Git', 'git revert vs git reset'],
   },
   {
     id: 'sim3-q38',
@@ -947,44 +936,19 @@ echo $eq->identificar();`,
     subject: 'especificos',
     topic: 'esp-bd-sql-prog',
     difficulty: 'avancado',
-    codeBlock: {
-      language: 'csharp',
-      code: `using System;
-
-class Program
-{
-    static void Main()
-    {
-        int[] tempos = { 10, 25, 15, 30, 20 };
-        int soma = 0;
-        int acimaMedia = 0;
-
-        foreach (int t in tempos)
-        {
-            soma += t;
-        }
-
-        double media = (double)soma / tempos.Length;
-
-        for (int i = 0; i < tempos.Length; i++)
-        {
-            if (tempos[i] > media)
-            {
-                acimaMedia++;
-            }
-        }
-
-        Console.WriteLine($"{media:F0} - {acimaMedia}");
-    }
-}`,
-    },
     statement:
-      'Analise o programa escrito em C# (.NET) apresentado acima. Considerando a manipulação do vetor, os laços de repetição foreach e for, o operador de comparação e a formatação de saída, o que será impresso exatamente no console?',
-    options: ['20 - 2', '20 - 3', '25 - 2', '100 - 3', '20 - 5'],
-    correctIndex: 0,
+      'Durante a modelagem de um banco de dados relacional para controle de chamados técnicos, um analista avalia a tabela a seguir, cuja chave primária composta é (id_chamado, id_tecnico):\n\nATENDIMENTO(id_chamado, id_tecnico, nome_tecnico, id_status, desc_status, horas_gastas, telefones_contato)\n\nSabe-se que:\n• A coluna telefones_contato armazena múltiplos números separados por vírgula na mesma célula (ex.: “3441-1000, 3441-2000”);\n• nome_tecnico depende funcionalmente apenas de id_tecnico (parte da chave primária composta);\n• id_status depende da chave primária inteira (id_chamado, id_tecnico), mas desc_status depende exclusivamente de id_status (atributo não chave).\n\nConsiderando as etapas de modelagem de dados (conceitual, lógica e física) e as Formas Normais (1FN, 2FN e 3FN), assinale a alternativa CORRETA.',
+    options: [
+      'O armazenamento de múltiplos números em telefones_contato viola a 3FN, enquanto a dependência de nome_tecnico apenas em relação a id_tecnico viola a 1FN.',
+      'A dependência de desc_status em relação a id_status caracteriza uma dependência funcional parcial (violação da 2FN), ao passo que o Modelo Conceitual (DER) depende rigorosamente do SGBD escolhido (como PostgreSQL ou MySQL).',
+      'A tabela já satisfaz integralmente a 1FN e a 2FN por possuir chave primária composta, apresentando apenas violação da 3FN devido à coluna horas_gastas.',
+      'A coluna telefones_contato viola a 1FN (ausência de atomicidade / atributo multivalorado), nome_tecnico viola a 2FN (dependência funcional parcial de parte da chave composta) e desc_status viola a 3FN (dependência funcional transitiva a partir do atributo não chave id_status); além disso, o Modelo Conceitual (MER/DER) é independente do SGBD, enquanto o Modelo Físico contempla detalhes específicos de implementação no SGBD escolhido.',
+      'A normalização até a 3FN tem como principal objetivo aumentar deliberadamente a redundância de dados para eliminar chaves estrangeiras e dispensar o uso de junções (JOIN).',
+    ],
+    correctIndex: 3,
     explanation:
-      'Gabarito: A (20 - 2).\nTeste de mesa passo a passo:\n1) O vetor tempos tem 5 elementos (tempos.Length = 5): {10, 25, 15, 30, 20}.\n2) O laço foreach acumula todos os valores em soma: 10 + 25 + 15 + 30 + 20 = 100.\n3) media = (double)100 / 5 = 20.0 (o cast (double) evita divisão inteira em C#).\n4) O laço for verifica cada elemento com a condição ESTRITA tempos[i] > 20:\n   • 10 > 20 (Falso)\n   • 25 > 20 (Verdadeiro → acimaMedia = 1)\n   • 15 > 20 (Falso)\n   • 30 > 20 (Verdadeiro → acimaMedia = 2)\n   • 20 > 20 (Falso! Atenção: ">" exige ser estritamente maior, então 20 não entra!)\n5) Console.WriteLine($"{media:F0} - {acimaMedia}") imprime "20 - 2".',
-    tags: ['C#', '.NET', 'foreach', 'for', 'arrays', 'lógica de programação'],
+      'Gabarito: D.\n• 1FN (Primeira Forma Normal): exige atributos atômicos (proíbe atributos multivalorados ou grupos repetitivos na mesma célula) → violada por telefones_contato.\n• 2FN (Segunda Forma Normal): exige estar na 1FN e NÃO possuir dependências funcionais parciais (todo atributo não chave deve depender da chave primária INTEIRA) → violada por nome_tecnico, que depende apenas de id_tecnico.\n• 3FN (Terceira Forma Normal): exige estar na 2FN e NÃO possuir dependências funcionais transitivas (nenhum atributo não chave pode depender de outro atributo não chave) → violada por desc_status, pois (id_chamado, id_tecnico) → id_status → desc_status.\n• Etapas de modelagem: Conceitual (MER/DER, independente de SGBD) → Lógico (tabelas, PK/FK, normalização) → Físico (dependente do SGBD: tipos de dados reais, índices, particionamento e storage).\n• Erro da alternativa E: normalização visa REDUZIR redundância e anomalias de inserção/atualização/exclusão (criando relações via PK/FK e JOIN).',
+    tags: ['modelagem de dados', 'MER e DER', 'normalização', '1FN 2FN 3FN'],
   },
   {
     id: 'sim3-q39',
@@ -994,21 +958,35 @@ class Program
     number: 39,
     isOfficial: false,
     subject: 'especificos',
-    topic: 'esp-seguranca-itil-lgpd',
+    topic: 'esp-bd-sql-prog',
     difficulty: 'avancado',
+    codeBlock: {
+      language: 'sql',
+      code: `-- Tabela CHAMADOS (id, setor, horas):
+-- (1, 'Saude',    4), (2, 'Saude',    6),
+-- (3, 'Educacao', 3), (4, 'Educacao', 2),
+-- (5, 'Financas', 8), (6, 'Saude',    5)
+
+SELECT setor, SUM(horas) AS total_horas
+FROM chamados
+WHERE horas >= 3
+GROUP BY setor
+HAVING SUM(horas) >= 8
+ORDER BY total_horas DESC;`,
+    },
     statement:
-      'Na criptografia assimétrica (como no algoritmo RSA), cada usuário dispõe de um par matematicamente relacionado de chaves: uma chave pública e uma chave privada. Suponha que Ana deseje enviar um documento sigiloso para Bruno garantindo, simultaneamente:\n\n1) Confidencialidade (somente Bruno consiga ler o conteúdo); e\n2) Autenticidade, integridade e não repúdio por meio de assinatura digital.\n\nPara cumprir corretamente esses dois objetivos, Ana deverá utilizar, respectivamente:',
+      'Analise a consulta SQL apresentada acima e considere também os conceitos de Stored Procedures, Triggers e propriedades transacionais ACID em SGBDs relacionais. Assinale a alternativa CORRETA.',
     options: [
-      'a chave privada de Ana para garantir confidencialidade e a chave pública de Bruno para assinar digitalmente o documento.',
-      'a chave pública de Ana para garantir confidencialidade e a chave privada de Bruno para assinar digitalmente o documento.',
-      'a chave pública de Bruno para cifrar o conteúdo (confidencialidade) e a chave privada de Ana para assinar o resumo criptográfico/hash (assinatura digital).',
-      'a chave privada de Bruno para cifrar o conteúdo e a chave pública de Ana para gerar a assinatura digital.',
-      'uma única chave secreta idêntica em ambos os processos, pois a criptografia assimétrica utiliza a mesma chave para cifrar e assinar.',
+      'A consulta retorna 3 linhas (incluindo Educacao com 5 horas), pois a cláusula WHERE é avaliada somente após o GROUP BY; e um TRIGGER é disparado automaticamente em consultas SELECT para auditar leituras.',
+      'A consulta gera erro de sintaxe porque HAVING e WHERE não podem coexistir na mesma instrução SELECT; e o comando ROLLBACK confirma permanentemente as alterações da transação no disco (propriedade de Durabilidade).',
+      'A consulta retorna apenas 1 linha (Saude, 15), pois HAVING SUM(horas) >= 8 descarta valores exatamente iguais a 8; e Stored Procedures são disparadas automaticamente pelo SGBD sem chamada explícita, ao contrário de Triggers.',
+      'A consulta retorna 2 linhas (Saude com 15 e Financas com 8); e tanto TRIGGER quanto STORED PROCEDURE são acionados automaticamente por comandos SELECT, garantindo a propriedade de Atomicidade do modelo ACID.',
+      'A consulta retorna exatamente 2 linhas — (\'Saude\', 15) e (\'Financas\', 8) —, pois WHERE filtra linhas antes do agrupamento e HAVING filtra grupos agregados; além disso, Triggers são acionados automaticamente por eventos DML (INSERT, UPDATE, DELETE), mas NÃO em comandos SELECT, enquanto Stored Procedures são invocadas explicitamente e o controle transacional ACID emprega COMMIT (confirmação definitiva) e ROLLBACK (desfazimento integral em caso de falha, preservando a Atomicidade).',
     ],
-    correctIndex: 2,
+    correctIndex: 4,
     explanation:
-      'Gabarito: C. REGRA DE OURO DA CRIPTOGRAFIA ASSIMÉTRICA EM CONCURSOS:\n• CONFIDENCIALIDADE (sigilo): o remetente (Ana) cifra com a CHAVE PÚBLICA DO DESTINATÁRIO (Bruno) → assim, apenas Bruno consegue decifrar com sua própria chave privada!\n• ASSINATURA DIGITAL (autenticidade, integridade e não repúdio): o remetente (Ana) gera o hash do documento e o cifra com a CHAVE PRIVADA DO REMETENTE (Ana) → assim, Bruno verifica usando a chave pública de Ana!\n(Nota: uma chave privada jamais deve sair do controle de seu titular, logo Ana nunca teria acesso à chave privada de Bruno; e usar uma única chave compartilhada caracteriza criptografia SIMÉTRICA, como AES.)',
-    tags: ['criptografia assimétrica', 'assinatura digital', 'chave pública', 'chave privada', 'segurança'],
+      'Gabarito: E.\n1. Execução lógica da consulta SQL:\n   • WHERE horas >= 3 (filtra linhas ANTES do agrupamento): exclui apenas o registro (4, \'Educacao\', 2), mantendo 5 registros.\n   • GROUP BY setor + SUM(horas):\n     - \'Saude\': 4 + 6 + 5 = 15\n     - \'Educacao\': 3\n     - \'Financas\': 8\n   • HAVING SUM(horas) >= 8 (filtra GRUPOS após agregação): elimina \'Educacao\' (3 < 8) e mantém \'Saude\' (15) e \'Financas\' (8).\n   • ORDER BY total_horas DESC: retorna 2 linhas nessa ordem → (\'Saude\', 15) e (\'Financas\', 8).\n2. Triggers vs Stored Procedures vs ACID (pegadinha clássica da banca Avança SP — Varginha 2025!):\n   • Trigger: disparado automaticamente por eventos DML (INSERT, UPDATE, DELETE) ou DDL — JAMAIS em SELECT.\n   • Stored Procedure: sub-rotina armazenada executada mediante chamada explícita (CALL / EXEC).\n   • ACID: COMMIT confirma a transação de forma durável; ROLLBACK desfaz integralmente as operações pendentes em caso de erro (Atomicidade: tudo ou nada).',
+    tags: ['SQL', 'GROUP BY e HAVING', 'Triggers', 'Stored Procedures', 'ACID'],
   },
   {
     id: 'sim3-q40',
@@ -1019,19 +997,19 @@ class Program
     isOfficial: false,
     subject: 'especificos',
     topic: 'esp-seguranca-itil-lgpd',
-    difficulty: 'avancado',
+    difficulty: 'intermediario',
     statement:
-      'No âmbito da governança de serviços de TI e da proteção de dados no setor público municipal, analise as proposições abaixo sobre a LGPD (Lei nº 13.709/2018) e a ITIL v4:\n\nI. De acordo com a LGPD, o princípio da necessidade determina que o tratamento de dados pessoais deve limitar-se ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos.\nII. Na LGPD, o consentimento do titular é a única base legal que autoriza a Administração Pública a tratar dados pessoais, sendo vedado o tratamento para execução de políticas públicas ou cumprimento de obrigação legal sem prévia autorização expressa.\nIII. No gerenciamento de serviços de TI, o SLA (Acordo de Nível de Serviço) é firmado entre o provedor de serviços de TI e o cliente, enquanto o OLA (Acordo de Nível Operacional) é um acordo interno entre equipes do próprio provedor de TI para sustentar o cumprimento do SLA.\nIV. Na ITIL v4, a prática de Habilitação de Mudanças (Gerenciamento de Mudanças) busca maximizar o número de mudanças bem-sucedidas avaliando riscos, autorizando mudanças e gerenciando o cronograma, enquanto a Central de Serviços (Service Desk) atua como ponto único de contato (SPOC) entre o provedor e os usuários.\n\nEstá CORRETO o que se afirma APENAS em:',
+      'No gerenciamento de serviços de TI baseado nas boas práticas do ITIL v4 e na conduta ética do Técnico de Suporte em Informática na Administração Pública, analise as três situações abaixo:\n\n1. Diversos usuários de uma secretaria relataram queda súbita no acesso ao sistema de protocolo; a equipe aplicou rapidamente uma solução de contorno (workaround) para restabelecer o serviço no menor tempo possível.\n2. Após a retomada do atendimento, os especialistas investigaram os logs para identificar a causa raiz recorrente dessas quedas, registrando a falha analisada e a solução de contorno na Base de Dados de Erros Conhecidos (KEDB).\n3. Para corrigir definitivamente o defeito aplicando um patch no servidor de produção de forma controlada e com avaliação de riscos, abriu-se uma solicitação formal de alteração.\n\nNo ITIL v4, as situações 1, 2 e 3 correspondem, correta e respectivamente, às práticas de gerenciamento/habilitação de __________, __________ e __________, sendo ainda dever ético do técnico no serviço público __________.',
     options: [
-      'I e III.',
-      'I, II e IV.',
-      'II, III e IV.',
-      'I, III e IV.',
-      'I, II, III e IV.',
+      'Problemas – Incidentes – Capacidade – priorizar chamados de amigos próximos acima dos níveis críticos definidos no SLA.',
+      'Mudanças – Problemas – Incidentes – divulgar em redes sociais os dados pessoais visualizados em telas de atendimento para demonstrar transparência.',
+      'Incidentes – Problemas – Mudanças – atuar com impessoalidade, urbanidade e sigilo profissional sobre informações acessadas durante o suporte, respeitando as prioridades técnicas pactuadas em SLA (com o cliente/órgão) e OLA (entre equipes internas de TI).',
+      'Incidentes – Mudanças – Problemas – utilizar licenças piratas nas estações municipais sempre que o orçamento demorar, em nome da eficiência administrativa.',
+      'Erros Conhecidos – Disponibilidade – Incidentes – repassar sua senha pessoal de administrador de rede a estagiários e usuários para agilizar atendimentos sob pressão de SLA.',
     ],
-    correctIndex: 3,
+    correctIndex: 2,
     explanation:
-      'Gabarito: D (I, III e IV).\n• I (CORRETA): Literalidade do Art. 6º, inciso III da LGPD (princípio da necessidade / minimização de dados).\n• II (INCORRETA): O consentimento é apenas UMA das dez hipóteses legais do Art. 7º da LGPD! A Administração Pública pode tratar dados pessoais independentemente de consentimento para cumprimento de obrigação legal/regulatória (Art. 7º, II) e execução de políticas públicas (Art. 7º, III e Art. 23).\n• III (CORRETA): SLA = acordo externo provedor ↔ cliente; OLA = acordo interno entre equipes do próprio provedor; UC (Underpinning Contract) = contrato de apoio com fornecedor externo.\n• IV (CORRETA): Define precisamente os propósitos das práticas de Habilitação de Mudanças (Change Enablement) e Central de Serviços (Service Desk = SPOC) na ITIL v4.',
-    tags: ['LGPD', 'ITIL v4', 'SLA', 'OLA', 'Central de Serviços', 'Gerenciamento de Mudanças'],
+      'Gabarito: C (Incidentes – Problemas – Mudanças; conduta ética e SLA/OLA).\n• Situação 1 — Gerenciamento de Incidentes: foco em restaurar a operação normal do serviço o mais rápido possível após interrupção não planejada, inclusive utilizando solução de contorno (workaround).\n• Situação 2 — Gerenciamento de Problemas: foco em investigar a causa raiz de um ou mais incidentes, documentando Erros Conhecidos (causa raiz identificada + workaround) na KEDB.\n• Situação 3 — Habilitação/Gerenciamento de Mudanças: garante que alterações em produção (como patches definitivos) sejam avaliadas, autorizadas e implementadas de forma controlada para minimizar riscos.\n• Acordos e Ética Pública: SLA (Service Level Agreement) formaliza metas de serviço com o cliente/área usuária; OLA (Operational Level Agreement) define compromissos entre equipes internas de TI. O servidor técnico deve observar impessoalidade, legalidade, sigilo funcional, urbanidade e respeito à segurança da informação (nunca compartilhando credenciais administrativas nem favorecendo conhecidos).',
+    tags: ['ITIL v4', 'Incidente', 'Problema', 'Mudança', 'KEDB', 'SLA e OLA', 'ética profissional'],
   },
 ];

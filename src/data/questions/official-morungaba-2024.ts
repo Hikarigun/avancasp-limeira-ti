@@ -318,7 +318,8 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     tags: ['MDC', 'divisibilidade', 'problemas clássicos'],
   },
 
-  // NOÇÕES DE INFORMÁTICA (16-20) — Prova Oficial Avança SP Morungaba 01/2024 (Nível Técnico)
+  // SISTEMAS OPERACIONAIS, OFFICE E WEB (16-20) — Prova Oficial Avança SP Morungaba 01/2024
+  // (No Edital Oficial de Limeira 01/2026, esses tópicos integram Conhecimentos Específicos — pág. 92)
   {
     id: 'morungaba-2024-q16',
     examId: 'morungaba-2024',
@@ -326,7 +327,7 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     year: 2024,
     number: 16,
     isOfficial: true,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement:
@@ -344,7 +345,7 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     year: 2024,
     number: 17,
     isOfficial: true,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement:
@@ -368,7 +369,7 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     year: 2024,
     number: 18,
     isOfficial: true,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement: 'Em relação aos conceitos fundamentais que regem a navegação na Internet, a que está associada a sigla FTP:',
@@ -391,7 +392,7 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     year: 2024,
     number: 19,
     isOfficial: true,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'basico',
     statement: 'No Microsoft Word, qual efeito é produzido ao utilizar o atalho de teclado Ctrl + End:',
@@ -414,7 +415,7 @@ export const OFFICIAL_MORUNGABA_2024: Question[] = [
     year: 2024,
     number: 20,
     isOfficial: true,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'intermediario',
     statement:

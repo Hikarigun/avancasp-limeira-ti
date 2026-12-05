@@ -214,22 +214,23 @@ export function App() {
           </button>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Navegação Principal">
-            {navItems.map(({ id, label, icon: Icon, badge }) => {
+          <nav className="hidden items-center gap-0.5 xl:gap-1 lg:flex" aria-label="Navegação Principal">
+            {navItems.map(({ id, label, shortLabel, icon: Icon, badge }) => {
               const active = activeTab === id;
               return (
                 <button
                   key={id}
                   type="button"
                   onClick={() => handleNavigate(id)}
-                  className={`relative inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold transition ${
+                  className={`relative inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-2 text-xs font-bold transition xl:px-3 ${
                     active
                       ? 'bg-indigo-600 text-white shadow-xs'
                       : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white'
                   }`}
                 >
                   <Icon className="h-4 w-4" />
-                  <span>{label}</span>
+                  <span className="xl:hidden">{shortLabel}</span>
+                  <span className="hidden xl:inline">{label}</span>
                   {badge !== undefined && badge > 0 && (
                     <span
                       className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] font-extrabold ${

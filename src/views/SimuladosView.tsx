@@ -107,21 +107,20 @@ export function SimuladosView({
 
   const startCustomLimeiraSimulado = () => {
     const lp = shuffle(questions.filter((q) => q.subject === 'portugues' && !q.annulled)).slice(0, 10);
-    const mat = shuffle(questions.filter((q) => q.subject === 'matematica' && !q.annulled)).slice(0, 5);
-    const inf = shuffle(questions.filter((q) => q.subject === 'nocoes_info' && !q.annulled)).slice(0, 5);
+    const mat = shuffle(questions.filter((q) => q.subject === 'matematica' && !q.annulled)).slice(0, 10);
     const esp = shuffle(questions.filter((q) => q.subject === 'especificos' && !q.annulled)).slice(0, 20);
-    const items = [...lp, ...mat, ...inf, ...esp];
+    const items = [...lp, ...mat, ...esp];
     const customMeta: ExamMeta = {
       id: `custom-limeira-${Date.now()}`,
       title: 'Simulado Aleatório — Grade Exata Limeira 01/2026',
-      subtitle: '40 questões sorteadas (10 LP • 5 Mat/RL • 5 Noções Info • 20 Específicos)',
+      subtitle: '40 questões sorteadas (10 LP • 10 Mat/RL • 20 Específicos TI)',
       organization: 'Gerador Inteligente AvançaTI',
       year: 2026,
       isOfficial: false,
       durationMinutes: 180,
       questionCount: items.length,
-      description: 'Prova montada dinamicamente respeitando exatamente a proporção de Limeira/SP.',
-      badge: 'Gerador Dinâmico',
+      description: 'Prova montada dinamicamente respeitando exatamente a grade oficial da pág. 30 do Edital de Limeira/SP.',
+      badge: 'Gerador • 10/10/20',
     };
     setSession({
       exam: customMeta,
@@ -263,13 +262,18 @@ export function SimuladosView({
               </div>
 
               <div className="rounded-2xl bg-slate-50 p-4 text-center dark:bg-slate-800/60">
-                <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Acertos / Total</p>
+                <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Acertos / Nota (Escala 0–10)</p>
                 <p className="mt-1 text-4xl font-extrabold text-slate-900 dark:text-white">
                   {res.correctCount}
                   <span className="text-xl text-slate-400">/{res.totalQuestions}</span>
                 </p>
-                <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                  {res.totalQuestions - res.correctCount} erro(s) ou em branco
+                <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                  Nota: {((10 / res.totalQuestions) * res.correctCount).toFixed(2).replace('.', ',')} •{' '}
+                  {res.percentage >= 50 ? (
+                    <span className="text-emerald-600 dark:text-emerald-400">Habilitado (corte ≥ 5,0)</span>
+                  ) : (
+                    <span className="text-rose-600 dark:text-rose-400">Abaixo do corte (5,0)</span>
+                  )}
                 </p>
               </div>
 

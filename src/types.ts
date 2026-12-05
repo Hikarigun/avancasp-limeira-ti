@@ -1,4 +1,4 @@
-export type SubjectId = 'portugues' | 'matematica' | 'nocoes_info' | 'especificos';
+export type SubjectId = 'portugues' | 'matematica' | 'especificos';
 
 export type TopicId =
   | 'lp-interpretacao'

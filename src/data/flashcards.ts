@@ -350,13 +350,14 @@ export const FLASHCARDS: Flashcard[] = [
   },
 
   // =========================================================================
-  // NOÇÕES DE INFORMÁTICA — 14 flashcards (fc-037 a fc-050)
+  // CONHECIMENTOS ESPECÍFICOS: PRODUTIVIDADE (OFFICE/LIBREOFFICE), WINDOWS & WEB (fc-037 a fc-050)
+  // (No Edital Oficial de Limeira 01/2026, pág. 92, integram Conhecimentos Específicos)
   // =========================================================================
 
   // --- inf-office (8) ---
   {
     id: 'fc-037',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'No Microsoft Word (PT-BR), o que fazem Ctrl+Home, Ctrl+End, Ctrl+B, Ctrl+S, Ctrl+Z e Ctrl+R/Y?',
     back: '• Ctrl+Home: vai para o INÍCIO do documento | Ctrl+End: vai para o FIM.\n• Ctrl+B: SALVAR (pegadinha clássica! Não é Negrito no Word PT-BR).\n• Ctrl+S: SUBLINHADO (Negrito = Ctrl+N; Itálico = Ctrl+I).\n• Ctrl+Z: Desfazer | Ctrl+R (ou Ctrl+Y): Refazer/Repetir.\nDica: no LibreOffice Writer PT-BR é diferente (Ctrl+S salva e Ctrl+B aplica negrito).',
@@ -365,7 +366,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-038',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Qual atalho aciona o Pincel de Formatação e outros comandos-chave no Word (PT-BR)?',
     back: '• Ctrl+Shift+C: copia apenas a FORMATAÇÃO (Pincel de Formatação).\n• Ctrl+Shift+V: cola apenas a FORMATAÇÃO copiada.\n• Outros queridinhos da Avança SP no Word PT-BR:\n  Ctrl+T (Selecionar Tudo), Ctrl+L (Localizar), Ctrl+U (Substituir), Ctrl+P (Imprimir), Ctrl+K (Inserir Hiperlink), Ctrl+Enter (Quebra de página).',
@@ -374,7 +375,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-039',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Para que serve a função ARRUMAR(texto) no Microsoft Excel?',
     back: 'Remove todos os ESPAÇOS EXTRAS de um texto (no início, no fim e espaços duplicados no meio), mantendo apenas UM espaço simples entre as palavras.\n• Ex.: =ARRUMAR("  Prefeitura   de  Limeira  ") retorna "Prefeitura de Limeira".\nAtenção: ela NÃO corrige erros ortográficos nem ordena dados!',
@@ -383,7 +384,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-040',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Como funciona a função PROCV no Excel e o que define seu 4º argumento?',
     back: 'Sintaxe: =PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo])\n• Busca VERTICALMENTE na 1ª coluna à esquerda da matriz e retorna o valor da coluna indicada pelo índice (1, 2, 3...).\n• 4º argumento: FALSO (ou 0) = correspondência EXATA; VERDADEIRO (ou 1, padrão se omitido) = correspondência aproximada (exige 1ª coluna ordenada).',
@@ -392,7 +393,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-041',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Qual é a sintaxe das funções SE e CONT.SE no Excel?',
     back: '• =SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)\n  Ex.: =SE(A1>=7; "Aprovado"; "Reprovado")\n• =CONT.SE(intervalo; critérios): conta quantas células do intervalo atendem a UMA condição.\n  Ex.: =CONT.SE(B1:B10; ">50") — critérios com operadores vão entre aspas!\n• Bônus: SOMASE soma células que atendem ao critério.',
@@ -401,7 +402,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-042',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'No Excel, diferencie os operadores ":" e ";" e as funções SOMA, MÉDIA, CONT.NÚM e CONT.VALORES.',
     back: '• Dois-pontos (:) = ATÉ (intervalo contínuo: A1:A5 soma 5 células).\n• Ponto e vírgula (;) = E (células avulsas: A1;A5 soma apenas 2 células).\n• SOMA / MÉDIA: ignoram células vazias e textos.\n• CONT.NÚM: conta só células com NÚMEROS (inclui datas).\n• CONT.VALORES: conta qualquer célula NÃO VAZIA (números + textos).',
@@ -410,7 +411,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-043',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Qual é a diferença entre referência Relativa (A1), Absoluta ($A$1) e Mista ($A1 / A$1) no Excel?',
     back: '• Relativa (A1): ajusta linha e coluna ao copiar/arrastar a fórmula.\n• Absoluta ($A$1): trava COLUNA e LINHA (não muda ao arrastar).\n• Mista: $A1 trava só a coluna A; A$1 trava só a linha 1.\nAtalho de prova: a tecla F4 alterna automaticamente entre A1 → $A$1 → A$1 → $A1 na barra de fórmulas!',
@@ -419,7 +420,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-044',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     front: 'Associe as extensões DOCX, ODT, XLSX, ODS, PDF, RTF e TXT aos seus formatos.',
     back: '• DOCX: documento padrão Microsoft Word (2007+) | ODT: LibreOffice Writer (OpenDocument Text).\n• XLSX: planilha Microsoft Excel | ODS: LibreOffice Calc (OpenDocument Spreadsheet).\n• PDF: formato portátil que preserva layout para leitura/impressão.\n• RTF: Rich Text Format (texto com formatação básica, multiplataforma).\n• TXT: texto puro, SEM formatação de fonte/cor/imagens.',
@@ -430,7 +431,7 @@ export const FLASHCARDS: Flashcard[] = [
   // --- inf-windows-web (6) ---
   {
     id: 'fc-045',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'Qual é a diferença entre Conta Administrador e Conta Padrão no Windows 10/11?',
     back: '• Conta Administrador: controle total do sistema — instala/desinstala programas, altera configurações globais, gerencia outras contas e acessa áreas protegidas.\n• Conta Padrão: uso diário seguro — executa programas já instalados e altera só suas preferências pessoais; exige credencial de admin (via UAC) para mudanças no sistema.\nBoa prática de segurança: usar Conta Padrão no dia a dia.',
@@ -439,7 +440,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-046',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'Qual é a diferença entre Delete e Shift+Delete no Windows, e o que NÃO vai para a Lixeira?',
     back: '• Delete: envia o arquivo do disco local para a Lixeira (pode ser restaurado).\n• Shift+Delete: exclui PERMANENTEMENTE sem passar pela Lixeira.\nNÃO vão para a Lixeira (exclusão direta mesmo com Delete simples):\n1. Arquivos em pendrives / cartões SD (mídias removíveis)\n2. Arquivos em pastas compartilhadas de rede\n3. Arquivos maiores que o tamanho máximo configurado da Lixeira.',
@@ -448,7 +449,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-047',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'O que abrem os atalhos Win+I, Win+E, Win+L, Win+D e Ctrl+Shift+Esc no Windows 10/11?',
     back: '• Win+I: abre Configurações do Windows.\n• Win+E: abre o Explorador de Arquivos.\n• Win+L: BLOQUEIA a sessão (Lock) — essencial ao sair da mesa!\n• Win+D: exibe/oculta a Área de Trabalho (Desktop).\n• Ctrl+Shift+Esc: abre diretamente o Gerenciador de Tarefas (sem passar pela tela do Ctrl+Alt+Del).',
@@ -457,7 +458,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-048',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'Qual é o atalho da Navegação Anônima e o que ela NÃO oculta?',
     back: '• Atalhos: Ctrl+Shift+N (Chrome e Edge "InPrivate") | Ctrl+Shift+P (Firefox "Privativa").\n• Ao fechar a janela, o navegador NÃO salva: histórico, cookies da sessão, cache e dados de formulário.\n• PEGADINHA DE PROVA: ela NÃO torna você anônimo na internet! Provedor (ISP), rede da empresa/escola e sites visitados ainda veem seu IP. Downloads e favoritos salvos permanecem no PC!',
@@ -466,7 +467,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-049',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'Qual é a diferença entre os campos Para, CC e CCO no envio de e-mails?',
     back: '• Para (To): destinatários principais — todos veem esses endereços.\n• CC (Com Cópia / Carbon Copy): destinatários secundários — TODOS veem quem está em Para e CC.\n• CCO (Com Cópia Oculta / Blind Carbon Copy): endereços invisíveis para os demais! Quem está em CCO vê Para e CC, mas NÃO vê outros destinatários em CCO.\nAtenção: "Responder a todos" NÃO responde a quem recebeu em CCO.',
@@ -475,7 +476,7 @@ export const FLASHCARDS: Flashcard[] = [
   },
   {
     id: 'fc-050',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     front: 'Qual é a diferença entre COOKIES e CACHE no navegador web?',
     back: '• Cookies: pequenos arquivos de TEXTO gravados pelos sites para guardar preferências, sessões de login, carrinho de compras e rastreamento.\n• Cache: armazenamento temporário local de arquivos estáticos (imagens, CSS, scripts) para acelerar o carregamento nas próximas visitas.\nDica: limpar cookies desloga dos sites; limpar cache força recarregar os arquivos atualizados da página.',
@@ -1041,5 +1042,144 @@ export const FLASHCARDS: Flashcard[] = [
     back: '• Plataforma .NET (Microsoft): executa código gerenciado pelo CLR (Common Language Runtime); principais linguagens: C# (tipagem forte, orientada a objetos) e VB.NET (compiladas para código intermediário IL).\n• PHP (server-side web): variáveis SEMPRE iniciam com "$" ($idade = 20); constantes com define() ou const; acesso a propriedades/métodos de objetos com "->" ($obj->nome).\n• Operadores PHP: "=" atribuição | "==" igualdade de valor | "===" idêntico (valor E tipo).',
     hint: '.NET = CLR + C#/VB.NET; PHP = "$" em variáveis, "->" em objetos e "===" compara valor e tipo.',
     tags: ['php', 'dotnet', 'programação'],
+  },
+
+  // =========================================================================
+  // REFORÇO DIRETO DO EDITAL OFICIAL LIMEIRA 01/2026 (fc-111 a fc-125)
+  // =========================================================================
+  {
+    id: 'fc-111',
+    subject: 'especificos',
+    topic: 'esp-arquitetura-hw',
+    front: 'Resuma a tabela-verdade das 6 portas lógicas digitais essenciais (AND, OR, NOT, NAND, NOR, XOR).',
+    back: '• AND (A · B): saída 1 SOMENTE se todas as entradas forem 1.\n• OR (A + B): saída 0 SOMENTE se todas as entradas forem 0.\n• NOT (Ā): inverte a entrada (0 → 1; 1 → 0).\n• NAND: oposto da AND (saída 0 só em 1,1) — porta universal!\n• NOR: oposto da OR (saída 1 só em 0,0) — porta universal!\n• XOR (OU Exclusivo, A ⊕ B): saída 1 quando as entradas são DIFERENTES (0,1 ou 1,0).',
+    hint: 'NAND e NOR são portas universais; XOR só dá 1 quando as entradas divergem.',
+    tags: ['lógica-digital', 'portas-lógicas', 'hardware'],
+  },
+  {
+    id: 'fc-112',
+    subject: 'especificos',
+    topic: 'esp-arquitetura-hw',
+    front: 'Como converter rapidamente entre Binário (base 2), Decimal (base 10) e Hexadecimal (base 16)?',
+    back: '• Binário → Decimal: some os pesos das posições com bit 1 (128, 64, 32, 16, 8, 4, 2, 1).\n• Decimal → Binário: divisões sucessivas por 2 (lendo os restos de baixo para cima) ou soma de potências de 2.\n• Binário ↔ Hexadecimal: cada dígito HEX representa exatamente 4 bits (1 nibble): A=10 (1010), B=11 (1011), C=12 (1100), D=13 (1101), E=14 (1110), F=15 (1111). Ex.: 1111 1111₂ = FF₁₆ = 255₁₀.',
+    hint: 'Cada dígito hexadecimal equivale a exatamente 4 bits (um nibble).',
+    tags: ['binário', 'hexadecimal', 'lógica-digital'],
+  },
+  {
+    id: 'fc-113',
+    subject: 'especificos',
+    topic: 'esp-seguranca-itil-lgpd',
+    front: 'Qual é a diferença entre Hypervisor Tipo 1 (Bare-Metal) e Tipo 2 (Hosted), e entre VM e Container?',
+    back: '• Hypervisor Tipo 1 (Bare-Metal): instala-se direto sobre o hardware físico (VMware ESXi, Hyper-V, KVM/Proxmox) → maior desempenho, padrão corporativo.\n• Hypervisor Tipo 2 (Hosted): roda sobre um SO hospedeiro (VirtualBox, VMware Workstation) → ideal para testes/desktop.\n• VM vs Container: cada VM carrega um SO convidado completo (kernel próprio); Containers (Docker) compartilham o KERNEL do SO host → mais leves e rápidos.\n• Atenção: Snapshot de VM serve para rollback rápido, NÃO substitui backup!',
+    hint: 'Tipo 1 = direto no ferro; Tipo 2 = sobre Windows/Linux; Container compartilha o kernel.',
+    tags: ['virtualização', 'hypervisor', 'docker', 'snapshot'],
+  },
+  {
+    id: 'fc-114',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Diferencie as estruturas de dados: Vetor (Array), Lista Encadeada, Pilha (Stack), Fila (Queue) e Árvore.',
+    back: '• Vetor (Array): tamanho fixo, posições contíguas na memória, acesso direto por índice O(1).\n• Lista Encadeada: nós ligados por ponteiros, inserção/remoção dinâmica sem deslocar blocos.\n• Pilha (Stack): política LIFO (último a entrar, primeiro a sair) — push/pop (ex.: Ctrl+Z, chamadas de função).\n• Fila (Queue): política FIFO (primeiro a entrar, primeiro a sair) — enqueue/dequeue (ex.: spool de impressão).\n• Árvore: estrutura hierárquica não linear com raiz, nós internos e folhas.',
+    hint: 'Pilha = LIFO (pilha de pratos); Fila = FIFO (fila de banco); Árvore = hierarquia com raiz.',
+    tags: ['estruturas-de-dados', 'pilha', 'fila', 'programação'],
+  },
+  {
+    id: 'fc-115',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Quais são os 8 comandos essenciais do Git no controle de versão distribuído?',
+    back: '• git init: inicia um novo repositório local.\n• git clone <url>: copia um repositório remoto completo.\n• git status: verifica arquivos modificados e no staging.\n• git add: envia alterações para a área de staging (preparação).\n• git commit -m "...": grava o snapshot no histórico local.\n• git push / git pull: envia commits ao remoto / baixa e mescla atualizações do remoto (fetch + merge).\n• git branch / git merge: gerencia ramificações e une branches.',
+    hint: 'Fluxo diário: status → add → commit → push (e pull para trazer do remoto).',
+    tags: ['git', 'controle-de-versão', 'programação'],
+  },
+  {
+    id: 'fc-116',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Quais são os 4 pilares da Programação Orientada a Objetos (POO)?',
+    back: '1. Abstração: modelar apenas características essenciais do mundo real em classes/objetos.\n2. Encapsulamento: proteger atributos internos (private/protected) expondo acesso controlado via métodos (getters/setters).\n3. Herança: subclasse reutiliza atributos e métodos de uma superclasse (extends / ":").\n4. Polimorfismo: objetos de classes diferentes respondem de formas distintas à mesma mensagem/método (sobrescrita @Override ou sobrecarga).',
+    hint: 'Mnemônico AEHP: Abstração, Encapsulamento, Herança e Polimorfismo.',
+    tags: ['poo', 'java', 'csharp', 'php'],
+  },
+  {
+    id: 'fc-117',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Diferencie Java e JavaScript nos aspectos mais cobrados em provas de TI.',
+    back: '• Java: fortemente tipada, orientada a objetos, compilada em BYTECODE (.class) executado pela JVM ("write once, run anywhere").\n• JavaScript: tipagem dinâmica, interpretada/JIT, padrão dos navegadores para manipular o DOM e eventos no front-end (também roda no servidor via Node.js).\n• Em JS: var (escopo função), let (escopo bloco, reatribuível), const (escopo bloco, sem reatribuição); "===" compara valor E tipo (estrito), "==" faz coerção.',
+    hint: 'Java = JVM + Bytecode + fortemente tipado; JS = navegador/DOM + Node.js + "===" estrito.',
+    tags: ['java', 'javascript', 'programação', 'web'],
+  },
+  {
+    id: 'fc-118',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Diferencie Modelagem Conceitual (MER/DER), Modelagem Lógica e Modelagem Física de Banco de Dados.',
+    back: '• Conceitual (MER / DER): alto nível, foco no negócio — Entidades (retângulo), Atributos (elipse), Relacionamentos (losango) e Cardinalidades (1:1, 1:N, N:N); independente de SGBD.\n• Lógica: converte o MER para o paradigma relacional (tabelas, colunas, PK, FK, normalização; N:N vira tabela associativa).\n• Física: código DDL concreto no SGBD escolhido (tipos exatos, índices, particionamento, armazenamento em disco).',
+    hint: 'Conceitual = negócio/DER; Lógica = tabelas/PK/FK; Física = SGBD/tipos/índices.',
+    tags: ['modelagem', 'mer', 'der', 'banco-de-dados'],
+  },
+  {
+    id: 'fc-119',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Quais são as 3 Formas Normais clássicas (1FN, 2FN, 3FN) e as características do PostgreSQL?',
+    back: '• 1FN: valores ATÔMICOS (sem campos multivalorados ou grupos repetitivos).\n• 2FN: estar na 1FN e eliminar dependência funcional PARCIAL (todo atributo não-chave depende da chave primária inteira).\n• 3FN: estar na 2FN e eliminar dependência TRANSITIVA (atributo não-chave não pode depender de outro não-chave).\n• PostgreSQL: SGBD objeto-relacional OPEN SOURCE (licença permissiva), porta padrão 5432, forte conformidade SQL/ACID, suporte a JSONB e MVCC.',
+    hint: '1FN = atômico; 2FN = sem dependência parcial; 3FN = sem dependência transitiva; Postgres = porta 5432.',
+    tags: ['normalização', 'postgresql', 'banco-de-dados'],
+  },
+  {
+    id: 'fc-120',
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    front: 'Diferencie Teste Unitário, Teste de Integração, Teste de Regressão e Caixa-Branca vs Caixa-Preta.',
+    back: '• Unitário: testa a menor unidade isolada (função/método).\n• Integração: testa a comunicação entre módulos/componentes.\n• Regressão: reexecuta testes após mudança no código para garantir que nada que funcionava quebrou.\n• Caixa-Preta: testa entradas e saídas (requisitos) SEM olhar o código-fonte.\n• Caixa-Branca: analisa a estrutura interna, caminhos e linhas do código-fonte.',
+    hint: 'Caixa-Preta = só entrada/saída; Caixa-Branca = enxerga o código; Regressão = garante que não quebrou o antigo.',
+    tags: ['testes', 'depuração', 'engenharia-software'],
+  },
+  {
+    id: 'fc-121',
+    subject: 'especificos',
+    topic: 'esp-seguranca-itil-lgpd',
+    front: 'Qual é a diferença entre Help Desk e Service Desk, e quais são os 3 níveis de suporte (N1, N2, N3)?',
+    back: '• Help Desk: foco tático/reativo em resolver incidentes pontuais rápidos de usuários.\n• Service Desk (ITIL): Ponto Único de Contato (SPOC) estratégico entre TI e negócio, gerenciando incidentes, requisições, problemas e comunicação contínua.\n• Níveis: N1 (primeiro atendimento, triagem, senhas, scripts básicos) → N2 (suporte técnico especializado, redes, SO, hardware avançado) → N3 (engenharia, desenvolvimento, fornecedores/arquitetura).',
+    hint: 'Service Desk = SPOC mais amplo da ITIL; N1 tria, N2 aprofunda, N3 é engenharia/fabricante.',
+    tags: ['help-desk', 'service-desk', 'itil', 'suporte'],
+  },
+  {
+    id: 'fc-122',
+    subject: 'especificos',
+    topic: 'esp-seguranca-itil-lgpd',
+    front: 'Quais são os deveres centrais da Ética Profissional para o Técnico de Suporte no serviço público?',
+    back: '1. Sigilo e confidencialidade sobre dados pessoais/sensíveis e informações institucionais.\n2. Impessoalidade, urbanidade e respeito no atendimento ao usuário interno e ao cidadão.\n3. Legalidade: usar apenas softwares devidamente licenciados e respeitar políticas de acesso.\n4. Transparência e rastreabilidade: registrar chamados e mudanças corretamente.\n5. Zelo pelo patrimônio público e recusa a vantagens indevidas ou conflitos de interesse.',
+    hint: 'Sigilo, respeito/impessoalidade, software legalizado, registro de chamados e zelo público.',
+    tags: ['ética-profissional', 'serviço-público', 'suporte'],
+  },
+  {
+    id: 'fc-123',
+    subject: 'especificos',
+    topic: 'esp-redes-protocolos',
+    front: 'Qual é a diferença entre Internet, Intranet e Extranet?',
+    back: '• Internet: rede mundial pública baseada na pilha TCP/IP, acesso irrestrito.\n• Intranet: rede PRIVADA interna de uma organização (ex.: Prefeitura de Limeira) que usa os MESMOS protocolos da Internet (HTTP/HTTPS, TCP/IP), restrita a servidores/colaboradores autorizados.\n• Extranet: extensão controlada da intranet que permite acesso autenticado a usuários EXTERNOS autorizados (fornecedores, parceiros, cidadãos via portal restrito).',
+    hint: 'Mesma tecnologia TCP/IP: Internet = todos; Intranet = só internos; Extranet = externos autorizados.',
+    tags: ['redes', 'intranet', 'extranet'],
+  },
+  {
+    id: 'fc-124',
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
+    front: 'Quais são as fórmulas essenciais de Área e Volume cobradas no Edital de Limeira?',
+    back: '• Áreas: Retângulo = b·h | Quadrado = L² | Triângulo = (b·h)/2 | Trapézio = [(B+b)·h]/2 | Círculo = π·r² (comprimento = 2·π·r).\n• Volumes: Cubo = a³ | Paralelepípedo = c·l·h | Cilindro = π·r²·h.\n• Conversões de ouro: 1 m³ = 1.000 litros | 1 dm³ = 1 litro | 1 cm³ = 1 mL.',
+    hint: 'Volume de prismas/cilindros = Área da Base × Altura; 1 m³ = 1.000 L.',
+    tags: ['geometria', 'área', 'volume', 'medidas'],
+  },
+  {
+    id: 'fc-125',
+    subject: 'matematica',
+    topic: 'mat-logica',
+    front: 'Qual é a estratégia para resolver questões de Relações Arbitrárias (associação) e Sequências Figurais?',
+    back: '• Relações Arbitrárias (pessoas × cargos × setores): monte uma MATRIZ (tabela de dupla entrada), marque "✓" nas certezas diretas e "✗" nas negações — cada linha e coluna tem exatamente um "✓"!\n• Sequências cíclicas/figurais (ex.: qual o 100º elemento de um ciclo de tamanho k?): divida a posição n por k e olhe o RESTO da divisão! Resto 1 = 1º item; Resto 2 = 2º item; Resto 0 = ÚLTIMO item do ciclo!',
+    hint: 'Associação → tabela ✓/✗; Sequência cíclica → divida a posição pelo período e use o RESTO!',
+    tags: ['relações-arbitrárias', 'sequências', 'raciocínio-lógico'],
   },
 ];

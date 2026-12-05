@@ -183,18 +183,18 @@ export const EXTRAS_LIMEIRA: Question[] = [
     topic: 'lp-ortografia-redacao',
     difficulty: 'intermediario',
     statement:
-      'De acordo com o Manual de Redação da Presidência da República (3ª edição), que estabelece os parâmetros da Redação Oficial no âmbito da Administração Pública, assinale a alternativa correta.',
+      'Assinale a alternativa em que TODAS as palavras estão grafadas rigorosamente de acordo com a ortografia oficial vigente da Língua Portuguesa.',
     options: [
-      'O fecho “Atenciosamente,” deve ser empregado exclusivamente quando o remetente se dirige a autoridades de hierarquia superior à sua.',
-      'Os pronomes de tratamento, como “Vossa Senhoria” e “Vossa Excelência”, exigem que os verbos e pronomes possessivos a eles referentes sejam flexionados na segunda pessoa do plural.',
-      'O atributo da impessoalidade na redação oficial permite ao servidor expressar opiniões pessoais e subjetivas, desde que redigidas em linguagem culta.',
-      'O fecho “Respeitosamente,” deve ser substituído por “Cordialmente,” em documentos encaminhados a autoridades de mesma hierarquia ou de hierarquia inferior.',
-      'A terceira edição do Manual extinguiu a distinção formal entre memorando, aviso e ofício, unificando essas espécies documentais sob a nomenclatura e a estrutura do Padrão Ofício.',
+      'exceção – paralização – privilégio – analisar.',
+      'exceção – paralisação – previlégio – analizar.',
+      'excessão – paralisação – privilégio – analisar.',
+      'exceção – paralisação – privilégio – analisar.',
+      'exceção – paralisação – privilégio – analizar.',
     ],
-    correctIndex: 4,
+    correctIndex: 3,
     explanation:
-      'Gabarito: E. A 3ª edição do MRPR (2018) aboliu a distinção entre aviso, ofício e memorando, adotando a nomenclatura única “Ofício” (Padrão Ofício) para todos. Erros das demais: (A) para hierarquia SUPERIOR usa-se “Respeitosamente,”; “Atenciosamente,” aplica-se a mesma hierarquia, hierarquia inferior e particulares; (B) pronomes de tratamento concordam sempre com a TERCEIRA pessoa (“Vossa Excelência encaminhou seu ofício”); (C) a impessoalidade veda marcas individuais e opiniões pessoais; (D) existem apenas dois fechos oficiais (“Respeitosamente,” e “Atenciosamente,”), não existindo “Cordialmente,”.',
-    tags: ['redação oficial', 'MRPR', 'padrão ofício', 'fechos'],
+      'Gabarito: D. Conferindo cada vocábulo clássico de provas da Avança SP: EXCEÇÃO (com "c" e "ç", nunca "ss" — diferente de "excesso"); PARALISAÇÃO (com "s", pois deriva de "paralisia", que já tem "s" no radical); PRIVILÉGIO (inicia com "pri-", nunca "pre-"); ANALISAR (com "s", pois deriva de "análise", com "s" no radical).',
+    tags: ['ortografia oficial', 'grafia', 'pegadinhas'],
   },
 
   // =========================================================================
@@ -394,7 +394,8 @@ export const EXTRAS_LIMEIRA: Question[] = [
   },
 
   // =========================================================================
-  // NOÇÕES DE INFORMÁTICA (Q17–Q24)
+  // CONHECIMENTOS ESPECÍFICOS: PRODUTIVIDADE (OFFICE/LIBREOFFICE), WEB E E-MAIL (Q17–Q24)
+  // (No Edital Oficial de Limeira 01/2026, pág. 92, integram Conhecimentos Específicos)
   // =========================================================================
   {
     id: 'extra-q17',
@@ -403,7 +404,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 17,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'intermediario',
     statement:
@@ -427,7 +428,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 18,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'intermediario',
     statement:
@@ -451,7 +452,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 19,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'intermediario',
     statement:
@@ -475,7 +476,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 20,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-office',
     difficulty: 'basico',
     statement:
@@ -499,7 +500,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 21,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement:
@@ -523,7 +524,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 22,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'intermediario',
     statement:
@@ -547,7 +548,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 23,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement:
@@ -571,7 +572,7 @@ export const EXTRAS_LIMEIRA: Question[] = [
     year: 2026,
     number: 24,
     isOfficial: false,
-    subject: 'nocoes_info',
+    subject: 'especificos',
     topic: 'inf-windows-web',
     difficulty: 'basico',
     statement:
@@ -1496,5 +1497,281 @@ export const EXTRAS_LIMEIRA: Question[] = [
     explanation:
       'Gabarito: E. Rastreando o laço for (i varia de 1 até 4) com total iniciando em 10:\n• i = 1: (1 == 3 é falso) → total = 10 + 1 = 11.\n• i = 2: (2 == 3 é falso) → total = 11 + 2 = 13.\n• i = 3: (3 == 3 é verdadeiro) → a instrução continue interrompe APENAS a iteração atual e salta para o incremento i++ (NÃO encerra o laço como break!). total permanece 13.\n• i = 4: (4 == 3 é falso) → total = 13 + 4 = 17.\nAo fim do laço, Console.WriteLine(total) exibe 17. Atenção: quem confunde continue com break marca 13 (opção A).',
     tags: ['C#', '.NET', 'laço for', 'continue', 'programação'],
+  },
+
+  // =========================================================================
+  // REFORÇO DIRETO DO EDITAL OFICIAL LIMEIRA 01/2026 (Q61–Q72)
+  // (Média Ponderada, Volume, Sequências, Relações Arbitrárias, Lógica Digital,
+  //  Virtualização, Ética, Estruturas de Dados, Git, Java/JS, MER/PostgreSQL)
+  // =========================================================================
+  {
+    id: 'extra-q61',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 61,
+    isOfficial: false,
+    subject: 'matematica',
+    topic: 'mat-mmc-media-juros',
+    difficulty: 'basico',
+    statement:
+      'Em uma avaliação técnica interna de TI, foram atribuídos pesos 2, 3 e 5, respectivamente, às provas de Língua Portuguesa, Matemática e Conhecimentos Específicos. Se um candidato obteve nota 7,0 em Língua Portuguesa, 6,0 em Matemática e 8,6 em Conhecimentos Específicos, qual foi sua média aritmética ponderada?',
+    options: ['7,2.', '7,4.', '7,5.', '7,8.', '8,0.'],
+    correctIndex: 2,
+    explanation:
+      'Gabarito: C. Na média aritmética ponderada, multiplica-se cada nota pelo respectivo peso e divide-se pela soma dos pesos:\nMp = (7,0 × 2 + 6,0 × 3 + 8,6 × 5) / (2 + 3 + 5)\nMp = (14 + 18 + 43) / 10 = 75 / 10 = 7,5.\n(Pegadinha: a média simples seria (7 + 6 + 8,6) ÷ 3 = 7,2 — opção A.)',
+    tags: ['média ponderada', 'estatística', 'matemática'],
+  },
+  {
+    id: 'extra-q62',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 62,
+    isOfficial: false,
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
+    difficulty: 'basico',
+    statement:
+      'Um reservatório de água em formato de paralelepípedo reto-retângulo possui dimensões internas de 2,5 metros de comprimento, 1,2 metro de largura e 0,8 metro de altura. Sabendo que 1 m³ equivale a 1.000 litros, qual é a capacidade total desse reservatório em litros?',
+    options: ['1.800 litros.', '2.200 litros.', '2.400 litros.', '2.600 litros.', '3.000 litros.'],
+    correctIndex: 2,
+    explanation:
+      'Gabarito: C. O volume do paralelepípedo é o produto das três dimensões: V = c × l × h = 2,5 × 1,2 × 0,8 = 3,0 × 0,8 = 2,4 m³. Como 1 m³ = 1.000 litros, temos 2,4 × 1.000 = 2.400 litros.',
+    tags: ['volume', 'geometria espacial', 'sistemas de medidas'],
+  },
+  {
+    id: 'extra-q63',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 63,
+    isOfficial: false,
+    subject: 'matematica',
+    topic: 'mat-algebra-geometria',
+    difficulty: 'intermediario',
+    statement:
+      'Considere a sequência numérica abaixo, formada segundo uma regularidade lógica constante:\n3, 7, 15, 31, 63, ...\n\nMantendo-se esse mesmo padrão de formação, qual é o 7º termo dessa sequência?',
+    options: ['127.', '191.', '254.', '255.', '511.'],
+    correctIndex: 3,
+    explanation:
+      'Gabarito: D. Observando a lei de formação, cada termo é igual ao dobro do anterior somado a 1 (aₙ = 2·aₙ₋₁ + 1), ou equivalentemente aₙ = 2^(n+1) − 1:\n• 1º termo = 3\n• 2º termo = 2×3 + 1 = 7\n• 3º termo = 2×7 + 1 = 15\n• 4º termo = 2×15 + 1 = 31\n• 5º termo = 2×31 + 1 = 63\n• 6º termo = 2×63 + 1 = 127 (pegadinha da opção A!)\n• 7º termo = 2×127 + 1 = 255.',
+    tags: ['sequências numéricas', 'raciocínio lógico', 'regularidades'],
+  },
+  {
+    id: 'extra-q64',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 64,
+    isOfficial: false,
+    subject: 'matematica',
+    topic: 'mat-logica',
+    difficulty: 'intermediario',
+    statement:
+      'Três técnicos de suporte — Ana, Bruno e Carla — trabalham cada um em um setor distinto (Redes, Banco de Dados e Help Desk) e utilizam sistemas operacionais diferentes (Linux, Windows e macOS), não necessariamente nessa ordem. Sabe-se que:\n\nI. Quem trabalha em Redes utiliza Linux.\nII. Bruno não trabalha em Redes nem em Help Desk.\nIII. Carla utiliza macOS.\n\nA partir exclusivamente dessas informações, conclui-se corretamente que:',
+    options: [
+      'Ana trabalha em Help Desk e utiliza Windows.',
+      'Bruno trabalha em Banco de Dados e utiliza Linux.',
+      'Carla trabalha em Redes e utiliza macOS.',
+      'Ana trabalha em Redes usando Linux, Bruno atua em Banco de Dados usando Windows e Carla atende no Help Desk usando macOS.',
+      'Bruno trabalha em Banco de Dados usando macOS e Ana atua em Redes usando Linux.',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Gabarito: D. Dedução passo a passo:\n1) Por (II), Bruno não é de Redes nem de Help Desk → logo, Bruno é de BANCO DE DADOS.\n2) Por (I) e (III), quem trabalha em Redes usa Linux, e Carla usa macOS → logo, Carla NÃO pode ser de Redes. Como Banco de Dados já é de Bruno, Carla é do HELP DESK (usando macOS).\n3) Por eliminação, Ana só pode ser de REDES → e, por (I), Ana utiliza LINUX.\n4) Sobrou apenas o sistema operacional Windows para Bruno (Banco de Dados).',
+    tags: ['relações arbitrárias', 'dedução lógica', 'associação lógica'],
+  },
+  {
+    id: 'extra-q65',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 65,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-arquitetura-hw',
+    difficulty: 'intermediario',
+    statement:
+      'Em circuitos combinacionais de lógica digital, considere duas entradas binárias com nível lógico alto (A = 1 e B = 1) aplicadas simultaneamente às portas lógicas AND, OR, NAND e XOR. Quais serão as respectivas saídas dessas quatro portas?',
+    options: [
+      '1, 1, 1 e 0.',
+      '1, 1, 0 e 1.',
+      '1, 1, 0 e 0.',
+      '0, 1, 0 e 0.',
+      '1, 0, 0 e 1.',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Gabarito: C. Avaliando cada porta lógica para A = 1 e B = 1:\n• AND (E): 1 · 1 = 1 (saída 1 somente se ambas forem 1).\n• OR (OU): 1 + 1 = 1 (saída 1 se pelo menos uma for 1).\n• NAND (NÃO-E): inverso da AND → ¬(1 · 1) = 0.\n• XOR (OU Exclusivo): saída 1 somente quando as entradas são DIFERENTES; como 1 e 1 são iguais, 1 ⊕ 1 = 0.',
+    tags: ['lógica digital', 'portas lógicas', 'AND', 'NAND', 'XOR'],
+  },
+  {
+    id: 'extra-q66',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 66,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-arquitetura-hw',
+    difficulty: 'intermediario',
+    statement:
+      'Na arquitetura de computadores e sistemas digitais, qual é a representação correta do número decimal 173 nas bases BINÁRIA (base 2) e HEXADECIMAL (base 16), respectivamente?',
+    options: [
+      '10101101₂ e AD₁₆.',
+      '10101011₂ e AB₁₆.',
+      '11001101₂ e CD₁₆.',
+      '10111101₂ e BD₁₆.',
+      '10101100₂ e AC₁₆.',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Gabarito: A. Decompondo 173 em potências de 2:\n173 = 128 + 32 + 8 + 4 + 1 = 1·2⁷ + 0·2⁶ + 1·2⁵ + 0·2⁴ + 1·2³ + 1·2² + 0·2¹ + 1·2⁰ = 10101101₂.\nPara converter binário em hexadecimal, agrupa-se em blocos de 4 bits (nibbles) da direita para a esquerda:\n• 1010₂ = 8 + 2 = 10 = A₁₆\n• 1101₂ = 8 + 4 + 1 = 13 = D₁₆\nResultado: AD₁₆ (conferência: 10×16 + 13 = 173).',
+    tags: ['lógica digital', 'binário', 'hexadecimal', 'sistemas numéricos'],
+  },
+  {
+    id: 'extra-q67',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 67,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-seguranca-itil-lgpd',
+    difficulty: 'intermediario',
+    statement:
+      'Sobre os conceitos de virtualização de servidores e estações de trabalho empregados em ambientes corporativos e públicos, assinale a alternativa correta.',
+    options: [
+      'Um hipervisor Tipo 2 (Hosted), como o Oracle VirtualBox, é instalado diretamente sobre o hardware físico (bare-metal), dispensando qualquer sistema operacional hospedeiro.',
+      'Um hipervisor Tipo 1 (Bare-Metal), como VMware ESXi, Microsoft Hyper-V ou KVM/Proxmox, executa diretamente sobre o hardware do servidor físico, oferecendo melhor desempenho e isolamento para ambientes de produção.',
+      'Um snapshot de máquina virtual substitui integralmente uma política de backup externo (off-site), pois permanece intacto mesmo em caso de perda física total do servidor e do storage.',
+      'Máquinas virtuais (VMs) compartilham obrigatoriamente o mesmo núcleo (kernel) do sistema operacional hospedeiro, não sendo possível executar Linux em uma VM sobre um servidor Windows.',
+      'A virtualização aumenta drasticamente o consumo de energia elétrica e exige um servidor físico exclusivo para cada serviço isolado.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Gabarito: B. Classificação clássica de hipervisores (VMM):\n• Tipo 1 (Bare-Metal / Nativo): instala-se diretamente sobre o hardware (ex.: VMware ESXi, Hyper-V, Xen, KVM/Proxmox) — maior desempenho, menor sobrecarga, padrão em data centers.\n• Tipo 2 (Hosted / Hospedado): roda como aplicativo sobre um SO hospedeiro Windows/Linux/macOS (ex.: VirtualBox, VMware Workstation).\nErros: (C) Snapshot NÃO é backup (depende dos discos da VM no mesmo host); (D) quem compartilha o kernel do host são CONTAINERS (Docker), enquanto VMs virtualizam hardware completo e rodam SOs convidados distintos; (E) virtualização consolida servidores e REDUZ energia e espaço físico.',
+    tags: ['virtualização', 'hypervisor', 'VM', 'snapshot'],
+  },
+  {
+    id: 'extra-q68',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 68,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-seguranca-itil-lgpd',
+    difficulty: 'basico',
+    statement:
+      'Durante o atendimento de suporte técnico a uma secretaria municipal, um Técnico de Suporte em Informática precisa realizar manutenção no computador de um setor que armazena planilhas com dados pessoais e laudos médicos de cidadãos. Sob a ótica da ética profissional no serviço público e da segurança da informação, qual conduta é correta?',
+    options: [
+      'Copiar as planilhas para seu pendrive pessoal a fim de analisá-las com calma em casa e agilizar o atendimento.',
+      'Solicitar ao usuário que anote sua senha pessoal em um papel colado no monitor para facilitar futuros acessos remotos.',
+      'Guardar sigilo absoluto sobre quaisquer informações a que tiver acesso incidental no exercício da função, limitar-se estritamente aos procedimentos técnicos autorizados e registrar o atendimento no sistema de chamados.',
+      'Compartilhar prints das telas com erros contendo nomes e CPFs dos cidadãos em grupos informais de mensagens para pedir ajuda a colegas de outras empresas.',
+      'Instalar softwares proprietários sem licença (piratas) na estação de trabalho caso o setor tenha urgência e o setor de compras ainda não tenha adquirido a licença oficial.',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Gabarito: C. A ética profissional do técnico de suporte no setor público (alinhada à LGPD e aos princípios da Administração Pública) exige sigilo profissional sobre dados pessoais/sensíveis acessados incidentalmente, atuação restrita ao escopo autorizado (princípio do menor privilégio e necessidade), rastreabilidade em chamados e respeito à legalidade (jamais usar software pirata, expor dados de cidadãos ou anotar/compartilhar senhas).',
+    tags: ['ética profissional', 'sigilo', 'LGPD', 'suporte técnico'],
+  },
+  {
+    id: 'extra-q69',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 69,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    difficulty: 'basico',
+    statement:
+      'Em estruturas de dados lineares, considere duas estruturas clássicas muito utilizadas em sistemas operacionais, compiladores e spools de impressão:\n• Estrutura X: o último elemento inserido (push) é o primeiro a ser removido (pop), seguindo a política LIFO.\n• Estrutura Y: o primeiro elemento inserido (enqueue) é o primeiro a ser removido (dequeue), seguindo a política FIFO.\n\nAs estruturas X e Y correspondem, respectivamente, a:',
+    options: [
+      'Fila (Queue) e Pilha (Stack).',
+      'Pilha (Stack) e Fila (Queue).',
+      'Árvore Binária e Grafo.',
+      'Tabela Hash e Lista Encadeada.',
+      'Vetor (Array) e Matriz.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Gabarito: B.\n• Pilha (Stack) = LIFO (Last-In, First-Out — último a entrar, primeiro a sair), com operações push (empilhar) e pop (desempilhar). Ex.: pilha de chamadas de funções, histórico Desfazer (Ctrl+Z).\n• Fila (Queue) = FIFO (First-In, First-Out — primeiro a entrar, primeiro a sair), com operações enqueue (enfileirar) e dequeue (desenfileirar). Ex.: fila de impressão (spooler) e fila de atendimento de chamados.',
+    tags: ['estruturas de dados', 'pilha', 'LIFO', 'fila', 'FIFO'],
+  },
+  {
+    id: 'extra-q70',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 70,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    difficulty: 'intermediario',
+    statement:
+      'No sistema de controle de versão distribuído Git, qual sequência de comandos permite, respectivamente: (1) adicionar os arquivos modificados à área de preparação (staging area); (2) gravar um ponto de histórico (snapshot) no repositório local com uma mensagem; e (3) enviar os commits locais para o repositório remoto?',
+    options: [
+      'git init, git pull e git clone.',
+      'git status, git merge e git fetch.',
+      'git add, git commit e git push.',
+      'git stage, git save e git upload.',
+      'git branch, git checkout e git pull.',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Gabarito: C. Fluxo clássico do Git:\n• git add: move alterações do diretório de trabalho para a área de staging (index).\n• git commit -m "mensagem": registra as alterações do staging no histórico do repositório LOCAL.\n• git push: envia os commits locais para o repositório REMOTO.\nRevisão rápida: git clone baixa um repositório remoto inteiro; git pull busca e mescla atualizações remotas (fetch + merge); git branch cria/lista ramificações; git status mostra o estado atual dos arquivos.',
+    tags: ['Git', 'controle de versão', 'programação'],
+  },
+  {
+    id: 'extra-q71',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 71,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    difficulty: 'intermediario',
+    statement:
+      'Com relação às linguagens Java e JavaScript — ambas previstas no conteúdo programático de desenvolvimento —, assinale a alternativa tecnicamente correta.',
+    options: [
+      'Java e JavaScript são a mesma linguagem de programação, diferindo apenas pelo fato de o JavaScript rodar exclusivamente em servidores Linux.',
+      'O código-fonte Java é compilado em bytecode (.class) e executado pela JVM (Java Virtual Machine), conferindo portabilidade ("write once, run anywhere"); já o JavaScript é uma linguagem interpretada/JIT de tipagem dinâmica amplamente utilizada no front-end web (manipulação do DOM) e também no back-end (Node.js).',
+      'Em JavaScript, o operador de comparação == verifica simultaneamente igualdade de valor e de tipo de dado, enquanto === ignora o tipo de dado.',
+      'A linguagem Java não suporta o paradigma de Orientação a Objetos, sendo restrita à programação procedural sem classes ou herança.',
+      'Em JavaScript, uma variável declarada com const pode ter seu valor primitivo reatribuído livremente ao longo do escopo da função.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Gabarito: B. Apesar da semelhança no nome (pegadinha clássica de concurso!), Java e JavaScript são linguagens completamente distintas:\n• Java: fortemente tipada, orientada a objetos, compilada para bytecode (.class) que roda sobre a JVM (multiplataforma).\n• JavaScript: tipagem dinâmica, multiparadigma, roda nativamente nos navegadores (DOM/eventos) e no servidor via Node.js.\nErros: (C) É o inverso — === compara valor E tipo (igualdade estrita), enquanto == faz coerção de tipo; (D) Java é essencialmente orientada a objetos; (E) const impede reatribuição da variável.',
+    tags: ['Java', 'JVM', 'JavaScript', 'desenvolvimento web'],
+  },
+  {
+    id: 'extra-q72',
+    examId: 'extras-limeira',
+    examName: 'Banco Extra Direcionado — Limeira 01/2026',
+    year: 2026,
+    number: 72,
+    isOfficial: false,
+    subject: 'especificos',
+    topic: 'esp-bd-sql-prog',
+    difficulty: 'intermediario',
+    statement:
+      'Na engenharia e administração de bancos de dados relacionais, o projeto de dados divide-se em três níveis de modelagem (conceitual, lógico e físico) e pode ser implementado em SGBDs como MS SQL Server, MySQL e PostgreSQL. Assinale a alternativa correta.',
+    options: [
+      'O modelo conceitual (representado pelo MER/DER — entidades, atributos e relacionamentos) é altamente dependente do SGBD escolhido e define índices de disco e tablespaces.',
+      'O modelo lógico traduz o modelo conceitual para estruturas do paradigma escolhido (como tabelas, colunas, chaves primárias e estrangeiras no modelo relacional), ainda independente da implementação física de armazenamento, enquanto o modelo físico especifica tipos exatos de dados do SGBD, índices, restrições e armazenamento em disco.',
+      'O PostgreSQL é um SGBD proprietário exclusivo da Microsoft que não suporta transações ACID nem linguagem SQL padrão.',
+      'Em um Diagrama Entidade-Relacionamento (DER), um relacionamento de cardinalidade muitos-para-muitos (N:N) é implementado diretamente no modelo relacional sem necessidade de tabela associativa.',
+      'A Primeira Forma Normal (1FN) permite que uma mesma célula de uma tabela relacional armazene múltiplos valores separados por vírgula e grupos repetitivos.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Gabarito: B. Os 3 níveis da modelagem de dados:\n1) Conceitual (MER/DER): visão de alto nível do negócio (entidades, atributos, relacionamentos e cardinalidades), 100% independente de SGBD.\n2) Lógico: traduz o MER para tabelas, colunas, PKs, FKs e normalização (1FN/2FN/3FN); um relacionamento N:N vira uma tabela associativa com FKs compostas.\n3) Físico: implementação concreta no SGBD escolhido (PostgreSQL, MySQL ou MS SQL Server), definindo tipos exatos (VARCHAR, SERIAL/INT), índices, partições e armazenamento.\nErros: (C) PostgreSQL é um SGBD objeto-relacional de código aberto (open source), totalmente compatível com SQL e ACID; (E) A 1FN EXIGE valores atômicos (proíbe campos multivalorados).',
+    tags: ['modelagem de dados', 'MER', 'DER', 'PostgreSQL', 'normalização'],
   },
 ];

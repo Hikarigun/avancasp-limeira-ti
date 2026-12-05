@@ -43,6 +43,10 @@ export function QuestionBankView({
     setPage(1);
   }, [initialSubject, initialTopic, initialOnlyWrong]);
 
+  const officialCount = useMemo(() => questions.filter((q) => q.isOfficial).length, [questions]);
+  const newCount = useMemo(() => questions.filter((q) => !q.isOfficial).length, [questions]);
+  const extrasCount = useMemo(() => questions.filter((q) => q.examId === 'extras-limeira').length, [questions]);
+
   const availableTopics = useMemo(() => {
     if (subject === 'all') return ALL_TOPIC_IDS;
     return ALL_TOPIC_IDS.filter((id) => TOPICS[id].subject === subject);
@@ -196,14 +200,14 @@ export function QuestionBankView({
             className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-800 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
           >
             <option value="all">Todas as Origens</option>
-            <option value="official">Somente Oficiais Avança SP (150)</option>
-            <option value="new">Somente Inéditas Limeira (180)</option>
+            <option value="official">Somente Oficiais Avança SP ({officialCount})</option>
+            <option value="new">Somente Inéditas Limeira ({newCount})</option>
             {EXAMS.map((e) => (
               <option key={e.id} value={e.id}>
                 {e.title}
               </option>
             ))}
-            <option value="extras-limeira">Banco Extra Direcionado (60)</option>
+            <option value="extras-limeira">Banco Extra Direcionado ({extrasCount})</option>
           </select>
 
           {/* Status */}

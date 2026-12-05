@@ -41,17 +41,24 @@ const DRILL_ITEMS: DrillItem[] = [
   { category: 'Comandos CLI', prompt: 'No shell Linux, o prompt terminado em `#` indica usuário:', answer: 'root (administrador)', options: ['comum', 'root (administrador)', 'visitante', 'somente leitura'] },
   { category: 'CIDR / Redes', prompt: 'Total de endereços em uma sub-rede IPv4 de prefixo /20:', answer: '4.096 (2¹²)', options: ['1.024 (2¹⁰)', '2.048 (2¹¹)', '4.096 (2¹²)', '256 (2⁸)'] },
   { category: 'CIDR / Redes', prompt: 'Hosts válidos (utilizáveis) em uma sub-rede /26 (64 endereços):', answer: '62 hosts', options: ['30 hosts', '62 hosts', '64 hosts', '126 hosts'] },
+  { category: 'Lógica Digital', prompt: 'Qual é a saída da porta XOR (OU Exclusivo) para entradas A=1 e B=1?', answer: '0 (entradas iguais)', options: ['0 (entradas iguais)', '1 (entradas iguais)', '1 (sempre alto)', 'Indefinido'] },
+  { category: 'Lógica Digital', prompt: 'Qual dígito HEXADECIMAL corresponde ao bloco binário de 4 bits 1010₂?', answer: 'A (10)', options: ['A (10)', 'B (11)', 'C (12)', 'D (13)'] },
+  { category: 'Virtualização', prompt: 'Um hipervisor instalado diretamente sobre o hardware físico (ESXi, Hyper-V, KVM) é:', answer: 'Tipo 1 (Bare-Metal)', options: ['Tipo 1 (Bare-Metal)', 'Tipo 2 (Hosted)', 'Container Docker', 'Snapshot'] },
+  { category: 'Estruturas / Git', prompt: 'Política de remoção da Pilha (Stack) e da Fila (Queue), respectivamente:', answer: 'LIFO e FIFO', options: ['FIFO e LIFO', 'LIFO e FIFO', 'LILO e FILO', 'Aleatória e Ordenada'] },
+  { category: 'Estruturas / Git', prompt: 'Qual comando Git envia alterações para a área de preparação (staging)?', answer: 'git add', options: ['git init', 'git add', 'git commit', 'git push'] },
+  { category: 'Banco de Dados', prompt: 'Porta TCP padrão do SGBD objeto-relacional open source PostgreSQL:', answer: '5432', options: ['1433 (SQL Server)', '3306 (MySQL)', '5432', '1521 (Oracle)'] },
 ];
 
 const CLI_RESPONSES: Record<string, { output: string; tip: string }> = {
   help: {
-    output: `Comandos disponíveis neste simulador (Windows CMD + Linux Bash):
+    output: `Comandos disponíveis neste simulador (Windows CMD + Linux Bash + Git):
   ipconfig          ipconfig /all       ping 8.8.8.8
   tracert           netstat -an         nslookup limeira.sp.gov.br
   arp -a            sfc /scannow        fdisk -l
   ls -la            pwd                 chmod 755 script.sh
   df -h             ps aux              systemctl status ssh
-  ssh admin@srv     clear`,
+  ssh admin@srv     git status          git log
+  clear`,
     tip: 'Experimente digitar qualquer comando acima ou clicar nos botões de atalho!',
   },
   ipconfig: {
@@ -180,6 +187,18 @@ suporte   2104  0.0  0.1 R+   ps aux`,
 Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0)
 root@srv-limeira:~#  <-- Repare no '#' indicando usuário ROOT!`,
     tip: 'Caiu em Potim 2025 (Q22) e F. Morato (Q33): SSH usa porta TCP 22 criptografada, e o prompt `#` indica superusuário root!',
+  },
+  git: {
+    output: `On branch main
+Changes to be committed:
+  modified:   src/backup-script.sh
+
+Fluxo essencial Git:
+  1. git add <arquivo>       -> envia para Staging (Index)
+  2. git commit -m "msg"     -> grava snapshot no repositório LOCAL
+  3. git push origin main    -> envia commits ao repositório REMOTO
+  4. git pull origin main    -> baixa (fetch) + mescla (merge) do remoto`,
+    tip: 'Controle de versão (Git) consta explicitamente nos Conhecimentos Específicos do Edital de Limeira 01/2026 (pág. 92)!',
   },
 };
 
@@ -490,6 +509,7 @@ export function LabView() {
               'ps aux',
               'systemctl status ssh',
               'ssh admin@srv',
+              'git status',
               'clear',
             ].map((cmd) => (
               <button
@@ -698,14 +718,14 @@ export function LabView() {
 
             <div className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
               <h3 className="mb-2 text-sm font-extrabold text-indigo-700 dark:text-indigo-300">
-                4. Hardware, SO, Segurança, ITIL & SQL
+                4. Hardware, Lógica Digital, Virtualização, ITIL & BD/Prog.
               </h3>
               <p className="text-xs leading-relaxed text-slate-700 dark:text-slate-200">
-                <strong>CPU:</strong> UC + ULA + Registradores (Von Neumann = 1 barramento compartilhado).<br />
-                <strong>SO:</strong> Monolítico (1 processo núcleo) vs Microkernel.<br />
-                <strong>RAID:</strong> 0 (speed, 0 tol.) · 1 (mirror) · 5 (≥3, paridade) · 10 (≥4).<br />
-                <strong>ITIL:</strong> Incidente (restaurar rápido) vs Problema (causa raiz).<br />
-                <strong>SQL:</strong> DDL (CREATE/ALTER/DROP) · DML (SELECT/INSERT/UPDATE/DELETE) · Trigger NÃO dispara em SELECT!
+                <strong>CPU & Lógica Digital:</strong> UC + ULA + Registradores (Von Neumann = 1 barramento). Portas: AND (1 só em 1,1) · OR (0 só em 0,0) · NAND/NOR (universais) · XOR (1 se entradas ≠). 1 dígito Hex = 4 bits.<br />
+                <strong>SO & Virtualização:</strong> Monolítico vs Microkernel · Hypervisor Tipo 1 (Bare-Metal: ESXi/Hyper-V/KVM) vs Tipo 2 (VirtualBox) · Snapshot ≠ Backup.<br />
+                <strong>Prog. & Git:</strong> Pilha = LIFO | Fila = FIFO · Java (JVM/Bytecode) vs JS (DOM/===) · Git: add → commit → push | pull = fetch+merge.<br />
+                <strong>BD & SQL:</strong> Conceitual (MER/DER) → Lógica (PK/FK/1-3FN) → Física (SGBD: SQL Server 1433, MySQL 3306, PostgreSQL 5432). Trigger NÃO dispara em SELECT!<br />
+                <strong>ITIL & Ética:</strong> Incidente (restaurar rápido) vs Problema (causa raiz) · Sigilo, legalidade e registro de chamados.
               </p>
             </div>
 
@@ -724,14 +744,14 @@ export function LabView() {
 
             <div className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
               <h3 className="mb-2 text-sm font-extrabold text-violet-700 dark:text-violet-300">
-                6. Matemática, RL & Office
+                6. Matemática, RL & Office/LibreOffice
               </h3>
               <p className="text-xs leading-relaxed text-slate-700 dark:text-slate-200">
                 <strong>MMC:</strong> encontros periódicos | <strong>MDC:</strong> maior nº de kits sem sobras.<br />
-                <strong>Juros Simples:</strong> J = C·i·t | M = C(1+it). <strong>PA:</strong> a₁+(n−1)r | <strong>PG:</strong> a₁·q^(n−1).<br />
-                <strong>Lógica:</strong> ~(P→Q) ≡ P ∧ ~Q (MANÉ) | (P→Q) ≡ (~Q→~P) ≡ (~P ∨ Q).<br />
-                <strong>Word PT-BR:</strong> Ctrl+B Salvar · Ctrl+End Fim · Ctrl+T Tudo.<br />
-                <strong>Excel:</strong> ARRUMAR(texto) · SE · PROCV · `:` até vs `;` e · `$A$1` absoluto.
+                <strong>Médias & Juros:</strong> Mp = Σ(x·p)/Σp · J = C·i·t | M = C(1+it). <strong>Volume:</strong> V = c·l·h (1 m³ = 1.000 L).<br />
+                <strong>Lógica & Sequências:</strong> ~(P→Q) ≡ P ∧ ~Q (MANÉ) | (P→Q) ≡ (~Q→~P) ≡ (~P ∨ Q) · Ciclo: resto da divisão!<br />
+                <strong>Word PT-BR vs Writer:</strong> Word Ctrl+B Salvar · Ctrl+End Fim · Ctrl+T Tudo (Writer: Ctrl+S Salvar, Ctrl+B Negrito).<br />
+                <strong>Excel/Calc:</strong> ARRUMAR(texto) · SE · PROCV · `:` até vs `;` e · `$A$1` absoluto · Extensões: .docx/.odt, .xlsx/.ods.
               </p>
             </div>
           </div>

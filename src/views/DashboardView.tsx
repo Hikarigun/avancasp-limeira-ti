@@ -156,27 +156,35 @@ export function DashboardView({
           </div>
 
           {/* Exam Blueprint Mini-Card */}
-          <div className="w-full shrink-0 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm lg:w-72">
+          <div className="w-full shrink-0 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm lg:w-80">
             <h2 className="mb-2.5 text-xs font-bold uppercase tracking-wider text-blue-200">
-              Estrutura da Prova • Limeira
+              Edital Oficial • Limeira 01/2026
             </h2>
             <div className="space-y-2 text-xs">
               {LIMEIRA_CONCURSO_INFO.distribuicao.map((d) => (
                 <div key={d.subject} className="flex items-center justify-between">
-                  <span className="text-slate-200">{SUBJECTS[d.subject].shortName}</span>
+                  <span className="text-slate-200">{SUBJECTS[d.subject].name}</span>
                   <span className="font-mono font-bold text-white">
                     {d.count} q. <span className="text-slate-400">({d.pct}%)</span>
                   </span>
                 </div>
               ))}
-              <div className="mt-2.5 border-t border-white/10 pt-2.5 text-[11px] text-slate-300">
-                <div className="flex justify-between">
+              <div className="mt-2.5 space-y-1 border-t border-white/10 pt-2.5 text-[11px] text-slate-300">
+                <div className="flex justify-between gap-2">
+                  <span>Prova (Período 1):</span>
+                  <span className="font-semibold text-amber-300">06/12/2026 • 09h00</span>
+                </div>
+                <div className="flex justify-between gap-2">
                   <span>Total / Duração:</span>
                   <span className="font-semibold text-white">40 questões • 3h00</span>
                 </div>
-                <div className="mt-1 flex justify-between">
-                  <span>Remuneração / Vagas:</span>
-                  <span className="font-semibold text-emerald-300">R$ 3.418 • 4 + CR</span>
+                <div className="flex justify-between gap-2">
+                  <span>Corte (Habilitado):</span>
+                  <span className="font-semibold text-white">Nota ≥ 5,0 (20/40)</span>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <span>Salário / Vagas:</span>
+                  <span className="font-semibold text-emerald-300">R$ 3.418 + VA • 4 + CR</span>
                 </div>
               </div>
             </div>
@@ -382,12 +390,18 @@ export function DashboardView({
             })}
           </div>
 
-          <div className="mt-4 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
-            <strong className="text-slate-900 dark:text-white">Diagnóstico Estratégico:</strong> A Avança SP cobra
-            conceitos diretos e literais de <strong>Redes/TCP-IP</strong> (DHCP, DNS, SSH, SMTP, OSI, NAT, CIDR),{' '}
-            <strong>Arquitetura/Hardware</strong> (UCP, Von Neumann, Barramentos, Manutenção),{' '}
-            <strong>Linux/Windows</strong> (comandos CLI) e <strong>SQL/PHP/C#</strong>. Em Português, domine{' '}
-            <strong>Crase, Concordância e Colocação Pronominal</strong>.
+          <div className="mt-4 space-y-2 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
+            <p>
+              <strong className="text-slate-900 dark:text-white">Diagnóstico Estratégico (Edital Oficial):</strong>{' '}
+              Não há disciplina separada de Noções de Informática — Office, LibreOffice, navegadores e e-mail entram nos{' '}
+              <strong>20 Conhecimentos Específicos (50% da prova + 1º critério técnico de desempate)</strong>, ao lado de{' '}
+              <strong>Redes/TCP-IP/CIDR</strong>, <strong>Hardware/Lógica Digital</strong>,{' '}
+              <strong>Windows/Linux</strong>, <strong>Segurança/Virtualização/LGPD</strong>,{' '}
+              <strong>Programação/Git</strong>, <strong>MER/SQL/PostgreSQL</strong> e <strong>ITIL/Ética</strong>.
+            </p>
+            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+              <strong>Regras do dia (06/12/2026 às 09h):</strong> levar documento físico original (documentos digitais NÃO são aceitos), caneta azul ou preta; caderno de questões liberado após 2h de prova.
+            </p>
           </div>
         </div>
       </section>

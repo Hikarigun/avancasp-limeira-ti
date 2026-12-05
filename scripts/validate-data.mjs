@@ -52,11 +52,17 @@ console.log(`📊 Total Questions: ${ALL_QUESTIONS.length}`);
 console.log(`📚 Total Study Modules: ${STUDY_MODULES.length}`);
 console.log(`🃏 Total Flashcards: ${FLASHCARDS.length}`);
 
+const VALID_SUBJECTS = new Set(['portugues', 'matematica', 'especificos']);
+
 // 1. Validate unique IDs & structural integrity of all questions
 const seenQ = new Set();
 for (const q of ALL_QUESTIONS) {
   if (seenQ.has(q.id)) fail(`Duplicate question id: ${q.id}`);
   seenQ.add(q.id);
+
+  if (!VALID_SUBJECTS.has(q.subject)) {
+    fail(`${q.id}: invalid subject "${q.subject}" (Edital Limeira 01/2026 has only portugues, matematica, especificos)`);
+  }
 
   if (!Array.isArray(q.options) || q.options.length !== 5) {
     fail(`${q.id}: must have exactly 5 options`);
@@ -75,6 +81,8 @@ for (const q of ALL_QUESTIONS) {
   const topicInfo = TOPICS[q.topic];
   if (!topicInfo) {
     fail(`${q.id}: unknown topic ${q.topic}`);
+  } else if (topicInfo.subject !== q.subject) {
+    fail(`${q.id}: subject "${q.subject}" does not match TOPICS["${q.topic}"].subject "${topicInfo.subject}"`);
   }
 
   if (q.passageId && !PASSAGES[q.passageId]) {
@@ -106,15 +114,35 @@ for (const [examId, keyStr] of Object.entries(OFFICIAL_KEYS)) {
 
 // 3. Verify all exams listed in EXAMS have matching question counts
 for (const exam of EXAMS) {
-  const count = ALL_QUESTIONS.filter((q) => q.examId === exam.id).length;
-  if (count !== exam.questionCount) {
-    fail(`Exam ${exam.id}: metadata says ${exam.questionCount} questions, actual is ${count}`);
+  const qs = ALL_QUESTIONS.filter((q) => q.examId === exam.id);
+  if (qs.length !== exam.questionCount) {
+    fail(`Exam ${exam.id}: metadata says ${exam.questionCount} questions, actual is ${qs.length}`);
   }
 }
 
-// 4. Verify all 18 study modules exist
+// 3b. Verify ALL 3 Limeira Inédito Simulados follow the EXACT Official Edital Pág. 30 blueprint:
+//     10 Língua Portuguesa + 10 Matemática e Raciocínio Lógico + 20 Conhecimentos Específicos = 40
+for (const simId of ['simulado-limeira-1', 'simulado-limeira-2', 'simulado-limeira-3']) {
+  const qs = ALL_QUESTIONS.filter((q) => q.examId === simId).sort((a, b) => a.number - b.number);
+  const lp = qs.filter((q) => q.subject === 'portugues').length;
+  const mat = qs.filter((q) => q.subject === 'matematica').length;
+  const esp = qs.filter((q) => q.subject === 'especificos').length;
+  if (lp !== 10 || mat !== 10 || esp !== 20 || qs.length !== 40) {
+    fail(`${simId}: expected exact Limeira Edital 10 LP / 10 Mat / 20 Esp (40 total), got ${lp} LP / ${mat} Mat / ${esp} Esp (${qs.length} total)`);
+  } else {
+    console.log(`✅ Verified ${simId} exact Limeira 01/2026 grade: 10 LP + 10 Mat/RL + 20 Específicos = 40`);
+  }
+}
+
+// 4. Verify all 18 study modules exist and match TOPICS
 if (STUDY_MODULES.length !== 18) {
   fail(`Expected 18 study modules, got ${STUDY_MODULES.length}`);
+}
+for (const mod of STUDY_MODULES) {
+  if (!TOPICS[mod.id]) fail(`Study module ${mod.id}: not found in TOPICS`);
+  else if (TOPICS[mod.id].subject !== mod.subject) {
+    fail(`Study module ${mod.id}: subject "${mod.subject}" doesn't match TOPICS["${mod.id}"].subject "${TOPICS[mod.id].subject}"`);
+  }
 }
 
 // 5. Verify flashcards

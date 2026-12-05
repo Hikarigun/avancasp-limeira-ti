@@ -5,19 +5,19 @@ export const STUDY_MODULES_ESPECIFICOS: StudyModule[] = [
     id: 'esp-arquitetura-hw',
     subject: 'especificos',
     order: 11,
-    title: 'Arquitetura de Computadores e Hardware',
-    shortTitle: 'Arquitetura & Hardware',
-    subtitle: 'Von Neumann vs Harvard, UCP (UC/ULA/Registradores), barramentos, clock, memórias, SSD/NVMe, BIOS/UEFI e RAID.',
+    title: 'Hardware, Arquitetura de Computadores e Lógica Digital',
+    shortTitle: 'Hardware & Lógica Digital',
+    subtitle: 'Von Neumann vs Harvard, UCP (UC/ULA/Registradores), barramentos, clock, memórias, BIOS/UEFI, RAID, portas lógicas e binário/hex.',
     incidence: 'Altíssima',
-    estimatedMinutes: 50,
+    estimatedMinutes: 55,
     avancaSpProfile:
-      'Altíssima cobrança em Francisco Morato (Q21, Q22, Q23) e Varginha (Q21, Q25, Q26, Q31, Q33)! A banca usa literalmente referências clássicas como William Stallings ("Arquitetura e Organização de Computadores") e Tanenbaum.',
+      'Altíssima cobrança em Francisco Morato (Q21–23) e Varginha (Q21, Q25, Q26, Q31, Q33), além da menção expressa a "arquitetura de computadores e lógica digital" no Edital Oficial de Limeira 01/2026 (pág. 91)!',
     keyTakeaways: [
       'UCP/CPU = Unidade de Controle (UC) + Unidade Lógica e Aritmética (ULA) + Registradores (NÃO confundir com Kernel ou Sistema de Arquivos!).',
       'Arquitetura de Von Neumann: instruções e dados compartilham a MESMA memória e o MESMO barramento externo.',
       'Linhas de barramento (Stallings): Dedicadas (função fixa) ou Multiplexadas (compartilham dados e endereços em tempos distintos).',
       'Hierarquia de memórias (+rápida/cara/menor -> +lenta/barata/maior): Registradores → Cache L1/L2/L3 (SRAM) → RAM (DRAM) → SSD NVMe → SSD SATA → HDD.',
-      'RAID 0 (desempenho, sem redundância), RAID 1 (espelhamento, 50% útil), RAID 5 (paridade distribuída, mín. 3 discos), RAID 10 (espelhamento + striping, mín. 4 discos).',
+      'Lógica Digital: AND (1 só em 1,1), OR (0 só em 0,0), NOT (inverte), NAND/NOR (portas universais), XOR (1 quando entradas são diferentes); cada dígito Hexadecimal = 4 bits.',
     ],
     sections: [
       {
@@ -74,6 +74,26 @@ export const STUDY_MODULES_ESPECIFICOS: StudyModule[] = [
 • Servidor: computador dedicado a fornecer serviços (arquivos, web, banco de dados, AD) em rede.
 • Cluster: conjunto de computadores interligados trabalhando coordenadamente como se fossem um único sistema (alta disponibilidade ou alto desempenho).
 • Microcontrolador: sistema embarcado compacto em um único chip (CPU + memória + E/S) para automação específica.`,
+      },
+      {
+        title: '5. Lógica Digital, Portas Lógicas e Sistemas Numéricos (Edital Limeira!)',
+        body: `O Edital Oficial de Limeira 01/2026 (pág. 91) prevê expressamente "arquitetura de computadores e lógica digital". Domine as 6 portas lógicas digitais e as conversões entre bases numéricas:`,
+        table: {
+          headers: ['Porta Lógica', 'Expressão', '0, 0', '0, 1', '1, 0', '1, 1', 'Regra Rápida'],
+          rows: [
+            ['AND (E)', 'A · B', '0', '0', '0', '1', 'Saída 1 SOMENTE se todas as entradas forem 1.'],
+            ['OR (OU)', 'A + B', '0', '1', '1', '1', 'Saída 0 SOMENTE se todas as entradas forem 0.'],
+            ['NOT (Inversor)', 'Ā (1 entrada)', '0→1', '1→0', '—', '—', 'Inverte o bit de entrada.'],
+            ['NAND (NÃO-E)', '¬(A · B)', '1', '1', '1', '0', 'Inverso da AND — PORTA UNIVERSAL!'],
+            ['NOR (NÃO-OU)', '¬(A + B)', '1', '0', '0', '0', 'Inverso da OR — PORTA UNIVERSAL!'],
+            ['XOR (OU Exclusivo)', 'A ⊕ B', '0', '1', '1', '0', 'Saída 1 SOMENTE quando as entradas são DIFERENTES.'],
+          ],
+        },
+        callout: {
+          type: 'mnemonic',
+          title: 'Conversão Relâmpago Binário ↔ Decimal ↔ Hexadecimal',
+          text: '• Pesos de 8 bits: 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1. Ex.: 10101101₂ = 128+32+8+4+1 = 173₁₀.\n• Para Hexadecimal (base 16: 0–9 e A=10..F=15), divida o binário em blocos de 4 bits (nibbles): 1010 = A (10) e 1101 = D (13) → AD₁₆! Teoremas de De Morgan digitais: ¬(A·B) = Ā + B̄ e ¬(A+B) = Ā · B̄.',
+        },
       },
     ],
   },
@@ -489,19 +509,19 @@ Tabela de Referência Rápida CIDR (decore os prefixos mais cobrados!):`,
     id: 'esp-seguranca-itil-lgpd',
     subject: 'especificos',
     order: 17,
-    title: 'Segurança da Informação, Backup, Help Desk/ITIL e LGPD',
-    shortTitle: 'Segurança, Backup & ITIL',
-    subtitle: 'Pilares CID, malwares, criptografia, VPN, backup 3-2-1, atendimento ao usuário, ITIL v4 e LGPD no setor público.',
+    title: 'Segurança, Backup, Virtualização, LGPD, ITIL/Suporte e Ética',
+    shortTitle: 'Segurança, Virt., ITIL & Ética',
+    subtitle: 'Pilares CID, malwares, criptografia, VPN, backup 3-2-1, virtualização (Hypervisors/VMs), ITIL v4, LGPD e ética profissional.',
     incidence: 'Altíssima',
-    estimatedMinutes: 45,
+    estimatedMinutes: 55,
     avancaSpProfile:
-      'Cobrado diretamente em Francisco Morato (Q35 princípios, Q36 spam, Q37 criptografia), Potim (Q40 segurança Wi-Fi) e Varginha (Q32 VPN), além de ser núcleo central do Edital 01/2026 de Limeira (Segurança, Backup, Help Desk/ITIL e LGPD).',
+      'Núcleo central do Edital Oficial 01/2026 de Limeira (pág. 92): Segurança da Informação, Backup, Noções de Virtualização, LGPD (Lei 13.709/2018), Help Desk/Service Desk, ITIL e Ética Profissional!',
     keyTakeaways: [
       'Pilares CID + A + I: Confidencialidade (sigilo), Integridade (não alterado), Disponibilidade (acessível), Autenticidade (identidade), Irretratabilidade/Não Repúdio.',
-      'Ransomware criptografa arquivos e exige resgate; Worm se propaga sozinho pela rede; Trojan se disfarça de programa legítimo; Rootkit oculta invasão.',
-      'Criptografia Assimétrica: para CONFIDENCIALIDADE usa Chave PÚBLICA do destinatário; para ASSINATURA DIGITAL (autenticidade/integridade/não repúdio) assina com Chave PRIVADA do remetente!',
-      'Backup: Completo (copia tudo, restauração rápida), Incremental (copia desde o ÚLTIMO backup qualquer -> rápido p/ gravar, lento p/ restaurar), Diferencial (copia desde o último COMPLETO).',
-      'ITIL: Incidente = interrupção não planejada (restaurar rápido!); Problema = causa raiz de 1 ou mais incidentes; Requisição de Serviço = pedido padrão (ex.: reset de senha, novo acesso).',
+      'Criptografia Assimétrica: para CONFIDENCIALIDADE usa Chave PÚBLICA do destinatário; para ASSINATURA DIGITAL assina com Chave PRIVADA do remetente!',
+      'Virtualização: Hypervisor Tipo 1 (Bare-Metal: ESXi, Hyper-V, KVM) roda direto no hardware; Tipo 2 (Hosted: VirtualBox, VMware Workstation) roda sobre SO host. Snapshot NÃO é backup!',
+      'Backup: Completo (restauração rápida), Incremental (gravação rápida, restauração lenta), Diferencial (desde o último Full). Regra 3-2-1.',
+      'ITIL: Incidente (restaurar rápido) vs Problema (causa raiz) vs Requisição (pedido padrão). Ética Profissional: sigilo sobre dados, impessoalidade, software legalizado e registro de chamados.',
     ],
     sections: [
       {
@@ -565,6 +585,28 @@ Tabela de Referência Rápida CIDR (decore os prefixos mais cobrados!):`,
     * Operador: quem realiza o tratamento EM NOME do controlador.
     * Encarregado (DPO): canal de comunicação entre o controlador, os titulares e a ANPD (Autoridade Nacional de Proteção de Dados).`,
       },
+      {
+        title: '4. Noções de Virtualização (Previsto no Edital Limeira 01/2026!)',
+        body: `A virtualização permite executar múltiplos sistemas operacionais ou ambientes isolados sobre um mesmo hardware físico, reduzindo custos de energia, espaço e facilitando alta disponibilidade:`,
+        table: {
+          headers: ['Conceito', 'Como Funciona', 'Exemplos / Pegadinhas de Prova'],
+          rows: [
+            ['Hypervisor Tipo 1 (Bare-Metal)', 'Instalado DIRETAMENTE sobre o hardware físico do servidor, sem SO hospedeiro intermediário.', 'VMware ESXi, Microsoft Hyper-V, KVM / Proxmox, Citrix XenServer. Melhor desempenho para data centers!'],
+            ['Hypervisor Tipo 2 (Hosted)', 'Instalado como aplicativo sobre um SO hospedeiro (Windows, Linux ou macOS).', 'Oracle VirtualBox, VMware Workstation/Player. Ideal para laboratório e desktop.'],
+            ['Máquina Virtual (VM)', 'Emula hardware completo e executa um Sistema Operacional convidado completo (kernel próprio).', 'Permite rodar Linux dentro de Windows (e vice-versa) com forte isolamento.'],
+            ['Container (ex.: Docker)', 'Empacota aplicação + dependências compartilhando o MESMO KERNEL do SO host.', 'Muito mais leve e rápido para subir que uma VM, porém depende do kernel compatível.'],
+            ['Snapshot vs. Backup', 'Snapshot congela o estado da VM em um instante para rollback rápido (ex.: antes de atualizar).', 'PEGADINHA: Snapshot NÃO substitui backup! Se o disco/storage físico queimar, perde-se a VM e seus snapshots.'],
+          ],
+        },
+      },
+      {
+        title: '5. Ética Profissional no Suporte Técnico e Serviço Público',
+        body: `O item final dos Conhecimentos Específicos de Limeira (pág. 92) é "Ética Profissional". O Técnico de Suporte frequentemente manipula máquinas com dados sigilosos e contas privilegiadas — por isso, a banca cobra postura ética prática:
+• Sigilo e Confidencialidade: nunca visualizar, copiar, fotografar ou divulgar documentos, e-mails ou dados pessoais/sensíveis encontrados em equipamentos durante manutenção.
+• Princípio do Menor Privilégio e Legalidade: usar credenciais administrativas apenas para o estrito cumprimento do chamado; jamais instalar software pirata/sem licença ou remover travas de segurança sem autorização formal.
+• Urbanidade, Impessoalidade e Clareza: tratar usuários internos e cidadãos com respeito, paciência e sem privilégios pessoais, evitando jargão intimidador.
+• Rastreabilidade e Zelo Patrimonial: registrar todo atendimento no sistema de chamados (Help/Service Desk), zelar pelos equipamentos públicos e recusar vantagens indevidas.`,
+      },
     ],
   },
 
@@ -572,19 +614,19 @@ Tabela de Referência Rápida CIDR (decore os prefixos mais cobrados!):`,
     id: 'esp-bd-sql-prog',
     subject: 'especificos',
     order: 18,
-    title: 'Bancos de Dados, SQL, Access e Programação (PHP, C#, .NET)',
-    shortTitle: 'Banco de Dados, SQL & Prog.',
-    subtitle: 'Modelo relacional, SQL (DDL/DML/DQL), Stored Procedures, Triggers, Access, C#/.NET e PHP no padrão Avança SP.',
-    incidence: 'Alta',
-    estimatedMinutes: 45,
+    title: 'Programação (.NET/C#/PHP/Java/JS, Estruturas, Git) e BD (MER/SQL)',
+    shortTitle: 'Prog., Git & Banco de Dados',
+    subtitle: 'Modelagem MER/DER, SQL (DDL/DML/DQL/Triggers), MS SQL Server/MySQL/PostgreSQL, Estruturas de Dados, Git e .NET/C#/PHP/Java/JS.',
+    incidence: 'Altíssima',
+    estimatedMinutes: 55,
     avancaSpProfile:
-      'SURPRESA POSITIVA DOS ANEXOS: TODAS as 3 provas específicas de 2025 (Francisco Morato, Potim e Varginha) cobraram SQL, Bancos de Dados (MySQL, MS SQL Server, Access, Triggers, Stored Procedures) e Linguagens PHP / C# / Visual Basic .NET!',
+      'TODAS as provas específicas de 2025 (F. Morato, Potim, Varginha) cobraram SQL/BD e Programação — e o Edital Oficial de Limeira 01/2026 (pág. 92) detalha ainda: Estruturas de Dados, Java, JavaScript, Controle de Versão (Git), Modelagem Conceitual/Lógica/Física e PostgreSQL!',
     keyTakeaways: [
-      'SQL = Structured Query Language. DDL (CREATE, ALTER, DROP) define estrutura; DML/DQL (SELECT, INSERT, UPDATE, DELETE) manipula e consulta dados.',
-      'Chave Primária (PRIMARY KEY): identifica unicamente cada registro (não aceita NULL nem duplicados). Chave Estrangeira (FOREIGN KEY): referencia PK de outra tabela (integridade referencial).',
-      'Triggers disparam em eventos INSERT, UPDATE e DELETE — NUNCA em SELECT (caiu em Varginha Q35!).',
-      'PHP: server-side web, variáveis começam com `$`, `=` é atribuição, constantes não mudam durante o script, propriedades de classe usam visibilidade (`public $var1 = myConstant;`).',
-      'Plataforma .NET (Microsoft): abriga C# (orientada a objetos) e Visual Basic .NET (VB.NET).',
+      'Modelagem: Conceitual (MER/DER — negócio, independente de SGBD) → Lógica (tabelas, PK/FK, normalização 1FN/2FN/3FN) → Física (tipos exatos, índices no SGBD).',
+      'SQL: DDL (CREATE/ALTER/DROP), DML (INSERT/UPDATE/DELETE), DQL (SELECT), DCL (GRANT/REVOKE), TCL (COMMIT/ROLLBACK). Triggers NÃO disparam em SELECT!',
+      'SGBDs do edital: MS SQL Server (Microsoft, porta 1433), MySQL (open source/Oracle, porta 3306) e PostgreSQL (objeto-relacional open source, porta 5432).',
+      'Estruturas de Dados: Pilha = LIFO (push/pop); Fila = FIFO (enqueue/dequeue); Vetor (acesso por índice O(1)); Lista Encadeada (nós/ponteiros); Árvore (hierárquica).',
+      'Git: fluxo diário git status → git add (staging) → git commit (repositório local) → git push (remoto); git pull (fetch + merge); git branch / git merge.',
     ],
     sections: [
       {
@@ -646,6 +688,55 @@ DELETE FROM cadfun WHERE CODFUN = 1;
   — Operadores: ` + '`=`' + ` é atribuição; ` + '`==`' + ` compara valor; ` + '`===`' + ` compara valor e tipo; ` + '`>=`' + ` maior ou igual.
   — Constantes (Varginha Q23): identificam valor simples que NÃO pode ser alterado durante a execução (` + '`define("PI", 3.14);`' + ` ou ` + '`const TAXA = 10;`' + `).
   — Propriedades de classe em PHP (Varginha Q27): exigem modificador de visibilidade (` + '`public`' + `, ` + '`protected`' + `, ` + '`private`' + `) e valor inicial constante (` + '`public $var1 = myConstant;`' + ` — não pode inicializar com chamada de método ou outra variável ` + '`$myVar`' + `!).`,
+      },
+      {
+        title: '4. Modelagem de Dados (Conceitual, Lógica e Física) e SGBDs do Edital',
+        body: `O Edital de Limeira (pág. 92) exige "Modelagem de dados conceitual, lógica e física" e os 3 SGBDs MS SQL Server, MySQL e PostgreSQL:`,
+        table: {
+          headers: ['Etapa / SGBD', 'Foco Principal', 'Elementos-Chave para Prova'],
+          rows: [
+            ['Modelagem Conceitual', 'Visão do negócio (independente de SGBD)', 'MER / DER (Peter Chen): Entidades (retângulo), Atributos (elipse), Relacionamentos (losango) e Cardinalidades (1:1, 1:N, N:N).'],
+            ['Modelagem Lógica', 'Estrutura do modelo relacional', 'Tabelas, colunas, PK, FK, integridade referencial, Normalização (1FN/2FN/3FN); relacionamento N:N vira tabela associativa.'],
+            ['Modelagem Física', 'Implementação concreta no SGBD', 'Scripts DDL específicos, tipos de dados (VARCHAR, INT, SERIAL, JSONB), índices, tablespaces e armazenamento em disco.'],
+            ['MS SQL Server', 'Proprietário (Microsoft) — Porta 1433', 'Dialeto T-SQL, forte integração com Windows Server / Active Directory / .NET (C#).'],
+            ['MySQL', 'Open Source / Oracle — Porta 3306', 'Altamente popular na web (pilha LAMP com Linux, Apache e PHP); backup lógico com mysqldump.'],
+            ['PostgreSQL', 'Open Source (Licença PostgreSQL) — Porta 5432', 'SGBD objeto-relacional muito robusto, rigoroso com padrão SQL e ACID, suporte a MVCC, JSONB e backup lógico com pg_dump.'],
+          ],
+        },
+      },
+      {
+        title: '5. Estruturas de Dados, POO, Testes e Depuração',
+        body: `• Estruturas de Dados Fundamentais:
+  — Vetor (Array): tamanho fixo, elementos do mesmo tipo armazenados em posições contíguas de memória; acesso direto pelo índice em tempo constante O(1).
+  — Lista Encadeada: nós ligados por ponteiros/referências; inserção e remoção flexíveis sem precisar realocar blocos contíguos.
+  — Pilha (Stack — LIFO: Last-In, First-Out): o ÚLTIMO elemento inserido (push) é o PRIMEIRO a sair (pop). Exemplos clássicos: desfazer (Ctrl+Z), histórico de navegação, pilha de chamadas de funções (call stack).
+  — Fila (Queue — FIFO: First-In, First-Out): o PRIMEIRO elemento inserido (enqueue) é o PRIMEIRO a sair (dequeue). Exemplos: fila de impressão (spooler), fila de atendimento de chamados.
+  — Árvore: estrutura hierárquica não linear composta por nó raiz, nós internos e folhas (em Árvore Binária de Busca, menores ficam à esquerda e maiores à direita).
+• 4 Pilares da Orientação a Objetos (POO): Abstração, Encapsulamento (private/protected + getters/setters), Herança (reutilização via superclasse/subclasse) e Polimorfismo (sobrescrita/sobrecarga de métodos).
+• Testes e Depuração:
+  — Depuração (Debugging): uso de breakpoints, inspeção de variáveis e execução passo a passo para localizar e corrigir bugs.
+  — Caixa-Preta (funcional): testa entradas e saídas sem ver o código. Caixa-Branca (estrutural): inspeciona caminhos internos do código-fonte.
+  — Níveis: Teste Unitário (função isolada) → Integração (módulos juntos) → Sistema (aplicação inteira) → Regressão (garante que uma alteração não quebrou funções antigas).`,
+      },
+      {
+        title: '6. Java, JavaScript e Controle de Versão (Git)',
+        body: `• Java: linguagem fortemente tipada, orientada a objetos; o código-fonte (.java) é compilado em BYTECODE (.class) e executado pela JVM (Java Virtual Machine), garantindo portabilidade ("write once, run anywhere").
+• JavaScript: linguagem interpretada/JIT de tipagem dinâmica (NÃO é derivada de Java!). É o padrão dos navegadores web para interatividade e manipulação do DOM, além de rodar no servidor com Node.js. Atenção: "let" e "const" têm escopo de bloco ("const" não permite reatribuição); "===" compara valor E tipo (estrito), enquanto "==" converte tipos.
+• Controle de Versão Distribuído (Git): permite histórico completo, trabalho em equipe em ramificações (branches) e reversão segura de alterações.`,
+        code: {
+          label: 'Git — Fluxo e Comandos Campeões de Concurso',
+          content: `git init                     # Cria um novo repositório Git local
+git clone <url>              # Baixa um repositório remoto completo (com histórico)
+git status                   # Mostra arquivos modificados, não rastreados e no staging
+git add arquivo.js           # Adiciona alterações à área de preparação (staging/index)
+git commit -m "Corrige bug"  # Grava snapshot permanente no repositório LOCAL
+git push origin main         # Envia commits locais para o repositório REMOTO
+git pull origin main         # Busca (fetch) e mescla (merge) atualizações do remoto
+git branch nova-funcao       # Lista ou cria uma nova ramificação (branch)
+git checkout / git switch    # Troca de branch ativa
+git merge nova-funcao        # Une o histórico de outra branch na branch atual
+git log                      # Exibe o histórico de commits`,
+        },
       },
     ],
   },

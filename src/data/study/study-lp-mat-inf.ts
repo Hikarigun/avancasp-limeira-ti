@@ -220,18 +220,18 @@ Principais sentidos da preposição "de" (caiu em Francisco Morato 2025!):`,
     id: 'lp-ortografia-redacao',
     subject: 'portugues',
     order: 4,
-    title: 'Ortografia Oficial, Uso dos Porquês e Redação Oficial',
-    shortTitle: 'Ortografia & Redação Oficial',
-    subtitle: 'Grafias que caem em prova, diferença entre os 4 porquês, "a fim de" vs "afim" e documentos da Redação Oficial.',
+    title: 'Ortografia Oficial, Uso dos Porquês e Coesão (Bônus: Redação Oficial)',
+    shortTitle: 'Ortografia & Porquês',
+    subtitle: 'Grafias oficiais, os 4 porquês, "a fim de" vs "afim", homônimos/parônimos e bônus de Redação Oficial.',
     incidence: 'Alta',
     estimatedMinutes: 30,
     avancaSpProfile:
-      'Cobrado diretamente em Francisco Morato (2 questões de Redação Oficial), Potim (Ortografia xc/ss) e Varginha ("a fim de que" + "porque"). Pontos fáceis e rápidos se você dominar as tabelas!',
+      'No Edital Oficial de Limeira 01/2026 (pág. 83 — Ensino Médio/Técnico), Língua Portuguesa cobra Ortografia Oficial, Sinônimos/Antônimos, Pontuação, Classes de Palavras, Concordância, Regência, Colocação e Crase (NÃO cobra Redação Oficial — mantida abaixo apenas como bônus da prova de Francisco Morato 2025).',
     keyTakeaways: [
       'A FIM DE (separado, sem crase) = finalidade ("para"); AFIM (junto) = afinidade/semelhança.',
       'Os 4 Porquês: por que (pergunta / pelo qual), por quê (fim de frase), porque (resposta/pois), porquê (substantivo com artigo).',
-      'Redação Oficial (MRPR): Clareza, Precisão, Objetividade, Concisão, Coesão, Coerência, Impessoalidade, Formalidade e Norma Padrão.',
-      'Relatório = registra fatos/procedimentos/resultados para subsidiar decisões; Ata = registra reunião; Ofício = comunicação oficial externa/interna.',
+      'Parônimos campeões: sessão (reunião) / seção (setor) / cessão (ceder); ratificar (confirmar) / retificar (corrigir); mal (≠ bem) / mau (≠ bom).',
+      'Bônus F. Morato 2025: Relatório registra fatos/resultados; Ata registra reunião; Ofício é o padrão oficial do MRPR.',
     ],
     sections: [
       {
@@ -394,7 +394,10 @@ Principais sentidos da preposição "de" (caiu em Francisco Morato 2025!):`,
   1) Soma antiga = 41 × 12 = 492
   2) Nova soma (42 números) = 42 × 16 = 672
   3) Número incluído = 672 − 492 = 180!
-• Média Ponderada: multiplique cada valor pelo seu peso, some tudo e divida pela soma dos pesos.`,
+• Média Aritmética Ponderada (explicitamente no Edital de Limeira, pág. 83!):
+  — Fórmula: Mp = (x₁·p₁ + x₂·p₂ + ... + xₙ·pₙ) / (p₁ + p₂ + ... + pₙ)
+  — Exemplo prático: notas 7,0 (peso 2), 6,0 (peso 3) e 8,6 (peso 5) -> Mp = (14 + 18 + 43) / (2 + 3 + 5) = 75 / 10 = 7,5.
+  — Pegadinha: divida SEMPRE pela SOMA DOS PESOS, nunca pela quantidade de provas!`,
       },
       {
         title: '3. Juros Simples (e Diferença para Compostos)',
@@ -450,11 +453,15 @@ Regra obrigatória: taxa (i) e tempo (t) devem estar na MESMA unidade!
   — Soma dos n termos: Sₙ = (a₁ + aₙ) · n / 2.
 
 • Progressão Geométrica (PG — multiplicação constante q):
-  — Termo geral: aₙ = a₁ · q^(n − 1) (caiu em Varginha Q19: a₁ = 4, q = 2, n = 7 => 4 × 2⁶ = 256!).`,
+  — Termo geral: aₙ = a₁ · q^(n − 1) (caiu em Varginha Q19: a₁ = 4, q = 2, n = 7 => 4 × 2⁶ = 256!).
+
+• Sequências Numéricas e Figurais/Cíclicas (Edital de Limeira, pág. 83!):
+  — Sequências recursivas: observe as diferenças entre termos consecutivos (ex.: 3, 7, 15, 31, 63 -> diferenças +4, +8, +16, +32 ou regra aₙ = 2·aₙ₋₁ + 1).
+  — Sequências cíclicas/figurais (ex.: "Qual a 98ª figura de um ciclo de 5 símbolos?"): divida a posição desejada pelo tamanho do ciclo e olhe o RESTO! Resto 1 = 1ª figura; Resto 2 = 2ª; ...; Resto 0 = ÚLTIMA figura do ciclo!`,
       },
       {
-        title: '3. Geometria Plana Essencial',
-        body: 'Fórmulas obrigatórias de áreas, perímetros e ângulos:',
+        title: '3. Geometria Plana e Espacial (Áreas, Volumes e Ângulos)',
+        body: 'Fórmulas obrigatórias previstas no Edital de Limeira (forma, perímetro, área, volume, ângulo e Pitágoras):',
         table: {
           headers: ['Figura / Conceito', 'Fórmula', 'Observação'],
           rows: [
@@ -464,6 +471,8 @@ Regra obrigatória: taxa (i) e tempo (t) devem estar na MESMA unidade!
             ['Triângulo Retângulo (Pitágoras)', 'c² = a² + b²', 'Ternos famosos: (3,4,5), (5,12,13), (8,15,17).'],
             ['Círculo (raio r)', 'Área = π · r²  |  Comprimento = 2πr', 'Diâmetro = 2r.'],
             ['Polígono Regular (n lados)', 'Ângulo Central = 360° / n', 'Hexágono (n=6): 360°/6 = 60° (Morungaba Q13).'],
+            ['Cubo / Paralelepípedo (Volume)', 'V = a³  |  V = c · l · h', 'Conversão de ouro: 1 m³ = 1.000 litros | 1 dm³ = 1 litro!'],
+            ['Cilindro Reto (Volume)', 'V = π · r² · h', 'Área da base circular × altura.'],
           ],
         },
       },
@@ -523,28 +532,34 @@ Regra obrigatória: taxa (i) e tempo (t) devem estar na MESMA unidade!
         },
       },
       {
-        title: '3. Problemas de Ordenação e Associação Lógica',
-        body: `Em problemas como Varginha Q11 (ordenar 4 eventos por número de visitantes), monte uma grade/tabela rápida ou elimine diretamente as alternativas usando cada pista:
-1) Comece sempre pelas pistas determinísticas ou de distância fixa (ex.: "Jaguariúna = Americana + 30 mil" obriga os dois a ficarem lado a lado nessa ordem).
-2) Risque cada alternativa que viole uma única pista — geralmente em 3 pistas sobra só a resposta correta!`,
+        title: '3. Relações Arbitrárias (Associação Lógica), Ordenação e Diagramas Lógicos',
+        body: `• Relações Arbitrárias (Edital de Limeira, pág. 83 — pessoas, lugares, cargos, sistemas):
+  1) Monte uma tabela/matriz ligando pessoas × atributos.
+  2) Marque ✓ nas certezas diretas e ✗ nas negações ("Bruno não trabalha em Redes").
+  3) Sempre que marcar um ✓, preencha toda a linha e toda a coluna correspondente com ✗ — as demais associações aparecem por eliminação!
+• Ordenação (ex.: Varginha Q11): comece pelas pistas determinísticas ou de distância fixa e elimine rapidamente as alternativas que violam qualquer pista.
+• Diagramas Lógicos (Silogismos):
+  — "Todo A é B": desenhe o círculo A totalmente DENTRO de B (A ⊆ B). Atenção: isso NÃO garante que "Todo B é A"!
+  — "Algum C não é B": marque um ponto x dentro de C e FORA de B — logo, x também está obrigatoriamente FORA de A!`,
       },
     ],
   },
 
   // =========================================================================
-  // NOÇÕES DE INFORMÁTICA (Módulos 9 e 10)
+  // CONHECIMENTOS ESPECÍFICOS: PRODUTIVIDADE (OFFICE/LIBREOFFICE), WEB E E-MAIL
+  // (No Edital Oficial de Limeira 01/2026, pág. 92, integram Conhecimentos Específicos!)
   // =========================================================================
   {
     id: 'inf-office',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     order: 9,
-    title: 'Microsoft Office, LibreOffice, Atalhos e Excel',
-    shortTitle: 'Word, Excel & Extensões',
+    title: 'Ferramentas de Produtividade: Microsoft Office e LibreOffice',
+    shortTitle: 'Office & LibreOffice',
     subtitle: 'Atalhos mais cobrados do Word/Writer, funções essenciais do Excel/Calc e tabela completa de extensões.',
-    incidence: 'Altíssima',
+    incidence: 'Alta',
     estimatedMinutes: 35,
     avancaSpProfile:
-      'Em Limeira 01/2026 há 5 questões dedicadas a Noções de Informática. Em Morungaba 2024 a banca cobrou literalmente atalho Ctrl+End no Word e sintaxe da função ARRUMAR no Excel; em F. Morato cobrou características da extensão PDF!',
+      'No Edital Oficial de Limeira 01/2026 (pág. 92), "ferramentas de produtividade (Microsoft Office e LibreOffice)" faz parte dos 20 itens de Conhecimentos Específicos (bloco Sistemas Operacionais e Software) — não há matéria separada de Noções de Informática! Em Morungaba 2024 a banca cobrou Ctrl+End no Word e ARRUMAR no Excel; em F. Morato cobrou extensão PDF.',
     keyTakeaways: [
       'Word (PT-BR): Ctrl+B = Salvar; Ctrl+N = Negrito; Ctrl+S = Sublinhado; Ctrl+I = Itálico; Ctrl+Home = Início do doc; Ctrl+End = Fim do doc.',
       'Excel: fórmulas começam com `=`; `:` significa ATÉ (intervalo contínuo `A1:A5`); `;` significa E (células isoladas `A1;A5`).',
@@ -604,15 +619,15 @@ Regra obrigatória: taxa (i) e tempo (t) devem estar na MESMA unidade!
 
   {
     id: 'inf-windows-web',
-    subject: 'nocoes_info',
+    subject: 'especificos',
     order: 10,
-    title: 'Windows 10/11 (Usuário), Navegadores, E-mail e Nuvem',
-    shortTitle: 'Windows, Web & E-mail',
-    subtitle: 'Área de trabalho, contas de usuário, lixeira, atalhos do Windows, navegação segura, webmail e nuvem.',
+    title: 'Navegação Web, Navegadores, Correio Eletrônico e Rotinas Windows',
+    shortTitle: 'Navegadores, E-mail & Web',
+    subtitle: 'Navegadores modernos, navegação segura/anônima, cookies/cache, e-mail (CC/CCO, IMAP/POP3/SMTP), nuvem e rotinas Windows.',
     incidence: 'Alta',
     estimatedMinutes: 30,
     avancaSpProfile:
-      'Cobrado diretamente em Morungaba 2024 (Conta Administrador e Barra de Tarefas), Francisco Morato (Lixeira -> Restaurar, Sites de Aplicações) e Potim (Ativar Wi-Fi no Windows 11).',
+      'Previsto explicitamente no bloco de Conhecimentos Específicos — Sistemas Operacionais e Software (Edital Limeira 01/2026, pág. 92: "navegação na internet, navegadores e correio eletrônico"). Cobrado em Morungaba 2024, Francisco Morato 2025 e Potim 2025.',
     keyTakeaways: [
       'Conta Administrador: controle total (instala programas/drivers, altera configs do sistema e outras contas). Conta Padrão: uso cotidiano seguro.',
       'Delete envia para a Lixeira (local -> pode Restaurar); Shift+Delete exclui permanentemente sem passar pela Lixeira (arquivos de pendrive/rede também não vão à Lixeira!).',
